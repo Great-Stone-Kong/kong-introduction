@@ -1106,9 +1106,9 @@ html[data-domain="ai"] .uc-ig,html[data-domain="api"] .uc-ig{grid-template-colum
 .uc-c[hidden]{display:none}
 .uc-c .uc-tag{align-self:flex-start}
 .uc-c-n{font:800 22px/1.2 var(--font);color:var(--mark);letter-spacing:-.01em}
-.uc-c-t{margin:0;font-size:15px;line-height:1.4;color:var(--heading)}
+.uc-c-t{margin:0;font-size:15px;line-height:1.4;color:var(--heading);text-wrap:balance}
 .uc-c-how{margin:0;display:grid;grid-template-columns:40px 1fr;gap:var(--space-1) var(--space-2)}
-.uc-c-how dt{color:var(--g400);font-weight:700}
+.uc-c-how dt{color:var(--g300);font-weight:700}
 .uc-c-how dd{margin:0}
 .uc-c-r{margin:0;padding-left:18px}
 .uc-c .uc-key{margin-top:var(--space-1)}
@@ -1117,14 +1117,17 @@ html[data-domain="ai"] .uc-ig,html[data-domain="api"] .uc-ig{grid-template-colum
 .uc-c-ft a:hover{border-color:var(--mark);color:var(--heading)}
 [data-uc-list^="ind"]{grid-auto-rows:1fr}
 [data-uc-list^="ind"] .uc-c-how{display:none}
-[data-uc-list^="ind"] .uc-c-r li:nth-child(n+4){display:none}
+[data-uc-list^="ind"] .uc-c-r li:nth-child(n+3){display:none}
+[data-uc-list^="ind"] .uc-c-n{font-size:20px;text-wrap:balance}
 [data-uc-list^="ind"] .uc-c:has(.uc-c-n) .uc-key{display:none}
-[data-uc-list^="ind"] .uc-c:not(:has(.uc-c-n)) .uc-key{order:-1;margin:0;padding:0;border:0;font:800 17px/1.35 var(--font);color:var(--mark)}
+[data-uc-list^="ind"] .uc-c:not(:has(.uc-c-n)) .uc-key{order:-1;margin:0;padding:0 0 0 var(--space-3);border:0;border-left:3px solid var(--mark);font:700 16px/1.4 var(--font);color:var(--heading);text-wrap:balance}
 [data-uc-list^="ind"] .uc-c .uc-tag{order:-2}
 [data-uc-list^="ind"] .uc-c:has(.uc-c-n){order:-1}
 [data-uc-list^="topic"] .uc-c .uc-tag{order:-2}
 [data-uc-list^="topic"] .uc-c-t{order:-1;font-size:16px}
 [data-uc-list^="topic"] .uc-c-n{font-size:15px}
+[data-uc-list^="topic"] .uc-c-n,[data-uc-list^="topic"] .uc-c .uc-key{order:1;margin-top:auto;padding-top:var(--space-3);border-top:1px solid var(--line)}
+[data-uc-list^="topic"] .uc-c-ft{order:2;margin-top:0}
 .uc-key{margin:var(--space-3) 0 0;padding-top:var(--space-3);border-top:1px solid var(--line);font-size:14px;font-weight:700;color:var(--heading)}
 .uc-feat{display:flex;flex-wrap:wrap;gap:var(--space-2);margin-top:var(--space-3)}
 .uc-bd{font:700 10px var(--font);font-style:normal;padding:1px 6px;border-radius:var(--radius-xs);background:var(--accent-wash);color:var(--mark);margin-left:var(--space-1)}
@@ -11163,7 +11166,7 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
 <article class="uc-c" data-ind="plat" data-topics="" data-uc-domain="api"><div class="uc-tag">글로벌 보안 소프트웨어 기업</div><div class="uc-c-n">초당 150MB 수집</div><h3 class="uc-c-t">데이터 수집 처리량</h3><ul class="uc-c-r"><li>기존 수집 시스템 대비 비용 50% 절감</li><li>하이브리드 CP · DP와 멀티테넌트 배포</li></ul></article>
 <article class="uc-c" data-ind="plat" data-topics="" data-uc-domain="api"><div class="uc-tag">미국 티켓 플랫폼</div><div class="uc-c-n">+8,600만 건 월간 처리</div><h3 class="uc-c-t">새 API 기반 셀프서비스</h3><ul class="uc-c-r"><li>개발자 자율성 향상, 셀프서비스 API 생성 확대</li></ul></article>
 <article class="uc-c" data-ind="plat" data-topics="" data-uc-domain="api"><div class="uc-tag">일본 인터넷 포털</div><div class="uc-c-n">+100개 워크스페이스 연동</div><h3 class="uc-c-t">멀티테넌트 클라우드 상호 운용</h3><ul class="uc-c-r"><li>수백 개 개발팀을 멀티테넌트로 지원</li><li>인증 · 인가 공통화로 코드 작성 수백 시간 절감</li></ul></article>
-<article class="uc-c" data-ind="plat" data-topics="" data-uc-domain="api"><div class="uc-tag">글로벌 학술 출판사</div><div class="uc-c-n">온보딩 66% 단축</div><h3 class="uc-c-t">3일 → 1일</h3><ul class="uc-c-r"><li>API 소비 분석으로 수익화 전략 개선</li></ul></article>
+<article class="uc-c" data-ind="plat" data-topics="" data-uc-domain="api"><div class="uc-tag">글로벌 학술 출판사</div><div class="uc-c-n">온보딩 66% 단축</div><h3 class="uc-c-t">개발자 온보딩 3일 → 1일</h3><ul class="uc-c-r"><li>API 소비 분석으로 수익화 전략 개선</li></ul></article>
 </template>
 
 <div class="page" id="p-uc-fin" data-rail="usecase" data-rgroup="산업별" data-icon="saving" data-label="금융">
@@ -12864,9 +12867,10 @@ drawGrowth();
 
 /* ---------- 모션: 스크롤 등장 · 카운트업 · 순차 점등 ---------- */
 const REDUCED=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-const RV_SEL='.geo,.namebox,.sec .eyebrow,.sec h2,.sec>.sub,.sec h3,.card,.stat,.flow .st,.pipe .stg,.tw,.dia,.callout,.quote,.chain,.tabs,.code,.legend,.list li,.mqwrap,.ghead,.bigstats .stat';
+const RV_SEL='.geo,.namebox,.sec .eyebrow,.sec h2,.sec>.sub,.sec h3,.card,.stat,.flow .st,.pipe .stg,.tw,.dia,.callout,.quote,.chain,.tabs,.code,.legend,.list li,.mqwrap,.ghead,.bigstats .stat,.uc-c';
 document.querySelectorAll(RV_SEL).forEach(el=>{
   if(el.matches('.eqi,.eqo')) return;
+  if(el.matches('.uc-c-t')) return; // 고객 사례 카드는 카드 단위로 등장
   if(el.closest('.hero')&&el.matches('.eyebrow,.lead')&&!el.closest('.gblock')) return;
   if(el.closest('.sdkcmp')&&el.matches('.stat')) return; // 한 박스 안 칸은 부모 card.rv만
   el.classList.add('rv');
