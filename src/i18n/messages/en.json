@@ -7658,5 +7658,11 @@
   "m.fca176ee577a": "Delivery speed",
   "m.9a816f10d430": "Manual reviews stretch API design and delivery to months",
   "m.a2d9c61af618": "Standardizing in-cluster K8s traffic",
-  "m.218b8bdffc7d": "Standardize service-to-service traffic, security and deployment on on-prem K8s with a mesh"
+  "m.218b8bdffc7d": "Standardize service-to-service traffic, security and deployment on on-prem K8s with a mesh",
+  "m.20b675a72d30": "Global voice AI platform company",
+  "m.10d7ce0e1fb2": "Programmable in 10 months",
+  "m.f5c81a4c864e": "From UI-centric to a programmable platform",
+  "m.cb7a59515a6c": "Opened the developer platform as external APIs with API Gateway, then added AI Gateway as Dialogue Studio expanded over MCP",
+  "m.baef36b69fdc": "Customers connect internal systems to the platform; a new path for developer growth",
+  "m.8842599d6608": "Engineers focus on customer-facing features instead of building gateway technology"
 }
