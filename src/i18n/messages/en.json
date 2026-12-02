@@ -7358,5 +7358,7 @@
   "m.d2428e0e1a3b": "Separates banks by tenant instead of one gateway each",
   "m.9f139b97a6c0": "Puts the gateway in place before point-to-point links multiply",
   "m.a0bcc8729a4d": "Puts product model connectivity and failover on the gateway",
-  "m.d81c722d02e6": "Meets the need with plugin composition, without custom code"
+  "m.d81c722d02e6": "Meets the need with plugin composition, without custom code",
+  "m.7c1e0a4b9d21": "AI cases",
+  "m.7c1e0a4b9d22": "API cases"
 }
