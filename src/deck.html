@@ -14440,9 +14440,11 @@ fromHash();
 })();
 /* ---------- Use cases: 주제 페이지 사례 업종 필터 ---------- */
 (function(){
+  const langOk=b=>!b.dataset.showLang||b.dataset.showLang.split(' ').includes(document.documentElement.dataset.lang);
   function ucFilt(t,ind){
     const pg=document.getElementById('p-uc-'+t); if(!pg) return;
-    if(ind!=='all'&&!pg.querySelector('.uc-c[data-ind="'+ind+'"]')) ind='all';
+    const chip=pg.querySelector('.uc-fc[data-ind="'+ind+'"]');
+    if(ind!=='all'&&!(chip&&langOk(chip))) ind='all';
     pg.querySelectorAll('.uc-fc').forEach(b=>{ const on=(b.dataset.ind||'all')===ind; b.classList.toggle('on',on); b.setAttribute('aria-pressed',on?'true':'false'); });
     pg.querySelectorAll('.uc-c').forEach(c=>{ c.hidden=ind!=='all'&&c.dataset.ind!==ind; });
   }
@@ -14450,6 +14452,8 @@ fromHash();
     const f=e.target.closest('.uc-fc'); if(f){ const pg=f.closest('.page'); if(pg) ucFilt(pg.id.slice(5),f.dataset.ind||'all'); return; }
     const a=e.target.closest('a[href^="#uc-t"]'); if(a) ucFilt(a.getAttribute('href').slice(4).split('/')[0],((a.closest('.page')||{}).id||'').slice(5)||'all');
   });
+  new MutationObserver(()=>document.querySelectorAll('.uc-fc.on').forEach(b=>{ if(!langOk(b)) ucFilt(b.closest('.page').id.slice(5),'all'); }))
+    .observe(document.documentElement,{attributes:true,attributeFilter:['data-lang']});
 })();
 
 /* ---------- AI 트레이스 목업 ---------- */
