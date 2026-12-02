@@ -7360,5 +7360,11 @@
   "m.a0bcc8729a4d": "Puts product model connectivity and failover on the gateway",
   "m.d81c722d02e6": "Meets the need with plugin composition, without custom code",
   "m.7c1e0a4b9d21": "AI cases",
-  "m.7c1e0a4b9d22": "API cases"
+  "m.7c1e0a4b9d22": "API cases",
+  "m.e3157fffe0ad": "Shared foundation",
+  "m.786dfc71077f": "AI connectivity drivers",
+  "m.d9103ddf1216": "API connectivity drivers",
+  "m.fcd7d91e8bbf": "→ Expand to AI",
+  "m.a201d0556235": "→ Expand to API",
+  "m.d99c86d4ac7a": "Shared"
 }
