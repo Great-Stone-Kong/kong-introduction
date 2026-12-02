@@ -1117,19 +1117,12 @@ html[data-domain="ai"] .uc-ig,html[data-domain="api"] .uc-ig{grid-template-colum
 .uc-c-ft{display:flex;flex-wrap:wrap;gap:var(--space-1);margin-top:auto;padding-top:var(--space-2)}
 .uc-c-ft a{font:700 11px var(--font);padding:2px var(--space-2);border:1px solid var(--line);border-radius:var(--radius-pill);color:var(--g300);text-decoration:none}
 .uc-c-ft a:hover{border-color:var(--mark);color:var(--heading)}
-[data-uc-list^="ind"]{grid-auto-rows:1fr}
-[data-uc-list^="ind"] .uc-c-how{display:none}
-[data-uc-list^="ind"] .uc-c-r li:nth-child(n+3){display:none}
-[data-uc-list^="ind"] .uc-c-n{font-size:20px;text-wrap:balance;padding-left:var(--space-3);border-left:3px solid var(--mark)}
-[data-uc-list^="ind"] .uc-c:has(.uc-c-n) .uc-key{display:none}
-[data-uc-list^="ind"] .uc-c:not(:has(.uc-c-n)) .uc-key{order:-1;margin:0;padding:0 0 0 var(--space-3);border:0;border-left:3px solid var(--mark);font:700 16px/1.4 var(--font);color:var(--heading);text-wrap:balance}
-[data-uc-list^="ind"] .uc-c .uc-tag{order:-2}
-[data-uc-list^="ind"] .uc-c:has(.uc-c-n){order:-1}
-[data-uc-list^="topic"] .uc-c .uc-tag{order:-2}
-[data-uc-list^="topic"] .uc-c-t{order:-1;font-size:16px}
-[data-uc-list^="topic"] .uc-c-n{font-size:15px}
-[data-uc-list^="topic"] .uc-c-n,[data-uc-list^="topic"] .uc-c .uc-key{order:1;margin-top:auto;padding-top:var(--space-3);border-top:1px solid var(--line)}
-[data-uc-list^="topic"] .uc-c-ft{order:2;margin-top:0}
+/* 산업 · 주제 목록 공통 카드: 태그 → 제목(좌측 라임 줄) → 과제 · 구성 → 결과 → 수치 · 핵심 → 링크 */
+.uc-cl .uc-c .uc-tag{order:-2}
+.uc-cl .uc-c-t{order:-1;font-size:16px;padding-left:var(--space-3);border-left:3px solid var(--mark)}
+.uc-cl .uc-c-n{font-size:15px}
+.uc-cl .uc-c-n,.uc-cl .uc-c .uc-key{order:1;margin-top:auto;padding-top:var(--space-3);border-top:1px solid var(--line)}
+.uc-cl .uc-c-ft{order:2;margin-top:0}
 .uc-key{margin:var(--space-3) 0 0;padding-top:var(--space-3);border-top:1px solid var(--line);font-size:14px;font-weight:700;color:var(--heading)}
 .uc-feat{display:flex;flex-wrap:wrap;gap:var(--space-2);margin-top:var(--space-3)}
 .uc-bd{font:700 10px var(--font);font-style:normal;padding:1px 6px;border-radius:var(--radius-xs);background:var(--accent-wash);color:var(--mark);margin-left:var(--space-1)}
