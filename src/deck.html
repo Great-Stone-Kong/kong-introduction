@@ -1035,7 +1035,91 @@ html[data-edition="enterprise"] #p-aimgmt > .sec[data-avail]{display:none!import
 
 html[data-rail="ai"] [data-show-rail]:not([data-show-rail~="ai"]),
 html[data-rail="api"] [data-show-rail]:not([data-show-rail~="api"]),
-html[data-rail="kong"] [data-show-rail]:not([data-show-rail~="kong"]){display:none!important}
+html[data-rail="kong"] [data-show-rail]:not([data-show-rail~="kong"]),
+html[data-rail="usecase"] [data-show-rail]:not([data-show-rail~="usecase"]){display:none!important}
+/* ---------- Use cases 레일 (uc-) ---------- */
+.nr-lb{display:block;text-align:center;line-height:1.2;letter-spacing:.04em}
+html[data-rail="usecase"] .nt-it{align-items:flex-start}
+html[data-rail="usecase"] .nt-lb{white-space:normal;overflow:visible;text-overflow:clip;word-break:keep-all;overflow-wrap:normal}
+.uc-mx-wrap{overflow-x:auto;margin-top:var(--space-6)}
+.uc-mx{width:100%;min-width:860px;border-collapse:separate;border-spacing:0;font-size:13px}
+.uc-mx th,.uc-mx td{padding:var(--space-2);text-align:center;border-bottom:1px solid var(--line);transition:opacity .22s cubic-bezier(.2,.8,.2,1)}
+.uc-mx th{font-size:inherit;font-weight:inherit;letter-spacing:0;text-transform:none;white-space:normal;background:none;color:inherit;border-bottom-color:var(--line)}
+.uc-mx td{vertical-align:middle;line-height:1}
+.uc-mx thead th{vertical-align:bottom;width:10.5%}
+.uc-mx-col{display:flex;flex-direction:column;align-items:center;gap:var(--space-1);color:var(--g300);text-decoration:none;font-weight:600;font-size:12px;line-height:1.3}
+.uc-mx-col:hover{color:var(--heading)}
+.uc-mx-col svg.ic,.uc-mx-row svg.ic{width:18px;height:18px;flex:none;fill:currentColor;color:var(--mark)}
+.uc-mx-lb{word-break:keep-all;overflow-wrap:normal;hyphens:none;text-align:center}
+.uc-mx tbody th{text-align:left;white-space:nowrap;width:190px}
+.uc-mx-row{display:flex;align-items:center;gap:var(--space-2);color:var(--heading);text-decoration:none}
+.uc-mx-row b{display:block;font-weight:800}
+.uc-mx-row small{display:block;color:var(--g400);font-size:11.5px;font-weight:400}
+.uc-mx-row:hover b{color:var(--mark)}
+.uc-dot{display:inline-block;width:22px;height:22px;border-radius:50%;background:var(--mark);box-shadow:0 0 0 4px var(--accent-wash);transition:transform .18s cubic-bezier(.2,.8,.2,1)}
+.uc-dot:hover,.uc-dot:focus-visible{transform:scale(1.15)}
+.uc-no{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--line)}
+.uc-mx tbody:hover tr:not(:hover) th,.uc-mx tbody:hover tr:not(:hover) td{opacity:.32}
+.uc-mx tbody tr:hover th,.uc-mx tbody tr:hover td{background:var(--accent-wash)}
+.uc-legend{display:flex;flex-wrap:wrap;gap:var(--space-2) var(--space-5);margin-top:var(--space-3);font-size:12px;color:var(--g400)}
+.uc-legend span{display:inline-flex;align-items:center;gap:var(--space-2)}
+.uc-dot-k{width:10px;height:10px;border-radius:50%;background:var(--mark)}
+.uc-h{margin-top:var(--space-6)}
+.uc-h3{margin:var(--space-6) 0 0;font-size:15px}
+.uc-bg{list-style:none;margin:var(--space-3) 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 var(--space-6)}
+.uc-bg li{display:grid;grid-template-columns:32px 1fr;gap:2px var(--space-2);padding:var(--space-3) 0;border-top:1px solid var(--line)}
+.uc-bg em{grid-row:span 2;font:800 12px var(--font);font-style:normal;color:var(--mark);padding-top:2px}
+.uc-bg b{color:var(--heading)}
+.uc-bg span{color:var(--g300);font-size:14px}
+.uc-reg{margin-top:var(--space-4);font-size:13px;color:var(--g400)}
+.uc-reg a{color:var(--mark)}
+.uc-fx{display:grid;grid-template-columns:minmax(0,1fr) 20px minmax(0,1.2fr) 20px minmax(0,1.2fr);gap:var(--space-2);align-items:stretch;margin-top:var(--space-3)}
+.uc-fx-hd{font:800 11px var(--font);letter-spacing:.12em;text-transform:uppercase;color:var(--g400);padding:0 var(--space-3)}
+.uc-fx>i{display:flex;align-items:center;justify-content:center;color:var(--g400);font-style:normal}
+.uc-fx-p,.uc-fx-s,.uc-fx-r{display:flex;align-items:center;padding:var(--space-3);border:1px solid var(--line);border-radius:var(--radius-sm);font-size:14px}
+.uc-fx-p{color:var(--heading);font-weight:700}
+.uc-fx-r{border-color:color-mix(in srgb,var(--mark) 45%,var(--line))}
+.uc-fx-r::before{content:"✓";color:var(--mark);font-weight:800;margin-right:var(--space-2)}
+.uc-rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:var(--space-3);margin-top:var(--space-3)}
+.uc-rel-it{display:flex;align-items:center;gap:var(--space-3);padding:var(--space-3) var(--space-4);border:1px solid var(--line);border-radius:var(--radius-md);color:var(--heading);text-decoration:none;font-weight:700;word-break:keep-all}
+.uc-rel-it:hover{border-color:var(--mark)}
+.uc-rel-it svg.ic{width:20px;height:20px;flex:none;fill:currentColor;color:var(--mark)}
+.uc-path{display:flex;flex-wrap:wrap;gap:var(--space-2);counter-reset:ucs;list-style:none;margin:var(--space-3) 0 0;padding:0}
+.uc-path li{counter-increment:ucs;display:flex;align-items:center;gap:var(--space-2);padding:var(--space-1) var(--space-3) var(--space-1) var(--space-1);border:1px solid var(--line2);border-radius:var(--radius-pill);font-size:13px;white-space:nowrap}
+.uc-path li::before{content:counter(ucs);width:20px;height:20px;border-radius:50%;background:var(--mark);color:var(--bg);font:800 11px/20px var(--font);text-align:center}
+.uc-path li.out{border-style:dashed}
+.uc-path a{color:inherit;text-decoration:none}
+.uc-path a:hover{color:var(--mark)}
+.uc-flow{display:grid;grid-template-columns:minmax(0,1fr) 28px minmax(0,1fr);gap:var(--space-2);margin-top:var(--space-6);align-items:stretch}
+.uc-fl{padding:var(--space-4);border:1px solid var(--line);border-radius:var(--radius-md)}
+.uc-fl.on{border-color:color-mix(in srgb,var(--mark) 45%,var(--line))}
+.uc-fl span{display:block;font:800 11px var(--font);letter-spacing:.12em;text-transform:uppercase;color:var(--g400);margin-bottom:var(--space-2)}
+.uc-fl.on span{color:var(--mark)}
+.uc-fl p{margin:0;font-size:15px;color:var(--heading)}
+.uc-flow>i{display:flex;align-items:center;justify-content:center;color:var(--mark);font-style:normal;font-size:18px}
+.uc-filt{display:flex;flex-wrap:wrap;gap:var(--space-2);margin:var(--space-3) 0 var(--space-4)}
+.uc-fc,.uc-chip{display:inline-flex;align-items:center;gap:var(--space-1);padding:var(--space-1) var(--space-3);border:1px solid var(--line2);border-radius:var(--radius-pill);background:none;color:var(--heading);font:600 13px var(--font);cursor:pointer;white-space:nowrap;text-decoration:none}
+.uc-fc:hover,.uc-chip:hover{border-color:var(--mark)}
+.uc-fc.on{background:var(--accent-wash);border-color:var(--mark)}
+.uc-cases{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:var(--space-4);margin-top:var(--space-3)}
+.uc-case{padding:var(--space-5);border:1px solid var(--line);border-radius:var(--radius-lg);background:var(--card)}
+.uc-case[hidden]{display:none}
+.uc-tag{display:inline-block;font:700 11px var(--font);padding:2px var(--space-2);border:1px solid var(--line2);border-radius:var(--radius-xs);color:var(--g300)}
+.uc-case h3{margin:var(--space-2) 0 var(--space-3);font-size:16px}
+.uc-case dl{margin:0;display:grid;grid-template-columns:40px 1fr;gap:var(--space-1) var(--space-3);font-size:13.5px}
+.uc-case dt{color:var(--g400);font-weight:700}
+.uc-case dd{margin:0}
+.uc-case ul{margin:var(--space-3) 0 0;padding-left:18px;font-size:13px;color:var(--g300)}
+.uc-key{margin:var(--space-3) 0 0;padding-top:var(--space-3);border-top:1px solid var(--line);font-weight:700;color:var(--heading)}
+.uc-feat{display:flex;flex-wrap:wrap;gap:var(--space-2);margin-top:var(--space-3)}
+.uc-bd{font:700 10px var(--font);font-style:normal;padding:1px 6px;border-radius:var(--radius-xs);background:var(--accent-wash);color:var(--mark);margin-left:var(--space-1)}
+.uc-oos{margin:var(--space-3) 0 0;padding:var(--space-2) var(--space-4);border-left:3px solid var(--line2);color:var(--g300)}
+@media (max-width:900px){
+  .uc-bg{grid-template-columns:1fr}
+  .uc-fx{grid-template-columns:1fr}.uc-fx>i,.uc-fx-hd,.uc-fx>span{display:none}.uc-fx-p{margin-top:var(--space-3)}
+  .uc-flow{grid-template-columns:1fr}.uc-flow>i{transform:rotate(90deg)}
+}
+@media (prefers-reduced-motion:reduce){.uc-mx th,.uc-mx td,.uc-dot{transition:none}}
 .ne-hid{margin:12px 0 0;padding-top:10px;border-top:1px dashed var(--line);font-size:11.5px;color:var(--g500)}
 .ne-toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,12px);z-index:95;max-width:min(560px,92vw);background:var(--svg-panel,#0A1F10);color:var(--g200);border:1px solid var(--mark);border-radius:10px;padding:10px 16px;font-size:13px;box-shadow:0 12px 30px rgba(0,0,0,.35);opacity:0;pointer-events:none;transition:opacity .24s cubic-bezier(.2,.8,.2,1),transform .24s cubic-bezier(.2,.8,.2,1)}
 .ne-toast.on{opacity:1;transform:translate(-50%,0)}
@@ -4600,12 +4684,20 @@ html:not([data-lang="ko"]) .tabs button,html:not([data-lang="ko"]) .btn{white-sp
 <symbol id="icon-designer" viewBox="0 0 24 24"><path fill="currentColor" d="M18.3096 15.0654C18.8963 14.4792 19.8492 14.4752 20.4355 15.0674C21.0209 15.6542 21.0253 16.6063 20.4336 17.1924L19.1436 18.4814L14.9678 22.6582C14.381 23.245 13.4273 23.2488 12.8408 22.6562C12.2558 22.0694 12.2511 21.1172 12.8428 20.5312L17.0186 16.3564L18.3096 15.0654ZM10 14.25C10.4464 14.25 10.8785 14.2826 11.2949 14.3359C11.7058 14.3886 11.997 14.7649 11.9443 15.1758C11.8915 15.5864 11.5152 15.8769 11.1045 15.8242C10.7411 15.7776 10.3734 15.75 10 15.75C8.22137 15.75 6.63551 16.3062 5.50977 17.1709C4.3847 18.0352 3.75004 19.1766 3.75 20.3799V22C3.75 22.4142 3.41421 22.75 3 22.75C2.58579 22.75 2.25 22.4142 2.25 22V20.3799C2.25004 18.6132 3.18584 17.0646 4.5957 15.9814C6.00494 14.8988 7.91882 14.25 10 14.25ZM13.6875 21.3838C13.5727 21.4972 13.569 21.6879 13.6904 21.8096L13.6934 21.8125C13.8069 21.9273 13.9975 21.9312 14.1191 21.8096L17.8701 18.0566L17.4424 17.6289L13.6875 21.3838ZM21.6367 17.8076C21.9679 17.8076 22.237 18.0761 22.2373 18.4072V19.1709H23C23.3312 19.1709 23.6003 19.4394 23.6006 19.7705C23.6006 20.1019 23.3314 20.3711 23 20.3711H22.2373V21.1338C22.2373 21.4652 21.9681 21.7344 21.6367 21.7344C21.3055 21.7342 21.0371 21.465 21.0371 21.1338V20.3711H20.2734C19.9422 20.3709 19.6738 20.1017 19.6738 19.7705C19.6741 19.4395 19.9424 19.1711 20.2734 19.1709H21.0371V18.4072C21.0374 18.0762 21.3057 17.8078 21.6367 17.8076ZM19.583 15.9111C19.4695 15.7967 19.2787 15.7928 19.1572 15.9141L18.291 16.7803L18.7197 17.209L19.5889 16.3398C19.7036 16.2263 19.7075 16.0357 19.5859 15.9141L19.583 15.9111ZM15.7285 11.9004C16.0598 11.9004 16.3289 12.1688 16.3291 12.5V13.2637H17.0918C17.423 13.2637 17.6922 13.5321 17.6924 13.8633C17.6922 14.1945 17.423 14.4639 17.0918 14.4639H16.3291V15.2266C16.3289 15.5578 16.0598 15.8271 15.7285 15.8271C15.3975 15.8269 15.1291 15.5576 15.1289 15.2266V14.4639H14.3652C14.0342 14.4637 13.7658 14.1943 13.7656 13.8633C13.7659 13.5322 14.0342 13.2639 14.3652 13.2637H15.1289V12.5C15.1291 12.1689 15.3975 11.9006 15.7285 11.9004ZM22.0908 11.9004C22.4221 11.9004 22.6912 12.1688 22.6914 12.5V12.8096H23C23.3313 12.8097 23.5996 13.0779 23.5996 13.4092C23.5994 13.7403 23.3311 14.0087 23 14.0088H22.6914V14.3184C22.6911 14.6495 22.422 14.918 22.0908 14.918C21.7598 14.9178 21.4915 14.6493 21.4912 14.3184V14.0088H21.1816C20.8506 14.0086 20.5822 13.7402 20.582 13.4092C20.5821 13.078 20.8505 12.8098 21.1816 12.8096H21.4912V12.5C21.4914 12.1689 21.7598 11.9006 22.0908 11.9004ZM10 1.25C12.8995 1.25 15.25 3.6005 15.25 6.5C15.25 9.3995 12.8995 11.75 10 11.75C7.1005 11.75 4.75 9.3995 4.75 6.5C4.75 3.6005 7.1005 1.25 10 1.25ZM10 2.75C7.92893 2.75 6.25 4.42893 6.25 6.5C6.25 8.57107 7.92893 10.25 10 10.25C12.0711 10.25 13.75 8.57107 13.75 6.5C13.75 4.42893 12.0711 2.75 10 2.75Z"/></symbol>
 <symbol id="icon-developer" viewBox="0 0 24 24"><path fill="currentColor" d="M9.5 14.25C9.94643 14.25 10.3785 14.2826 10.7949 14.3359C11.2058 14.3886 11.497 14.7649 11.4443 15.1758C11.3915 15.5864 11.0152 15.8769 10.6045 15.8242C10.2411 15.7776 9.87337 15.75 9.5 15.75C7.72137 15.75 6.13551 16.3062 5.00977 17.1709C3.8847 18.0352 3.25004 19.1766 3.25 20.3799V22C3.25 22.4142 2.91421 22.75 2.5 22.75C2.08579 22.75 1.75 22.4142 1.75 22V20.3799C1.75004 18.6132 2.68584 17.0646 4.0957 15.9814C5.50494 14.8988 7.41882 14.25 9.5 14.25ZM18.9072 10.9053C19.5515 10.9053 20.0816 11.3763 20.1865 11.9941L20.1875 11.9961L20.3076 12.7236C20.5844 12.85 20.8454 13.0038 21.0869 13.1807L21.7559 12.9287L21.7578 12.9277C22.364 12.6974 23.0255 12.9552 23.3398 13.4951L23.3428 13.501L23.7549 14.2236C24.0574 14.7695 23.9412 15.4691 23.4502 15.877L22.8926 16.3418C22.9079 16.4956 22.916 16.6514 22.916 16.8057C22.916 16.961 22.908 17.1155 22.8926 17.2686L23.4512 17.7344C23.9389 18.1412 24.0689 18.8424 23.749 19.3955L23.3398 20.1152C23.0255 20.655 22.3639 20.9129 21.7578 20.6826L21.7559 20.6816L21.0889 20.4307C20.8457 20.6095 20.5839 20.7624 20.3076 20.8877L20.1875 21.6113C20.0874 22.243 19.5417 22.705 18.9072 22.7051H18.0918C17.4476 22.7051 16.9166 22.234 16.8115 21.6162V21.6143L16.6904 20.8877C16.4135 20.7613 16.1527 20.6066 15.9111 20.4297L15.2422 20.6816L15.2412 20.6826C14.635 20.9132 13.9736 20.6551 13.6592 20.1152L13.6553 20.1104L13.2441 19.3867C12.9416 18.8411 13.0574 18.1423 13.5479 17.7344L14.1055 17.2686C14.0901 17.115 14.083 16.9598 14.083 16.8057C14.083 16.6501 14.091 16.495 14.1064 16.3418L13.5479 15.876C13.06 15.4692 12.9293 14.7681 13.249 14.2148L13.6592 13.4951C13.9736 12.9551 14.635 12.6972 15.2412 12.9277L15.9092 13.1807C16.1524 13.0018 16.4141 12.848 16.6904 12.7227L16.8105 12C16.9103 11.3679 17.457 10.9053 18.0918 10.9053H18.9072ZM17.96 13.3184C17.9193 13.5627 17.7479 13.7661 17.5137 13.8467C17.1305 13.9786 16.7822 14.1836 16.4834 14.4512C16.2959 14.619 16.0304 14.6688 15.7949 14.5801L14.8066 14.207L14.4355 14.8594L15.2607 15.5459C15.4496 15.7034 15.538 15.9519 15.4912 16.1934C15.4527 16.3922 15.4326 16.5964 15.4326 16.8057C15.4327 17.016 15.4525 17.2239 15.4902 17.415C15.5379 17.6571 15.4503 17.9065 15.2607 18.0645L14.4355 18.751L14.8066 19.4033L15.7949 19.0303C16.0288 18.9421 16.2921 18.9909 16.4795 19.1562C16.7831 19.4241 17.1338 19.6339 17.5137 19.7646C17.7479 19.8453 17.9194 20.0476 17.96 20.292L18.1367 21.3555H18.8613L19.0381 20.292C19.0787 20.0476 19.2502 19.8454 19.4844 19.7646C19.8676 19.6328 20.2158 19.4267 20.5146 19.1592C20.7022 18.9912 20.9685 18.9414 21.2041 19.0303L22.1914 19.4033L22.5625 18.751L21.7383 18.0645C21.5493 17.907 21.4611 17.6585 21.5078 17.417C21.5463 17.2184 21.5654 17.0146 21.5654 16.8057C21.5654 16.5952 21.5456 16.3866 21.5078 16.1953C21.4602 15.9533 21.5488 15.7039 21.7383 15.5459L22.5625 14.8594L22.1914 14.207L21.2041 14.5801C20.9703 14.6683 20.706 14.6194 20.5186 14.4541C20.215 14.1863 19.8642 13.9774 19.4844 13.8467C19.2502 13.7661 19.0788 13.5627 19.0381 13.3184L18.8613 12.2549H18.1367L17.96 13.3184ZM18.4951 14.9102C19.4617 14.9102 20.2451 15.6936 20.2451 16.6602C20.2449 17.6265 19.4615 18.4101 18.4951 18.4102C17.5288 18.41 16.7454 17.6265 16.7451 16.6602C16.7451 15.6936 17.5286 14.9103 18.4951 14.9102ZM18.4951 16.1602C18.219 16.1603 17.9951 16.384 17.9951 16.6602C17.9954 16.9361 18.2191 17.16 18.4951 17.1602C18.7712 17.1601 18.9949 16.9362 18.9951 16.6602C18.9951 16.3839 18.7713 16.1602 18.4951 16.1602ZM9.5 1.25C12.3995 1.25 14.75 3.6005 14.75 6.5C14.75 9.3995 12.3995 11.75 9.5 11.75C6.6005 11.75 4.25 9.3995 4.25 6.5C4.25 3.6005 6.6005 1.25 9.5 1.25ZM9.5 2.75C7.42893 2.75 5.75 4.42893 5.75 6.5C5.75 8.57107 7.42893 10.25 9.5 10.25C11.5711 10.25 13.25 8.57107 13.25 6.5C13.25 4.42893 11.5711 2.75 9.5 2.75Z"/></symbol>
 </defs>
-<!-- Kong Iconography: docs --><symbol id="ki-docs" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M3 0.25C1.48579 0.25 0.25 1.48579 0.25 3V8C0.25 8.41421 0.585786 8.75 1 8.75C1.41421 8.75 1.75 8.41421 1.75 8V3C1.75 2.31421 2.31421 1.75 3 1.75C3.68579 1.75 4.25 2.31421 4.25 3V21C4.25 22.5142 5.48579 23.75 7 23.75H21C22.5142 23.75 23.75 22.5142 23.75 21V18C23.75 17.5858 23.4142 17.25 23 17.25H19.75V3.125C19.75 1.58552 18.5564 0.25 17 0.25H3ZM5.44827 1.75C5.64107 2.12542 5.75 2.55044 5.75 3V21C5.75 21.6858 6.31421 22.25 7 22.25C7.68579 22.25 8.25 21.6858 8.25 21V18C8.25 17.5858 8.58579 17.25 9 17.25H18.25V3.125C18.25 2.32698 17.6436 1.75 17 1.75H5.44827ZM9.75 18.75H22.25V21C22.25 21.6858 21.6858 22.25 21 22.25H9.44827C9.64107 21.8746 9.75 21.4496 9.75 21V18.75Z" fill="currentColor"/><path fill-rule="evenodd" clip-rule="evenodd" d="M8.25 7C8.25 6.58579 8.58579 6.25 9 6.25H15C15.4142 6.25 15.75 6.58579 15.75 7C15.75 7.41421 15.4142 7.75 15 7.75H9C8.58579 7.75 8.25 7.41421 8.25 7Z" fill="currentColor"/><path fill-rule="evenodd" clip-rule="evenodd" d="M8.25 12C8.25 11.5858 8.58579 11.25 9 11.25H15C15.4142 11.25 15.75 11.5858 15.75 12C15.75 12.4142 15.4142 12.75 15 12.75H9C8.58579 12.75 8.25 12.4142 8.25 12Z" fill="currentColor"/></symbol></svg>
+<!-- Kong Iconography: docs --><symbol id="ki-docs" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M3 0.25C1.48579 0.25 0.25 1.48579 0.25 3V8C0.25 8.41421 0.585786 8.75 1 8.75C1.41421 8.75 1.75 8.41421 1.75 8V3C1.75 2.31421 2.31421 1.75 3 1.75C3.68579 1.75 4.25 2.31421 4.25 3V21C4.25 22.5142 5.48579 23.75 7 23.75H21C22.5142 23.75 23.75 22.5142 23.75 21V18C23.75 17.5858 23.4142 17.25 23 17.25H19.75V3.125C19.75 1.58552 18.5564 0.25 17 0.25H3ZM5.44827 1.75C5.64107 2.12542 5.75 2.55044 5.75 3V21C5.75 21.6858 6.31421 22.25 7 22.25C7.68579 22.25 8.25 21.6858 8.25 21V18C8.25 17.5858 8.58579 17.25 9 17.25H18.25V3.125C18.25 2.32698 17.6436 1.75 17 1.75H5.44827ZM9.75 18.75H22.25V21C22.25 21.6858 21.6858 22.25 21 22.25H9.44827C9.64107 21.8746 9.75 21.4496 9.75 21V18.75Z" fill="currentColor"/><path fill-rule="evenodd" clip-rule="evenodd" d="M8.25 7C8.25 6.58579 8.58579 6.25 9 6.25H15C15.4142 6.25 15.75 6.58579 15.75 7C15.75 7.41421 15.4142 7.75 15 7.75H9C8.58579 7.75 8.25 7.41421 8.25 7Z" fill="currentColor"/><path fill-rule="evenodd" clip-rule="evenodd" d="M8.25 12C8.25 11.5858 8.58579 11.25 9 11.25H15C15.4142 11.25 15.75 11.5858 15.75 12C15.75 12.4142 15.4142 12.75 15 12.75H9C8.58579 12.75 8.25 12.4142 8.25 12Z" fill="currentColor"/></symbol>
+<!-- Kong Iconography: strategy --><symbol id="ki-strategy" viewBox="0 0 24 24"><g clip-path="url(#kistrategy_clip0_8040_326489)"> <path d="M21.7822 15.7068C22.0936 15.3955 22.5988 15.3955 22.9102 15.7068C23.2214 16.0181 23.2214 16.5234 22.9102 16.8347L20.4365 19.3083L22.9102 21.782C23.2213 22.0934 23.2215 22.5986 22.9102 22.9099C22.5988 23.2211 22.0936 23.2211 21.7822 22.9099L19.3086 20.4363L16.835 22.9099C16.5236 23.2211 16.0184 23.2211 15.707 22.9099C15.3958 22.5986 15.3958 22.0934 15.707 21.782L18.1807 19.3083L15.707 16.8347C15.3957 16.5234 15.3958 16.0182 15.707 15.7068C16.0184 15.3954 16.5236 15.3955 16.835 15.7068L19.3086 18.1804L21.7822 15.7068ZM20.9707 1.81812C20.9735 1.81864 20.9767 1.81856 20.9795 1.81909C21.0399 1.83084 21.0977 1.85022 21.1523 1.87476C21.192 1.89255 21.2307 1.91363 21.2676 1.93823C21.2718 1.94105 21.2761 1.94412 21.2803 1.94702C21.3185 1.97365 21.3555 2.00373 21.3896 2.03784C21.423 2.07115 21.4514 2.108 21.4775 2.14526C21.4814 2.15069 21.4865 2.15538 21.4902 2.16089C21.5163 2.20015 21.5382 2.2416 21.5566 2.28394C21.5991 2.38141 21.624 2.48917 21.624 2.60229V8.67651C21.624 9.11687 21.2665 9.47437 20.8262 9.47437C20.3859 9.47425 20.0293 9.1168 20.0293 8.67651V4.52515L10.5947 13.9597C11.1632 14.7539 11.499 15.726 11.499 16.7771C11.499 19.4541 9.3293 21.6246 6.65234 21.6248C3.97531 21.6247 1.80472 19.4541 1.80469 16.7771C1.80476 14.1001 3.97534 11.9295 6.65234 11.9294C7.70207 11.9295 8.67325 12.2647 9.4668 12.8318L18.9004 3.39917H14.751C14.3109 3.39895 13.9543 3.04235 13.9541 2.60229C13.9542 2.16213 14.3108 1.80466 14.751 1.80444H20.8262C20.8755 1.80444 20.9239 1.80955 20.9707 1.81812ZM6.65234 13.5242C4.85606 13.5242 3.39949 14.9808 3.39941 16.7771C3.39945 18.5734 4.85603 20.03 6.65234 20.03C8.44858 20.0299 9.90426 18.5734 9.9043 16.7771C9.90426 15.8838 9.54397 15.0749 8.96094 14.4871C8.95752 14.4838 8.95356 14.4807 8.9502 14.4773C8.94683 14.4739 8.94374 14.47 8.94043 14.4666C8.35279 13.8846 7.54473 13.5243 6.65234 13.5242ZM6.59375 0.519287C6.90509 0.208044 7.41032 0.208074 7.72168 0.519287C8.03292 0.830647 8.03293 1.33586 7.72168 1.64722L5.24805 4.12085L7.72168 6.59448C8.03286 6.90588 8.03299 7.4111 7.72168 7.72241C7.41037 8.03373 6.90515 8.03359 6.59375 7.72241L4.12012 5.24878L1.64648 7.72241C1.33513 8.03366 0.829915 8.03365 0.518555 7.72241C0.207342 7.41105 0.207312 6.90583 0.518555 6.59448L2.99219 4.12085L0.518555 1.64722C0.207311 1.33582 0.207218 0.830623 0.518555 0.519287C0.829891 0.207951 1.33509 0.208043 1.64648 0.519287L4.12012 2.99292L6.59375 0.519287Z" fill="currentColor"/> </g> <defs> <clipPath id="kistrategy_clip0_8040_326489"> <rect width="24" height="24" fill="white"/> </clipPath> </defs></symbol>
+<!-- Kong Iconography: percentage --><symbol id="ki-percentage" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M11.8289 0.354048C12.0637 0.215516 12.3552 0.215304 12.5902 0.353494L15.4568 2.03918L18.7512 2.35339C19.0227 2.37928 19.2587 2.55044 19.3676 2.8004L20.6913 5.83832L23.1771 8.03838C23.3816 8.21934 23.4715 8.49714 23.412 8.76361L22.6885 12L23.412 15.2364C23.4715 15.5029 23.3816 15.7807 23.1771 15.9616L20.6913 18.1617L19.3676 21.1996C19.2586 21.4496 19.0225 21.6208 18.751 21.6466L15.4496 21.9606L14.6695 22.427L12.5895 23.6469C12.3547 23.7846 12.0637 23.7843 11.8292 23.6461L9.75921 22.4261L8.97226 21.9607L5.67881 21.6466C5.40738 21.6207 5.17138 21.4496 5.06246 21.1996L3.73872 18.1617L1.25295 15.9616C1.04848 15.7807 0.958518 15.5029 1.01808 15.2364L1.74151 12L1.01808 8.76361C0.958518 8.49714 1.04848 8.21934 1.25295 8.03838L3.73872 5.83832L5.06246 2.8004C5.17138 2.55044 5.40738 2.37928 5.67881 2.35339L8.97266 2.03923L11.8289 0.354048ZM12.2107 1.87043L9.59113 3.41595C9.49646 3.47181 9.39066 3.50618 9.28123 3.51661L6.26108 3.80466L5.04758 6.5896C5.00393 6.68977 4.93892 6.7792 4.85709 6.85162L2.5785 8.86831L3.24196 11.8364C3.26604 11.9441 3.26604 12.0559 3.24196 12.1636L2.5785 15.1317L4.85709 17.1484C4.93892 17.2208 5.00393 17.3102 5.04758 17.4104L6.26108 20.1953L9.28123 20.4834C9.39092 20.4938 9.49696 20.5284 9.5918 20.5844L10.5218 21.1344L12.2109 22.13L13.9052 21.1363L13.9106 21.1331L14.8252 20.5863C14.9208 20.5291 15.0281 20.4939 15.139 20.4834L18.169 20.1952L19.3825 17.4104C19.4261 17.3102 19.4911 17.2208 19.5729 17.1484L21.8515 15.1317L21.1881 12.1636C21.164 12.0559 21.164 11.9441 21.1881 11.8364L21.8515 8.86831L19.5729 6.85162C19.4911 6.7792 19.4261 6.68977 19.3825 6.5896L18.169 3.80466L15.1488 3.51661C15.0397 3.50621 14.9343 3.47204 14.8398 3.41651L12.2107 1.87043Z" fill="currentColor"/> <path fill-rule="evenodd" clip-rule="evenodd" d="M16.7403 7.46967C17.0332 7.76256 17.0332 8.23744 16.7403 8.53033L8.74029 16.5303C8.4474 16.8232 7.97252 16.8232 7.67963 16.5303C7.38674 16.2374 7.38674 15.7626 7.67963 15.4697L15.6796 7.46967C15.9725 7.17678 16.4474 7.17678 16.7403 7.46967Z" fill="currentColor"/> <path fill-rule="evenodd" clip-rule="evenodd" d="M15.71 14.75C16.1242 14.75 16.46 15.0858 16.46 15.5V15.51C16.46 15.9242 16.1242 16.26 15.71 16.26C15.2957 16.26 14.96 15.9242 14.96 15.51V15.5C14.96 15.0858 15.2957 14.75 15.71 14.75Z" fill="currentColor"/> <path fill-rule="evenodd" clip-rule="evenodd" d="M8.70996 7.75C9.12417 7.75 9.45996 8.08579 9.45996 8.5V8.51C9.45996 8.92421 9.12417 9.26 8.70996 9.26C8.29575 9.26 7.95996 8.92421 7.95996 8.51V8.5C7.95996 8.08579 8.29575 7.75 8.70996 7.75Z" fill="currentColor"/></symbol>
+<!-- Kong Iconography: wifi --><symbol id="ki-wifi" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M11.9998 18.2402C12.414 18.2402 12.7498 18.576 12.7498 18.9902V19C12.7498 19.4142 12.414 19.75 11.9998 19.75C11.5856 19.75 11.2498 19.4142 11.2498 19V18.9902C11.2498 18.576 11.5856 18.2402 11.9998 18.2402ZM11.95 14.25C13.5967 14.25 15.1281 14.7587 16.3836 15.6475C16.7216 15.8868 16.8016 16.3553 16.5623 16.6934C16.323 17.0314 15.8545 17.1114 15.5164 16.8721C14.5119 16.161 13.2832 15.75 11.95 15.75C10.6166 15.75 9.38597 16.1608 8.37969 16.8643C8.04026 17.1016 7.57311 17.019 7.33574 16.6797C7.09846 16.3403 7.18101 15.8731 7.52031 15.6357C8.77398 14.7593 10.3035 14.25 11.95 14.25ZM11.9598 9.25C15.1984 9.2501 18.1543 10.4507 20.3973 12.4385C20.707 12.7132 20.7352 13.1871 20.4607 13.4971C20.1861 13.807 19.7121 13.836 19.4022 13.5615C17.4253 11.8095 14.8208 10.7501 11.9598 10.75C9.0995 10.75 6.50379 11.8086 4.51543 13.5625C4.2048 13.8365 3.73083 13.8067 3.45684 13.4961C3.18288 13.1855 3.21262 12.7115 3.52324 12.4375C5.77488 10.4514 8.72005 9.25 11.9598 9.25ZM11.95 4.25C16.3043 4.25004 20.335 5.83714 23.4354 8.46777C23.7512 8.73576 23.7893 9.20955 23.5213 9.52539C23.2533 9.84088 22.7804 9.87998 22.4647 9.6123C19.6251 7.20301 15.9356 5.75004 11.95 5.75C7.96334 5.75 4.31357 7.1836 1.48418 9.57324C1.16777 9.84048 0.693853 9.80071 0.426565 9.48438C0.159333 9.16797 0.199109 8.69405 0.515432 8.42676C3.60602 5.81646 7.59672 4.25 11.95 4.25Z" fill="currentColor"/></symbol>
+<!-- Kong Iconography: manufacturing --><symbol id="ki-manufacturing" viewBox="0 0 24 24"><g clip-path="url(#kimanufacturing_clip0_8040_328571)"> <path d="M23.0771 0.253906C23.4551 0.292528 23.75 0.611834 23.75 1V23C23.75 23.4142 23.4142 23.75 23 23.75H1C0.585786 23.75 0.25 23.4142 0.25 23V8L0.255859 7.90918C0.281423 7.69958 0.394149 7.50857 0.569336 7.38574C0.769591 7.24548 1.02605 7.21153 1.25586 7.29492L11.25 10.9287V8L11.2559 7.90918C11.2814 7.69958 11.3941 7.50857 11.5693 7.38574C11.7696 7.24548 12.0261 7.21153 12.2559 7.29492L18.25 9.47461V1L18.2539 0.922852C18.2925 0.544882 18.6118 0.25 19 0.25H23L23.0771 0.253906ZM16.75 17.75V22.25H22.25V17.75H16.75ZM8.75 22.25H15.25V17.75H8.75V22.25ZM1.75 22.25H7.25V17.75H1.75V22.25ZM12.75 12C12.75 12.2445 12.6309 12.4739 12.4307 12.6143C12.2304 12.7545 11.9739 12.7885 11.7441 12.7051L1.75 9.07031V16.25H22.25V12.5254L18.7764 11.2617C18.7453 11.252 18.7148 11.2421 18.6855 11.2285L12.75 9.07031V12ZM19.75 10.0195L22.25 10.9287V1.75H19.75V10.0195Z" fill="currentColor"/> </g> <defs> <clipPath id="kimanufacturing_clip0_8040_328571"> <rect width="24" height="24" fill="white"/> </clipPath> </defs></symbol>
+<!-- Kong Iconography: deployment --><symbol id="ki-deployment" viewBox="0 0 24 24"><path d="M17.75 1C20.3734 1 22.5 3.12665 22.5 5.75V17.75C22.5 20.3734 20.3734 22.5 17.75 22.5H5.75C3.12665 22.5 1 20.3734 1 17.75V5.75C1 3.12665 3.12665 1 5.75 1H17.75ZM5.75 2.5C3.95507 2.5 2.5 3.95507 2.5 5.75V17.75C2.5 19.5449 3.95507 21 5.75 21H17.75C19.5449 21 21 19.5449 21 17.75V5.75C21 3.95507 19.5449 2.5 17.75 2.5H5.75ZM12.5693 6.24121C12.8504 5.93699 13.3247 5.91813 13.6289 6.19922C13.9331 6.48028 13.9519 6.95456 13.6709 7.25879L10.2139 11H14.5C14.7907 11 15.0551 11.1685 15.1787 11.4316C15.3021 11.6948 15.2628 12.0058 15.0771 12.2295L10.9268 17.2295C10.6622 17.5478 10.1897 17.5915 9.87109 17.3271C9.55253 17.0627 9.50838 16.5902 9.77246 16.2715L12.9033 12.5H8.5C8.20204 12.5 7.93194 12.3238 7.8125 12.0508C7.69309 11.7778 7.74707 11.46 7.94922 11.2412L12.5693 6.24121Z" fill="currentColor"/></symbol>
+<!-- Kong Iconography: service-hub --><symbol id="ki-service-hub" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M11.1708 11.1708L11.1708 3C11.1708 2.0335 10.3873 1.25 9.42084 1.25H3C2.0335 1.25 1.25 2.0335 1.25 3L1.25 9.42084C1.25 10.3873 2.0335 11.1708 3 11.1708L11.1708 11.1708ZM9.67084 3L9.67084 9.67084L3 9.67084C2.86193 9.67084 2.75 9.55891 2.75 9.42084L2.75 3C2.75 2.86193 2.86193 2.75 3 2.75L9.42084 2.75C9.55891 2.75 9.67084 2.86193 9.67084 3Z" fill="currentColor"/> <path fill-rule="evenodd" clip-rule="evenodd" d="M12.8295 11.1708H21.0003C21.9668 11.1708 22.7503 10.3873 22.7503 9.42084V3.00001C22.7503 2.03351 21.9668 1.25001 21.0003 1.25001L14.5795 1.25001C13.613 1.25001 12.8295 2.03351 12.8295 3.00001V11.1708ZM21.0003 9.67084H14.3295V3.00001C14.3295 2.86194 14.4414 2.75001 14.5795 2.75001L21.0003 2.75001C21.1384 2.75001 21.2503 2.86194 21.2503 3.00001V9.42084C21.2503 9.55891 21.1384 9.67084 21.0003 9.67084Z" fill="currentColor"/> <path fill-rule="evenodd" clip-rule="evenodd" d="M11.1709 12.829V20.9998C11.1709 21.9663 10.3874 22.7498 9.42093 22.7498H3.00009C2.0336 22.7498 1.25009 21.9663 1.25009 20.9998L1.25009 14.579C1.25009 13.6125 2.0336 12.829 3.00009 12.829H11.1709ZM9.67093 14.329H3.00009C2.86202 14.329 2.75009 14.4409 2.75009 14.579L2.75009 20.9998C2.75009 21.1379 2.86202 21.2498 3.00009 21.2498H9.42093C9.559 21.2498 9.67093 21.1379 9.67093 20.9998V14.329Z" fill="currentColor"/> <path fill-rule="evenodd" clip-rule="evenodd" d="M12.8295 12.829V20.9998C12.8295 21.9663 13.613 22.7498 14.5795 22.7498H21.0003C21.9668 22.7498 22.7503 21.9663 22.7503 20.9998V14.579C22.7503 13.6125 21.9668 12.829 21.0003 12.829H12.8295ZM14.3295 20.9998V14.329H21.0003C21.1384 14.329 21.2503 14.4409 21.2503 14.579V20.9998C21.2503 21.1379 21.1384 21.2498 21.0003 21.2498H14.5795C14.4414 21.2498 14.3295 21.1379 14.3295 20.9998Z" fill="currentColor"/></symbol>
+<!-- Kong Iconography: oss --><symbol id="ki-oss" viewBox="0 0 24 24"><g clip-path="url(#kioss_clip0_8040_325477)"> <path fill-rule="evenodd" clip-rule="evenodd" d="M14.3799 2.35962C18.2898 -0.10035 21.2597 -0.659646 22.7197 0.790281C24.3095 2.38009 23.34 5.63569 21.1318 9.14087C22.0371 12.4182 21.2069 16.0824 18.6396 18.6497C16.7396 20.5497 14.25 21.5002 11.75 21.5002C10.87 21.5002 9.98985 21.3799 9.12986 21.1399C9.17059 21.1139 9.21022 21.086 9.25095 21.0598C6.90158 22.5544 4.65776 23.5001 2.9404 23.5002L2.95017 23.51C2.08017 23.51 1.33978 23.26 0.79978 22.72C-0.659229 21.2607 -0.101586 18.2922 2.37497 14.3655C1.47089 11.089 2.30137 7.42834 4.87009 4.85962C7.43794 2.29195 11.0965 1.46191 14.372 2.3645C14.3746 2.36287 14.3772 2.36122 14.3799 2.35962ZM3.05955 16.1448C1.39653 19.1004 1.22864 21.0178 1.86033 21.6497C2.55513 22.3445 4.60524 21.9919 7.36521 20.4475C6.467 19.9978 5.61875 19.3983 4.87009 18.6497C4.11683 17.8964 3.51416 17.0487 3.05955 16.1448ZM9.97947 20.5813C10.013 20.5586 10.0465 20.5358 10.0801 20.5129C10.0465 20.5358 10.013 20.5586 9.97947 20.5813ZM10.3886 20.2991C10.4578 20.2507 10.5272 20.202 10.5967 20.1526C10.5273 20.2019 10.4579 20.2506 10.3886 20.2991ZM19.9502 10.8821C18.7345 12.5539 17.2925 14.2301 15.7597 15.76C14.2066 17.3131 12.5064 18.7734 10.8125 19.9983C10.8347 19.9822 10.8576 19.9667 10.8799 19.9504C13.2798 20.2104 15.7598 19.42 17.5898 17.5901C19.4193 15.7606 20.1995 13.2814 19.9502 10.8821ZM19.7373 8.55688C19.6601 8.6768 19.5813 8.79821 19.5 8.92016C19.1 7.83016 18.4698 6.80016 17.5898 5.92016C14.373 2.70339 9.15045 2.70004 5.92966 5.9104L5.63767 6.21802C2.71339 9.45529 2.81034 14.461 5.92966 17.5803C6.79909 18.4597 7.82853 19.0895 8.92771 19.4895C10.6931 18.3221 12.6658 16.7338 14.7099 14.6897C16.8889 12.5107 18.5518 10.4115 19.7373 8.55688ZM20.7627 9.71313C20.8124 9.63819 20.8616 9.56338 20.9101 9.48852C20.8615 9.56331 20.8124 9.63818 20.7627 9.71313ZM21.6699 1.84009C21.0371 1.2074 19.1062 1.37675 16.1484 3.04712C17.0546 3.50208 17.9052 4.10468 18.6601 4.85962C19.4095 5.60898 20.0091 6.45851 20.459 7.35766C22.0083 4.59253 22.3654 2.53558 21.6699 1.84009ZM8.62693 19.6868C8.72498 19.6238 8.82345 19.5591 8.92283 19.4934C8.82368 19.5595 8.72473 19.6234 8.62693 19.6868Z" fill="currentColor"/> </g> <defs> <clipPath id="kioss_clip0_8040_325477"> <rect width="23.51" height="23.51" fill="white"/> </clipPath> </defs></symbol></svg>
 
 <nav class="nr" id="nr" aria-label="Products">
   <button type="button" class="nr-b nr-home" data-rail="kong" title="Kong"><svg viewBox="0 0 153 137" aria-hidden="true"><use href="#kong-mark" width="153" height="137"/></svg><span>Kong</span></button>
   <button type="button" class="nr-b" data-rail="ai" title="AI"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-professional"/></svg><span>AI</span></button>
   <button type="button" class="nr-b" data-rail="api" title="API"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-build-anywhere"/></svg><span>API</span></button>
+  <button type="button" class="nr-b" data-rail="usecase" title="Use cases" aria-label="Use cases"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-strategy"/></svg><span class="nr-lb" aria-hidden="true">Use<br>cases</span></button>
   <span class="nr-gap"></span>
   <div class="ne-seg" id="ne-seg" role="radiogroup" aria-label="Edition">
     <button type="button" role="radio" data-ed="enterprise" title="Kong Enterprise · 자체 운영(On-prem)"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-onprem"/></svg><span>EE</span></button>
@@ -10907,6 +10999,352 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
 </section>
 </div>
 
+<!-- ===== Use cases 레일 (achive/plans/usecase-rail.md) ===== -->
+<div class="page" id="p-uc-map" data-rail="usecase" data-rgroup="개요" data-icon="strategy" data-label="Use case 맵">
+
+<section class="sec hero" id="uc-map" data-title="산업 × 주제">
+  <div class="eyebrow">Use cases</div>
+  <h1>산업별 도입 과제와 해결 주제</h1>
+  <p class="lead">국내 고객이 실제로 요구한 과제를 업종과 주제로 정리했습니다. 점은 해당 업종에서 요구가 확인된 주제입니다.</p>
+  <div class="uc-mx-wrap"><table class="uc-mx"><thead><tr><th scope="col"></th><th scope="col"><a class="uc-mx-col" id="uc-c-t1" href="#uc-t1"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-identity"/></svg><span class="uc-mx-lb">접근 통제 · Shadow AI</span></a></th><th scope="col"><a class="uc-mx-col" id="uc-c-t2" href="#uc-t2"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-routing"/></svg><span class="uc-mx-lb">멀티모델 라우팅 · 가용성</span></a></th><th scope="col"><a class="uc-mx-col" id="uc-c-t3" href="#uc-t3"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-shield-check"/></svg><span class="uc-mx-lb">개인정보 보호 · 가드레일</span></a></th><th scope="col"><a class="uc-mx-col" id="uc-c-t4" href="#uc-t4"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-percentage"/></svg><span class="uc-mx-lb">비용 · 토큰 거버넌스</span></a></th><th scope="col"><a class="uc-mx-col" id="uc-c-t5" href="#uc-t5"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-ai-runner"/></svg><span class="uc-mx-lb">에이전트 · MCP 통제</span></a></th><th scope="col"><a class="uc-mx-col" id="uc-c-t6" href="#uc-t6"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-onprem"/></svg><span class="uc-mx-lb">폐쇄망 · 하이브리드 운영</span></a></th><th scope="col"><a class="uc-mx-col" id="uc-c-t7" href="#uc-t7"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-dev-portal"/></svg><span class="uc-mx-lb">API 권한 관리 · 대외 개방</span></a></th><th scope="col"><a class="uc-mx-col" id="uc-c-t8" href="#uc-t8"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-oss"/></svg><span class="uc-mx-lb">OSS → Enterprise 전환</span></a></th></tr></thead><tbody>
+<tr><th scope="row"><a class="uc-mx-row" id="uc-r-fin" href="#uc-fin"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-saving"/></svg><span><b>금융</b><small>은행 · 증권 · 보험 · 핀테크</small></span></a></th><td><span class="uc-no" aria-hidden="true"></span></td><td><a class="uc-dot" href="#uc-t2" data-uc-ind="fin" aria-labelledby="uc-r-fin uc-c-t2"></a></td><td><a class="uc-dot" href="#uc-t3" data-uc-ind="fin" aria-labelledby="uc-r-fin uc-c-t3"></a></td><td><a class="uc-dot" href="#uc-t4" data-uc-ind="fin" aria-labelledby="uc-r-fin uc-c-t4"></a></td><td><span class="uc-no" aria-hidden="true"></span></td><td><a class="uc-dot" href="#uc-t6" data-uc-ind="fin" aria-labelledby="uc-r-fin uc-c-t6"></a></td><td><span class="uc-no" aria-hidden="true"></span></td><td><span class="uc-no" aria-hidden="true"></span></td></tr>
+<tr><th scope="row"><a class="uc-mx-row" id="uc-r-tel" href="#uc-tel"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-wifi"/></svg><span><b>통신</b><small>이동통신 · 유선 · 미디어</small></span></a></th><td><span class="uc-no" aria-hidden="true"></span></td><td><a class="uc-dot" href="#uc-t2" data-uc-ind="tel" aria-labelledby="uc-r-tel uc-c-t2"></a></td><td><span class="uc-no" aria-hidden="true"></span></td><td><a class="uc-dot" href="#uc-t4" data-uc-ind="tel" aria-labelledby="uc-r-tel uc-c-t4"></a></td><td><span class="uc-no" aria-hidden="true"></span></td><td><span class="uc-no" aria-hidden="true"></span></td><td><a class="uc-dot" href="#uc-t7" data-uc-ind="tel" aria-labelledby="uc-r-tel uc-c-t7"></a></td><td><span class="uc-no" aria-hidden="true"></span></td></tr>
+<tr><th scope="row"><a class="uc-mx-row" id="uc-r-mfg" href="#uc-mfg"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-manufacturing"/></svg><span><b>제조 · 반도체</b><small>전자 · 반도체 · 소재 · 에너지</small></span></a></th><td><a class="uc-dot" href="#uc-t1" data-uc-ind="mfg" aria-labelledby="uc-r-mfg uc-c-t1"></a></td><td><span class="uc-no" aria-hidden="true"></span></td><td><a class="uc-dot" href="#uc-t3" data-uc-ind="mfg" aria-labelledby="uc-r-mfg uc-c-t3"></a></td><td><a class="uc-dot" href="#uc-t4" data-uc-ind="mfg" aria-labelledby="uc-r-mfg uc-c-t4"></a></td><td><span class="uc-no" aria-hidden="true"></span></td><td><span class="uc-no" aria-hidden="true"></span></td><td><span class="uc-no" aria-hidden="true"></span></td><td><a class="uc-dot" href="#uc-t8" data-uc-ind="mfg" aria-labelledby="uc-r-mfg uc-c-t8"></a></td></tr>
+<tr><th scope="row"><a class="uc-mx-row" id="uc-r-pub" href="#uc-pub"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-deployment"/></svg><span><b>공공</b><small>중앙부처 · 공공기관</small></span></a></th><td><a class="uc-dot" href="#uc-t1" data-uc-ind="pub" aria-labelledby="uc-r-pub uc-c-t1"></a></td><td><span class="uc-no" aria-hidden="true"></span></td><td><a class="uc-dot" href="#uc-t3" data-uc-ind="pub" aria-labelledby="uc-r-pub uc-c-t3"></a></td><td><span class="uc-no" aria-hidden="true"></span></td><td><span class="uc-no" aria-hidden="true"></span></td><td><span class="uc-no" aria-hidden="true"></span></td><td><a class="uc-dot" href="#uc-t7" data-uc-ind="pub" aria-labelledby="uc-r-pub uc-c-t7"></a></td><td><span class="uc-no" aria-hidden="true"></span></td></tr>
+<tr><th scope="row"><a class="uc-mx-row" id="uc-r-plat" href="#uc-plat"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-service-hub"/></svg><span><b>플랫폼 · IT</b><small>인터넷 서비스 · 핀테크 플랫폼</small></span></a></th><td><a class="uc-dot" href="#uc-t1" data-uc-ind="plat" aria-labelledby="uc-r-plat uc-c-t1"></a></td><td><span class="uc-no" aria-hidden="true"></span></td><td><span class="uc-no" aria-hidden="true"></span></td><td><span class="uc-no" aria-hidden="true"></span></td><td><a class="uc-dot" href="#uc-t5" data-uc-ind="plat" aria-labelledby="uc-r-plat uc-c-t5"></a></td><td><span class="uc-no" aria-hidden="true"></span></td><td><a class="uc-dot" href="#uc-t7" data-uc-ind="plat" aria-labelledby="uc-r-plat uc-c-t7"></a></td><td><span class="uc-no" aria-hidden="true"></span></td></tr>
+  </tbody></table></div>
+  <div class="uc-legend"><span><i class="uc-dot-k" aria-hidden="true"></i>요구가 확인된 주제</span><span>행은 산업 페이지, 열과 점은 주제 페이지로 이동합니다.</span></div>
+</section>
+</div>
+<div class="page" id="p-uc-fin" data-rail="usecase" data-rgroup="산업별" data-icon="saving" data-label="금융">
+
+<section class="sec hero" id="uc-fin-bg" data-title="도입 배경">
+  <div class="eyebrow">은행 · 증권 · 보험 · 핀테크</div>
+  <h1>금융 도입 배경과 효과</h1>
+  <p class="lead">망분리 · 개인정보 규제 아래에서 AI를 안전하게 여는 것이 출발점입니다.</p>
+  <h2 class="uc-h">도입 배경</h2>
+  <ol class="uc-bg"><li><em>01</em><b>폐쇄망 · 완전 온프레미스</b><span>인터넷 단절 환경에서 설치 · 기동 · 라이선스 검증과 DB-less 운영 요구</span></li><li><em>02</em><b>국내 특화 민감정보</b><span>주민등록번호 · 계좌번호 · 보험계약번호의 외부 LLM 유출 방지</span></li><li><em>03</em><b>부서별 모델 접근</b><span>부서마다 다른 모델 · 토큰 한도</span></li><li><em>04</em><b>금융권 AI 평가기준</b><span>AI 에이전트 평가기준 · ISMS-P를 자체 호스팅 범위에서 충족</span></li></ol>
+  <p class="uc-reg" data-show-lang="ko">관련 규제 · <a href="#sec/x-fsi">금보원 AI 에이전트 평가기준 ↗</a> · <a href="#sec/x-map">규제-Kong 기능 매핑 ↗</a></p>
+</section>
+
+<section class="sec" id="uc-fin-fx" data-title="효과" data-show-lang="ko">
+  <h2>효과</h2>
+  <div class="uc-fx"><div class="uc-fx-hd">과제</div><span></span><div class="uc-fx-hd">Kong 적용</div><span></span><div class="uc-fx-hd">확인된 결과</div><div class="uc-fx-p">폐쇄망 운영</div><i aria-hidden="true">→</i><div class="uc-fx-s">CP · DP 분리, DP 단독 배포</div><i aria-hidden="true">→</i><div class="uc-fx-r">설치 · 기동 · 라이선스 검증 통과</div><div class="uc-fx-p">민감정보 유출</div><i aria-hidden="true">→</i><div class="uc-fx-s">AI PII Sanitizer · 가드레일</div><i aria-hidden="true">→</i><div class="uc-fx-r">한국어 PII 탐지 · 마스킹 검증</div><div class="uc-fx-p">장애 대응</div><i aria-hidden="true">→</i><div class="uc-fx-s">Health Check · Retry · 폴백</div><i aria-hidden="true">→</i><div class="uc-fx-r">LLM · 노드 · CP 장애 Failover 검증</div><div class="uc-fx-p">부서별 통제</div><i aria-hidden="true">→</i><div class="uc-fx-s">ACL · AI Rate Limiting Advanced</div><i aria-hidden="true">→</i><div class="uc-fx-r">부서별 토큰 한도 시연</div></div>
+  <p class="note">결과는 국내 기술 검증에서 확인한 항목입니다. 고객사는 업종 단위로 익명화했습니다.</p>
+</section>
+
+<section class="sec" id="uc-fin-rel" data-title="관련 사례 · 동선">
+  <h2>관련 사례 · 동선</h2>
+  <div class="uc-rel"><a class="uc-rel-it" href="#uc-t6"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-onprem"/></svg><span>폐쇄망 · 하이브리드 운영</span></a><a class="uc-rel-it" href="#uc-t3"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-shield-check"/></svg><span>개인정보 보호 · 가드레일</span></a><a class="uc-rel-it" href="#uc-t2"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-routing"/></svg><span>멀티모델 라우팅 · 가용성</span></a><a class="uc-rel-it" href="#uc-t4"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-percentage"/></svg><span>비용 · 토큰 거버넌스</span></a></div>
+  <h3 class="uc-h3">추천 발표 동선</h3>
+  <ol class="uc-path"><li><a href="#uc-t6">폐쇄망 · 하이브리드 운영</a></li><li><a href="#uc-t3">개인정보 보호 · 가드레일</a></li><li class="out"><a href="#sec">보안 및 규제 매핑</a></li><li class="out"><a href="#infra">인프라 구성</a></li><li class="out"><a href="#license">라이선스 모델</a></li></ol>
+</section>
+</div>
+<div class="page" id="p-uc-tel" data-rail="usecase" data-rgroup="산업별" data-icon="wifi" data-label="통신">
+
+<section class="sec hero" id="uc-tel-bg" data-title="도입 배경">
+  <div class="eyebrow">이동통신 · 유선 · 미디어</div>
+  <h1>통신 도입 배경과 효과</h1>
+  <p class="lead">수천 명 규모의 AI 사용을 보이게 만드는 것이 출발점입니다.</p>
+  <h2 class="uc-h">도입 배경</h2>
+  <ol class="uc-bg"><li><em>01</em><b>토큰 사용량 가시화</b><span>조직 · 팀 · 개인 단위 토큰 사용량 파악</span></li><li><em>02</em><b>멀티 모델 통합</b><span>외부 모델과 사내 모델을 하나의 인터페이스로 호출</span></li><li><em>03</em><b>APIM 분석 · 대외 개방</b><span>API별 · 사용자별 요청 분석과 대외 API 제공</span></li></ol>
+  
+</section>
+
+<section class="sec" id="uc-tel-fx" data-title="효과" data-show-lang="ko">
+  <h2>효과</h2>
+  <div class="uc-fx"><div class="uc-fx-hd">과제</div><span></span><div class="uc-fx-hd">Kong 적용</div><span></span><div class="uc-fx-hd">확인된 결과</div><div class="uc-fx-p">사용량 불투명</div><i aria-hidden="true">→</i><div class="uc-fx-s">Prometheus · Grafana 연동</div><i aria-hidden="true">→</i><div class="uc-fx-r">조직 · 팀 · 개인 대시보드 정의 제공</div><div class="uc-fx-p">예산 초과</div><i aria-hidden="true">→</i><div class="uc-fx-s">Consumer별 토큰 한도</div><i aria-hidden="true">→</i><div class="uc-fx-r">수천 Consumer 규모 시뮬레이션</div><div class="uc-fx-p">모델 분산</div><i aria-hidden="true">→</i><div class="uc-fx-s">AI Proxy Advanced</div><i aria-hidden="true">→</i><div class="uc-fx-r">단일 엔드포인트로 다중 모델 연동</div></div>
+  <p class="note">결과는 국내 기술 검증에서 확인한 항목입니다. 고객사는 업종 단위로 익명화했습니다.</p>
+</section>
+
+<section class="sec" id="uc-tel-rel" data-title="관련 사례 · 동선">
+  <h2>관련 사례 · 동선</h2>
+  <div class="uc-rel"><a class="uc-rel-it" href="#uc-t4"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-percentage"/></svg><span>비용 · 토큰 거버넌스</span></a><a class="uc-rel-it" href="#uc-t2"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-routing"/></svg><span>멀티모델 라우팅 · 가용성</span></a><a class="uc-rel-it" href="#uc-t7"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-dev-portal"/></svg><span>API 권한 관리 · 대외 개방</span></a></div>
+  <h3 class="uc-h3">추천 발표 동선</h3>
+  <ol class="uc-path"><li><a href="#uc-t4">비용 · 토큰 거버넌스</a></li><li><a href="#uc-t2">멀티모델 라우팅 · 가용성</a></li><li class="out"><a href="#aimgmt">AI Management</a></li><li class="out"><a href="#apigw">API Gateway</a></li><li class="out"><a href="#license">라이선스 모델</a></li></ol>
+</section>
+</div>
+<div class="page" id="p-uc-mfg" data-rail="usecase" data-rgroup="산업별" data-icon="manufacturing" data-label="제조 · 반도체">
+
+<section class="sec hero" id="uc-mfg-bg" data-title="도입 배경">
+  <div class="eyebrow">전자 · 반도체 · 소재 · 에너지</div>
+  <h1>제조 · 반도체 도입 배경과 효과</h1>
+  <p class="lead">수만 명 · 수백 개 AI 자산을 사람 단위로 식별하는 것이 출발점입니다.</p>
+  <h2 class="uc-h">도입 배경</h2>
+  <ol class="uc-bg"><li><em>01</em><b>대규모 사용자</b><span>수만 명 규모와 잦은 부서 변동으로 Consumer 개별 등록이 어려움</span></li><li><em>02</em><b>호출 주체 식별</b><span>공급자 단일 IAM 키로는 실제 호출자가 남지 않음</span></li><li><em>03</em><b>사용자별 예산</b><span>사용자 단위 월 비용 예산 적용</span></li><li><em>04</em><b>사내 보안가이드</b><span>생성형 AI 보안가이드 준수와 벤더 종속 방지</span></li></ol>
+  
+</section>
+
+<section class="sec" id="uc-mfg-fx" data-title="효과" data-show-lang="ko">
+  <h2>효과</h2>
+  <div class="uc-fx"><div class="uc-fx-hd">과제</div><span></span><div class="uc-fx-hd">Kong 적용</div><span></span><div class="uc-fx-hd">확인된 결과</div><div class="uc-fx-p">호출자 식별 불가</div><i aria-hidden="true">→</i><div class="uc-fx-s">인증 결과 헤더 기반 식별 · 로그</div><i aria-hidden="true">→</i><div class="uc-fx-r">호출자 단위 감사</div><div class="uc-fx-p">비용 통제</div><i aria-hidden="true">→</i><div class="uc-fx-s">AI Rate Limiting Advanced(비용 기준)</div><i aria-hidden="true">→</i><div class="uc-fx-r">사용자별 예산 적용</div><div class="uc-fx-p">테넌트 분리</div><i aria-hidden="true">→</i><div class="uc-fx-s">Enterprise Workspaces · RBAC</div><i aria-hidden="true">→</i><div class="uc-fx-r">단일 클러스터 안 논리 격리</div></div>
+  <p class="note">결과는 국내 기술 검증에서 확인한 항목입니다. 고객사는 업종 단위로 익명화했습니다.</p>
+</section>
+
+<section class="sec" id="uc-mfg-rel" data-title="관련 사례 · 동선">
+  <h2>관련 사례 · 동선</h2>
+  <div class="uc-rel"><a class="uc-rel-it" href="#uc-t1"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-identity"/></svg><span>접근 통제 · Shadow AI</span></a><a class="uc-rel-it" href="#uc-t4"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-percentage"/></svg><span>비용 · 토큰 거버넌스</span></a><a class="uc-rel-it" href="#uc-t8"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-oss"/></svg><span>OSS → Enterprise 전환</span></a><a class="uc-rel-it" href="#uc-t3"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-shield-check"/></svg><span>개인정보 보호 · 가드레일</span></a></div>
+  <h3 class="uc-h3">추천 발표 동선</h3>
+  <ol class="uc-path"><li><a href="#uc-t1">접근 통제 · Shadow AI</a></li><li><a href="#uc-t4">비용 · 토큰 거버넌스</a></li><li><a href="#uc-t8">OSS → Enterprise 전환</a></li><li class="out"><a href="#sec">보안 및 규제 매핑</a></li><li class="out"><a href="#infra">인프라 구성</a></li></ol>
+</section>
+</div>
+<div class="page" id="p-uc-pub" data-rail="usecase" data-rgroup="산업별" data-icon="deployment" data-label="공공">
+
+<section class="sec hero" id="uc-pub-bg" data-title="도입 배경">
+  <div class="eyebrow">중앙부처 · 공공기관</div>
+  <h1>공공 도입 배경과 효과</h1>
+  <p class="lead">규제 점검 항목을 게이트웨이 설정으로 증명하는 것이 출발점입니다.</p>
+  <h2 class="uc-h">도입 배경</h2>
+  <ol class="uc-bg"><li><em>01</em><b>API 권한 점검</b><span>개인정보보호위원회 API 권한 관리 · 접근 기록 점검 대응</span></li><li><em>02</em><b>제로트러스트</b><span>과기부 Agentic AI 제로트러스트 가이드 대응</span></li><li><em>03</em><b>사업 요구사항</b><span>공공 사업 요구사항 단위 기능 대응표</span></li></ol>
+  <p class="uc-reg" data-show-lang="ko">관련 규제 · <a href="#sec/x-pipc">개인정보위 API 점검 ↗</a> · <a href="#sec/x-zt">과기부 Agentic AI 제로트러스트 ↗</a> · <a href="#sec/x-map">규제-Kong 기능 매핑 ↗</a></p>
+</section>
+
+<section class="sec" id="uc-pub-fx" data-title="효과" data-show-lang="ko">
+  <h2>효과</h2>
+  <div class="uc-fx"><div class="uc-fx-hd">과제</div><span></span><div class="uc-fx-hd">Kong 적용</div><span></span><div class="uc-fx-hd">확인된 결과</div><div class="uc-fx-p">점검 대응</div><i aria-hidden="true">→</i><div class="uc-fx-s">규제 통제 항목-Kong 기능 매핑</div><i aria-hidden="true">→</i><div class="uc-fx-r">설정이 곧 증적</div><div class="uc-fx-p">권한 관리</div><i aria-hidden="true">→</i><div class="uc-fx-s">OIDC · ACL · Audit Log</div><i aria-hidden="true">→</i><div class="uc-fx-r">호출 단위 접근 통제 · 기록</div><div class="uc-fx-p">에이전트 통제</div><i aria-hidden="true">→</i><div class="uc-fx-s">MCP · A2A 프록시</div><i aria-hidden="true">→</i><div class="uc-fx-r">도구 · 에이전트 호출 인가</div></div>
+  <p class="note">결과는 국내 기술 검증에서 확인한 항목입니다. 고객사는 업종 단위로 익명화했습니다.</p>
+</section>
+
+<section class="sec" id="uc-pub-rel" data-title="관련 사례 · 동선">
+  <h2>관련 사례 · 동선</h2>
+  <div class="uc-rel"><a class="uc-rel-it" href="#uc-t7"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-dev-portal"/></svg><span>API 권한 관리 · 대외 개방</span></a><a class="uc-rel-it" href="#uc-t3"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-shield-check"/></svg><span>개인정보 보호 · 가드레일</span></a><a class="uc-rel-it" href="#uc-t1"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-identity"/></svg><span>접근 통제 · Shadow AI</span></a></div>
+  <h3 class="uc-h3">추천 발표 동선</h3>
+  <ol class="uc-path"><li><a href="#uc-t7">API 권한 관리 · 대외 개방</a></li><li><a href="#uc-t3">개인정보 보호 · 가드레일</a></li><li class="out"><a href="#sec">보안 및 규제 매핑</a></li><li class="out"><a href="#infra">인프라 구성</a></li></ol>
+</section>
+</div>
+<div class="page" id="p-uc-plat" data-rail="usecase" data-rgroup="산업별" data-icon="service-hub" data-label="플랫폼 · IT">
+
+<section class="sec hero" id="uc-plat-bg" data-title="도입 배경">
+  <div class="eyebrow">인터넷 서비스 · 핀테크 플랫폼</div>
+  <h1>플랫폼 · IT 도입 배경과 효과</h1>
+  <p class="lead">코딩 에이전트가 사내 시스템을 무제한 호출하지 못하게 하는 것이 출발점입니다.</p>
+  <h2 class="uc-h">도입 배경</h2>
+  <ol class="uc-bg"><li><em>01</em><b>코딩 에이전트 확산</b><span>코딩 에이전트 · MCP 도구의 내부 API 호출 증가</span></li><li><em>02</em><b>Shadow AI</b><span>개인 계정 · 개인 키로 AI 사용</span></li><li><em>03</em><b>API Key 정책</b><span>Key prefix와 Client IP 조합의 차단 · 허용</span></li><li><em>04</em><b>신뢰 도메인 · 사람 승인</b><span>허용 도메인만 참조, 민감 호출은 승인 후 실행</span></li></ol>
+  
+</section>
+
+<section class="sec" id="uc-plat-fx" data-title="효과" data-show-lang="ko">
+  <h2>효과</h2>
+  <div class="uc-fx"><div class="uc-fx-hd">과제</div><span></span><div class="uc-fx-hd">Kong 적용</div><span></span><div class="uc-fx-hd">확인된 결과</div><div class="uc-fx-p">무단 접근</div><i aria-hidden="true">→</i><div class="uc-fx-s">OIDC 그룹 기반 인증</div><i aria-hidden="true">→</i><div class="uc-fx-r">승인 사용자만 통과, 개인 사용자 403</div><div class="uc-fx-p">에이전트 간 호출</div><i aria-hidden="true">→</i><div class="uc-fx-s">권한 기반 A2A 통제</div><i aria-hidden="true">→</i><div class="uc-fx-r">오케스트레이터 → 워커 호출 통제 시연</div><div class="uc-fx-p">외부 참조</div><i aria-hidden="true">→</i><div class="uc-fx-s">도메인 allowlist + 승인 토큰</div><i aria-hidden="true">→</i><div class="uc-fx-r">비허용 도메인 403 · 승인 후 200</div></div>
+  <p class="note">결과는 국내 기술 검증에서 확인한 항목입니다. 고객사는 업종 단위로 익명화했습니다.</p>
+</section>
+
+<section class="sec" id="uc-plat-rel" data-title="관련 사례 · 동선">
+  <h2>관련 사례 · 동선</h2>
+  <div class="uc-rel"><a class="uc-rel-it" href="#uc-t5"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-ai-runner"/></svg><span>에이전트 · MCP 통제</span></a><a class="uc-rel-it" href="#uc-t1"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-identity"/></svg><span>접근 통제 · Shadow AI</span></a><a class="uc-rel-it" href="#uc-t7"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-dev-portal"/></svg><span>API 권한 관리 · 대외 개방</span></a></div>
+  <h3 class="uc-h3">추천 발표 동선</h3>
+  <ol class="uc-path"><li><a href="#uc-t5">에이전트 · MCP 통제</a></li><li><a href="#uc-t1">접근 통제 · Shadow AI</a></li><li class="out"><a href="#mcp">MCP Gateway</a></li><li class="out"><a href="#agent">Agent Gateway</a></li><li class="out"><a href="#idm">Access Management</a></li></ol>
+</section>
+</div>
+<div class="page" id="p-uc-t1" data-rail="usecase" data-rgroup="주제별 사례" data-icon="identity" data-label="접근 통제 · Shadow AI">
+
+<section class="sec hero" id="uc-t1-intro" data-title="개요">
+  <div class="eyebrow">Use cases</div>
+  <h1>접근 통제 · Shadow AI</h1>
+  <p class="lead">AI 사용을 회사 계정 · 그룹으로 묶어 승인된 사용자만 통과시킵니다.</p>
+  <div class="uc-flow"><div class="uc-fl"><span>과제</span><p>팀별 구독 · 공유 키 · 개인 계정으로 모델을 부르면 호출 주체가 남지 않습니다.</p></div><i aria-hidden="true">→</i><div class="uc-fl on"><span>Kong 적용</span><p>회사 IdP(OIDC · SSO)와 그룹 ACL로 승인된 사용자 · 앱만 통과시키고, 호출 단위 신원을 로그에 남깁니다.</p></div></div>
+</section>
+
+<section class="sec" id="uc-t1-case" data-title="사례" data-show-lang="ko">
+  <h2>사례</h2>
+  
+  <div class="uc-cases"><article class="uc-case" data-ind="plat"><div class="uc-tag">대기업 정보보안 조직</div><h3>Shadow AI 차단 + 에이전트 간 호출 통제</h3><dl><dt>과제</dt><dd>코딩 에이전트 · MCP 도구의 사내 시스템 무단 접근 통제</dd><dt>구성</dt><dd>OIDC 중앙 인증 · 그룹별 권한</dd></dl><ul><li>승인 사용자만 통과, 개인 사용자 차단</li><li>오케스트레이터 → 워커 RAG 호출 권한 통제</li><li>REST → MCP 전환 · 도구 호출 감사</li></ul><p class="uc-key">에이전트는 정책을 몰라도 된다</p></article></div>
+  <p class="note">국내 기술 검증 · 요구사항 검토 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
+</section>
+
+<section class="sec" id="uc-t1-feat" data-title="사용 기능">
+  <h2>사용 기능</h2>
+  <div class="uc-feat"><a class="uc-chip" href="#apigw/a-feat">OpenID Connect <span aria-hidden="true">↗</span></a><a class="uc-chip" href="#apigw/a-feat">ACL <span aria-hidden="true">↗</span></a><a class="uc-chip" href="#apigw/a-feat">Key Auth <span aria-hidden="true">↗</span></a><a class="uc-chip" href="#idm">Access Management<em class="uc-bd">Konnect</em> <span aria-hidden="true">↗</span></a></div>
+</section>
+
+<section class="sec" id="uc-t1-oos" data-title="범위 밖">
+  <h2>범위 밖</h2>
+  <p class="uc-oos">단말이 게이트웨이를 거치지 않고 AI로 나가는 트래픽은 네트워크 egress 정책이 함께 필요합니다.</p>
+</section>
+</div>
+<div class="page" id="p-uc-t2" data-rail="usecase" data-rgroup="주제별 사례" data-icon="routing" data-label="멀티모델 라우팅 · 가용성">
+
+<section class="sec hero" id="uc-t2-intro" data-title="개요">
+  <div class="eyebrow">Use cases</div>
+  <h1>멀티모델 라우팅 · 가용성</h1>
+  <p class="lead">하나의 엔드포인트로 여러 모델을 호출하고 장애 시 자동으로 전환합니다.</p>
+  <div class="uc-flow"><div class="uc-fl"><span>과제</span><p>클라우드 모델과 온프레미스 모델을 팀마다 직접 연결하면, 한 클라우드의 장애가 곧 서비스 중단이 됩니다.</p></div><i aria-hidden="true">→</i><div class="uc-fl on"><span>Kong 적용</span><p>AI Gateway의 단일 엔드포인트와 모델 라우팅으로 호출하고, 상태 확인 후 다른 모델 · 다른 클라우드로 전환합니다.</p></div></div>
+</section>
+
+<section class="sec" id="uc-t2-case" data-title="사례" data-show-lang="ko">
+  <h2>사례</h2>
+  
+  <div class="uc-cases"><article class="uc-case" data-ind="fin"><div class="uc-tag">대형 자산운용 · 증권사</div><h3>AI Gateway 6대 영역 통합 검증</h3><dl><dt>과제</dt><dd>라우팅 · 가용성 · 계정 분산 · 스트리밍 · 비용 · 보안을 한 구조에서</dd><dt>구성</dt><dd>하이브리드 CP + DP, 부서별 Consumer · ACL · 토큰 한도</dd></dl><ul><li>단일 인터페이스 다중 모델 · 부서별 접근</li><li>모델 장애 자동 전환</li><li>다중 계정 로드밸런싱</li><li>부서별 토큰 한도</li></ul><p class="uc-key">여섯 영역이 하나의 데이터 플레인에서</p></article></div>
+  <p class="note">국내 기술 검증 · 요구사항 검토 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
+</section>
+
+<section class="sec" id="uc-t2-feat" data-title="사용 기능">
+  <h2>사용 기능</h2>
+  <div class="uc-feat"><a class="uc-chip" href="#ai/i-feat">AI Proxy Advanced <span aria-hidden="true">↗</span></a><a class="uc-chip" href="#ai/i-feat">Semantic Routing <span aria-hidden="true">↗</span></a><a class="uc-chip" href="#infra">Health Check · Retry <span aria-hidden="true">↗</span></a></div>
+</section>
+
+<section class="sec" id="uc-t2-oos" data-title="범위 밖">
+  <h2>범위 밖</h2>
+  <p class="uc-oos">답변 품질 평가와 클라우드 사업자의 장애 원인 분석은 범위 밖입니다.</p>
+</section>
+</div>
+<div class="page" id="p-uc-t3" data-rail="usecase" data-rgroup="주제별 사례" data-icon="shield-check" data-label="개인정보 보호 · 가드레일">
+
+<section class="sec hero" id="uc-t3-intro" data-title="개요">
+  <div class="eyebrow">Use cases</div>
+  <h1>개인정보 보호 · 가드레일</h1>
+  <p class="lead">민감정보가 외부 LLM으로 나가기 전에 게이트웨이에서 탐지 · 마스킹합니다.</p>
+  <div class="uc-flow"><div class="uc-fl"><span>과제</span><p>업무 프롬프트의 민감정보가 외부 모델 요청 본문에 그대로 실려 나갑니다.</p></div><i aria-hidden="true">→</i><div class="uc-fl on"><span>Kong 적용</span><p>게이트웨이에서 요청 본문을 검사하고 민감정보 탐지 · 마스킹과 프롬프트 가드를 적용합니다.</p></div></div>
+</section>
+
+<section class="sec" id="uc-t3-case" data-title="사례" data-show-lang="ko">
+  <h2>사례</h2>
+  
+  <div class="uc-cases"><article class="uc-case" data-ind="fin"><div class="uc-tag">대형 손해보험사</div><h3>폐쇄망 + 한국어 개인정보 + 장애 대응</h3><dl><dt>과제</dt><dd>인터넷 단절 온프레미스에서 한국어 민감정보를 외부 LLM 전에 탐지 · 마스킹</dd><dt>구성</dt><dd>Gateway Enterprise + 채팅 UI, 승인 · 개인 · MCP 사용자 그룹 분리</dd></dl><ul><li>한국어 PII 탐지(문장 · 표 · 긴 프롬프트)</li><li>성능: 인증 · PII · 로깅 · 급증 · 스트리밍</li><li>감사로그: 사용자 · 모델 · 도구 · 차단 사유</li><li>장애: LLM · 노드 · CP · 망 단절 Failover</li></ul><p class="uc-key">설명이 아니라 동작으로 확인</p></article></div>
+  <p class="note">국내 기술 검증 · 요구사항 검토 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
+</section>
+
+<section class="sec" id="uc-t3-feat" data-title="사용 기능">
+  <h2>사용 기능</h2>
+  <div class="uc-feat"><a class="uc-chip" href="#ai/i-feat">AI PII Sanitizer <span aria-hidden="true">↗</span></a><a class="uc-chip" href="#ai/i-feat">AI Prompt Guard <span aria-hidden="true">↗</span></a><a class="uc-chip" href="#ai/i-feat">AI Semantic Prompt Guard <span aria-hidden="true">↗</span></a></div>
+</section>
+
+<section class="sec" id="uc-t3-oos" data-title="범위 밖">
+  <h2>범위 밖</h2>
+  <p class="uc-oos">장기 보관과 사후 분석은 SIEM · DLP가 맡습니다. 규제 해석 자체는 범위 밖입니다.</p>
+</section>
+</div>
+<div class="page" id="p-uc-t4" data-rail="usecase" data-rgroup="주제별 사례" data-icon="percentage" data-label="비용 · 토큰 거버넌스">
+
+<section class="sec hero" id="uc-t4-intro" data-title="개요">
+  <div class="eyebrow">Use cases</div>
+  <h1>비용 · 토큰 거버넌스</h1>
+  <p class="lead">누가 얼마나 쓰는지 보이게 하고 한도로 통제합니다.</p>
+  <div class="uc-flow"><div class="uc-fl"><span>과제</span><p>팀 · 고객 · 에이전트 중 어디서 토큰이 나가는지 귀속되지 않아 예산을 세울 수 없습니다.</p></div><i aria-hidden="true">→</i><div class="uc-fl on"><span>Kong 적용</span><p>컨슈머 · 조직 단위 토큰 상한, 비용 기준 한도, 시맨틱 캐시, 사용량 가시화를 제공합니다.</p></div></div>
+</section>
+
+<section class="sec" id="uc-t4-case" data-title="사례" data-show-lang="ko">
+  <h2>사례</h2>
+  <div class="uc-filt" role="group"><button type="button" class="uc-fc on" data-ind="all" aria-pressed="true">전체</button><button type="button" class="uc-fc" data-ind="tel" aria-pressed="false">통신</button><button type="button" class="uc-fc" data-ind="fin" aria-pressed="false">금융</button></div>
+  <div class="uc-cases"><article class="uc-case" data-ind="tel"><div class="uc-tag">통신사</div><h3>조직 · 팀 · 개인별 토큰 대시보드</h3><dl><dt>과제</dt><dd>대규모 사용자 토큰 사용량 가시화 · 예산 통제</dd><dt>구성</dt><dd>Prometheus · Grafana, Consumer별 토큰 한도</dd></dl><ul><li>수천 Consumer 규모 시뮬레이션</li><li>개요 · 기간별 · Consumer 상세 대시보드</li></ul><p class="uc-key">누가 얼마나 쓰는지 보이면 정책을 세울 수 있다</p></article><article class="uc-case" data-ind="fin"><div class="uc-tag">대형 자산운용 · 증권사</div><h3>AI Gateway 6대 영역 통합 검증</h3><dl><dt>과제</dt><dd>라우팅 · 가용성 · 계정 분산 · 스트리밍 · 비용 · 보안을 한 구조에서</dd><dt>구성</dt><dd>하이브리드 CP + DP, 부서별 Consumer · ACL · 토큰 한도</dd></dl><ul><li>단일 인터페이스 다중 모델 · 부서별 접근</li><li>모델 장애 자동 전환</li><li>다중 계정 로드밸런싱</li><li>부서별 토큰 한도</li></ul><p class="uc-key">여섯 영역이 하나의 데이터 플레인에서</p></article></div>
+  <p class="note">국내 기술 검증 · 요구사항 검토 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
+</section>
+
+<section class="sec" id="uc-t4-feat" data-title="사용 기능">
+  <h2>사용 기능</h2>
+  <div class="uc-feat"><a class="uc-chip" href="#ai/i-feat">AI Rate Limiting Advanced <span aria-hidden="true">↗</span></a><a class="uc-chip" href="#ai/i-feat">AI Semantic Cache <span aria-hidden="true">↗</span></a><a class="uc-chip" href="#aimgmt/am-cost">AI Cost Management<em class="uc-bd">Konnect</em> <span aria-hidden="true">↗</span></a></div>
+</section>
+
+<section class="sec" id="uc-t4-oos" data-title="범위 밖">
+  <h2>범위 밖</h2>
+  <p class="uc-oos">공급자 청구서 정산은 공급자 콘솔 기준입니다.</p>
+</section>
+</div>
+<div class="page" id="p-uc-t5" data-rail="usecase" data-rgroup="주제별 사례" data-icon="ai-runner" data-label="에이전트 · MCP 통제">
+
+<section class="sec hero" id="uc-t5-intro" data-title="개요">
+  <div class="eyebrow">Use cases</div>
+  <h1>에이전트 · MCP 통제</h1>
+  <p class="lead">에이전트가 정책을 몰라도 게이트웨이가 대신 강제합니다.</p>
+  <div class="uc-flow"><div class="uc-fl"><span>과제</span><p>에이전트 신원이 없고, MCP 서버마다 다시 로그인하며, 에이전트 간 호출에서 인증이 끊깁니다.</p></div><i aria-hidden="true">→</i><div class="uc-fl on"><span>Kong 적용</span><p>MCP 프록시와 에이전트 간 호출 통제로 에이전트 · 모델 · MCP를 한 정책으로 묶습니다.</p></div></div>
+</section>
+
+<section class="sec" id="uc-t5-case" data-title="사례" data-show-lang="ko">
+  <h2>사례</h2>
+  
+  <div class="uc-cases"><article class="uc-case" data-ind="plat"><div class="uc-tag">대기업 정보보안 조직</div><h3>Shadow AI 차단 + 에이전트 간 호출 통제</h3><dl><dt>과제</dt><dd>코딩 에이전트 · MCP 도구의 사내 시스템 무단 접근 통제</dd><dt>구성</dt><dd>OIDC 중앙 인증 · 그룹별 권한</dd></dl><ul><li>승인 사용자만 통과, 개인 사용자 차단</li><li>오케스트레이터 → 워커 RAG 호출 권한 통제</li><li>REST → MCP 전환 · 도구 호출 감사</li></ul><p class="uc-key">에이전트는 정책을 몰라도 된다</p></article><article class="uc-case" data-ind="plat"><div class="uc-tag">플랫폼 · 핀테크</div><h3>신뢰 도메인 제한 + 사람 승인(HITL)</h3><dl><dt>과제</dt><dd>에이전트 웹 참조를 허용 도메인으로 제한, 민감 호출은 승인 후 실행</dd><dt>구성</dt><dd>도메인 allowlist + 승인 토큰을 게이트웨이가 강제</dd></dl><ul><li>비허용 도메인 403</li><li>승인 토큰 없는 fetch 403 → 승인 후 200</li></ul><p class="uc-key">에이전트 자율성과 조직 통제가 충돌하지 않음</p></article><article class="uc-case" data-ind=""><div class="uc-tag">업종 공통</div><h3>MCP 통합: 4개 모드 + 사용자별 권한</h3><dl><dt>과제</dt><dd>MCP 프록시 · REST 전환 · 도구 집약을 하나로</dd><dt>구성</dt><dd>AI MCP Proxy 4개 모드 + 그룹별 도구 권한</dd></dl><ul><li>프록시 · REST → MCP · 도구 집약 · 정의 전용</li><li>관리자 · 읽기 · 미소속 그룹별 도구 권한</li></ul><p class="uc-key">REST API를 코드 없이 MCP로</p></article></div>
+  <p class="note">국내 기술 검증 · 요구사항 검토 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
+</section>
+
+<section class="sec" id="uc-t5-feat" data-title="사용 기능">
+  <h2>사용 기능</h2>
+  <div class="uc-feat"><a class="uc-chip" href="#mcp/m-modes">AI MCP Proxy <span aria-hidden="true">↗</span></a><a class="uc-chip" href="#agent/g-a2a">A2A Proxy <span aria-hidden="true">↗</span></a><a class="uc-chip" href="#apigw/a-feat">OpenID Connect <span aria-hidden="true">↗</span></a></div>
+</section>
+
+<section class="sec" id="uc-t5-oos" data-title="범위 밖">
+  <h2>범위 밖</h2>
+  <p class="uc-oos">IdP 구축과 사람 승인 화면은 별도 구성입니다. 뒤쪽 업무 시스템의 권한 모델은 바꾸지 않습니다.</p>
+</section>
+</div>
+<div class="page" id="p-uc-t6" data-rail="usecase" data-rgroup="주제별 사례" data-icon="onprem" data-label="폐쇄망 · 하이브리드 운영">
+
+<section class="sec hero" id="uc-t6-intro" data-title="개요">
+  <div class="eyebrow">Use cases</div>
+  <h1>폐쇄망 · 하이브리드 운영</h1>
+  <p class="lead">인터넷 연결 없이 컨트롤 플레인과 데이터 플레인을 고객 망 안에서 운영합니다.</p>
+  <div class="uc-flow"><div class="uc-fl"><span>과제</span><p>데이터 주권 · 고객 망 · 온프레미스 GPU 때문에 데이터 플레인을 외부에 둘 수 없습니다.</p></div><i aria-hidden="true">→</i><div class="uc-fl on"><span>Kong 적용</span><p>컨트롤 플레인과 데이터 플레인을 분리하는 하이브리드 구성으로 데이터 플레인을 고객 망 안에 두고, 자체 관리 Gateway로 운영합니다.</p></div></div>
+</section>
+
+<section class="sec" id="uc-t6-case" data-title="사례" data-show-lang="ko">
+  <h2>사례</h2>
+  
+  <div class="uc-cases"><article class="uc-case" data-ind="fin"><div class="uc-tag">대형 손해보험사</div><h3>폐쇄망 + 한국어 개인정보 + 장애 대응</h3><dl><dt>과제</dt><dd>인터넷 단절 온프레미스에서 한국어 민감정보를 외부 LLM 전에 탐지 · 마스킹</dd><dt>구성</dt><dd>Gateway Enterprise + 채팅 UI, 승인 · 개인 · MCP 사용자 그룹 분리</dd></dl><ul><li>한국어 PII 탐지(문장 · 표 · 긴 프롬프트)</li><li>성능: 인증 · PII · 로깅 · 급증 · 스트리밍</li><li>감사로그: 사용자 · 모델 · 도구 · 차단 사유</li><li>장애: LLM · 노드 · CP · 망 단절 Failover</li></ul><p class="uc-key">설명이 아니라 동작으로 확인</p></article></div>
+  <p class="note">국내 기술 검증 · 요구사항 검토 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
+</section>
+
+<section class="sec" id="uc-t6-feat" data-title="사용 기능">
+  <h2>사용 기능</h2>
+  <div class="uc-feat"><a class="uc-chip" href="#infra">Hybrid mode <span aria-hidden="true">↗</span></a><a class="uc-chip" href="#infra">DB-less <span aria-hidden="true">↗</span></a><a class="uc-chip" href="#apigw/a-auto">decK <span aria-hidden="true">↗</span></a></div>
+</section>
+
+<section class="sec" id="uc-t6-oos" data-title="범위 밖">
+  <h2>범위 밖</h2>
+  <p class="uc-oos">Konnect(SaaS) 컨트롤 플레인은 인터넷 연결이 필요합니다. 고객 망 설계는 범위 밖입니다.</p>
+</section>
+</div>
+<div class="page" id="p-uc-t7" data-rail="usecase" data-rgroup="주제별 사례" data-icon="dev-portal" data-label="API 권한 관리 · 대외 개방">
+
+<section class="sec hero" id="uc-t7-intro" data-title="개요">
+  <div class="eyebrow">Use cases</div>
+  <h1>API 권한 관리 · 대외 개방</h1>
+  <p class="lead">호출 단위 권한 · 기록과 대외 API 제공을 한 정책으로 묶습니다.</p>
+  <div class="uc-flow"><div class="uc-fl"><span>과제</span><p>사업부 · 계열사마다 게이트웨이가 나뉘어 파트너 노출, 호출 기록, API 목록이 한 정책으로 모이지 않습니다.</p></div><i aria-hidden="true">→</i><div class="uc-fl on"><span>Kong 적용</span><p>ACL · OIDC, 호출 단위 기록, Dev Portal로 내부 권한과 대외 개방을 함께 다룹니다.</p></div></div>
+</section>
+
+<section class="sec" id="uc-t7-case" data-title="사례" data-show-lang="ko">
+  <h2>사례</h2>
+  <div class="uc-filt" role="group"><button type="button" class="uc-fc on" data-ind="all" aria-pressed="true">전체</button><button type="button" class="uc-fc" data-ind="tel" aria-pressed="false">통신</button><button type="button" class="uc-fc" data-ind="plat" aria-pressed="false">플랫폼 · IT</button><button type="button" class="uc-fc" data-ind="pub" aria-pressed="false">공공</button></div>
+  <div class="uc-cases"><article class="uc-case" data-ind="tel"><div class="uc-tag">통신사</div><h3>APIM 분석 · 대외 개방 요건</h3><dl><dt>과제</dt><dd>API별 · 사용자별 요청 분석과 대외 API 제공</dd><dt>구성</dt><dd>Analytics · Dev Portal · 로그 연동</dd></dl><ul><li>API · 사용자별 요청 분포</li><li>product · plan 기반 분석은 로드맵 확인</li></ul><p class="uc-key">기본 제공과 로드맵을 구분해 대응</p></article><article class="uc-case" data-ind="plat"><div class="uc-tag">인터넷 플랫폼</div><h3>API Key prefix + IP 조합 정책</h3><dl><dt>과제</dt><dd>Key 유형 · 클라이언트 IP 조합으로 차단 · 허용</dd><dt>구성</dt><dd>Consumer 스코프 IP Restriction</dd></dl><ul><li>Key 유형별 Consumer 분리</li><li>Consumer 단위 IP 허용 · 차단</li></ul><p class="uc-key">플러그인 조합으로 커스텀 없이 대응</p></article><article class="uc-case" data-ind="pub"><div class="uc-tag">공공기관</div><h3>개인정보위 API 권한 점검 대응</h3><dl><dt>과제</dt><dd>API 권한 관리 · 접근 기록 점검 항목 대응</dd><dt>구성</dt><dd>통제 항목별 Kong 기능 매핑</dd></dl><ul><li>인증 · 접근권한 관리</li><li>접근 기록 · 감사 로그</li></ul><p class="uc-key">게이트웨이 설정이 곧 증적</p></article></div>
+  <p class="note">국내 기술 검증 · 요구사항 검토 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
+</section>
+
+<section class="sec" id="uc-t7-feat" data-title="사용 기능">
+  <h2>사용 기능</h2>
+  <div class="uc-feat"><a class="uc-chip" href="#apigw/a-feat">ACL <span aria-hidden="true">↗</span></a><a class="uc-chip" href="#apigw/a-feat">IP Restriction <span aria-hidden="true">↗</span></a><a class="uc-chip" href="#apigw">Dev Portal<em class="uc-bd">Konnect</em> <span aria-hidden="true">↗</span></a><a class="uc-chip" href="#apigw/a-obs">Analytics<em class="uc-bd">Konnect</em> <span aria-hidden="true">↗</span></a></div>
+</section>
+
+<section class="sec" id="uc-t7-oos" data-title="범위 밖">
+  <h2>범위 밖</h2>
+  <p class="uc-oos">API 상품 과금 · 정산 로직은 별도 시스템입니다.</p>
+</section>
+</div>
+<div class="page" id="p-uc-t8" data-rail="usecase" data-rgroup="주제별 사례" data-icon="oss" data-label="OSS → Enterprise 전환">
+
+<section class="sec hero" id="uc-t8-intro" data-title="개요">
+  <div class="eyebrow">Use cases</div>
+  <h1>OSS → Enterprise 전환</h1>
+  <p class="lead">OSS 운영 부담을 RBAC · 관리 UI · 표준 보안 플러그인으로 정리합니다.</p>
+  <div class="uc-flow"><div class="uc-fl"><span>과제</span><p>OSS로 상용 · 규제 환경을 운영하면 기술 지원 · 표준 보안 정책 · 운영 단위 분리에 한계가 생깁니다.</p></div><i aria-hidden="true">→</i><div class="uc-fl on"><span>Kong 적용</span><p>Gateway Enterprise 또는 Konnect의 RBAC, Workspaces, 표준 인증 · 보안 플러그인과 기술 지원을 제공합니다.</p></div></div>
+</section>
+
+<section class="sec" id="uc-t8-case" data-title="사례" data-show-lang="ko">
+  <h2>사례</h2>
+  
+  <div class="uc-cases"><article class="uc-case" data-ind="mfg"><div class="uc-tag">반도체 제조사</div><h3>OSS 운영에서 Enterprise로</h3><dl><dt>과제</dt><dd>API 등급별 게이트웨이 그룹(테넌시) 분리</dd><dt>구성</dt><dd>OSS: 테넌트별 클러스터 / EE: Workspaces</dd></dl><ul><li>테넌트 격리 방식 비교</li><li>인증 · JWT 요건 대응 범위</li></ul><p class="uc-key">운영 단위를 클러스터에서 Workspace로</p></article></div>
+  <p class="note">국내 기술 검증 · 요구사항 검토 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
+</section>
+
+<section class="sec" id="uc-t8-feat" data-title="사용 기능">
+  <h2>사용 기능</h2>
+  <div class="uc-feat"><a class="uc-chip" href="#apigw/a-oss">RBAC<em class="uc-bd">EE</em> <span aria-hidden="true">↗</span></a><a class="uc-chip" href="#apigw/a-oss">Kong Manager<em class="uc-bd">EE</em> <span aria-hidden="true">↗</span></a><a class="uc-chip" href="#apigw/a-oss">OSS vs Enterprise <span aria-hidden="true">↗</span></a></div>
+</section>
+
+<section class="sec" id="uc-t8-oos" data-title="범위 밖">
+  <h2>범위 밖</h2>
+  <p class="uc-oos">커스텀 Lua 플러그인 이전은 건별 검토입니다.</p>
+</section>
+</div>
+
   <footer class="foot">
     <div style="display:flex;align-items:center;gap:16px">
       <svg viewBox="0 0 153 137" aria-label="Kong"><g fill="var(--brand)"><use href="#kong-mark" width="153" height="137"/></g></svg>
@@ -12905,7 +13343,7 @@ function audienceOk(el){
 }
 function visiblePages(){ return PAGES.filter(audienceOk); }
 /* ---------- rail (Kong · AI · API) ---------- */
-const RAILS=['kong','ai','api'];
+const RAILS=['kong','ai','api','usecase'];
 function pageRails(p){ return ((p&&p.dataset.rail)||'api').split(/\s+/); }
 function curRail(){ return document.documentElement.dataset.rail||'kong'; }
 function pageAttr(p,base,r){ if(!p) return ''; r=r||curRail(); return p.getAttribute('data-'+base+'-'+r)||p.getAttribute('data-'+base)||''; }
@@ -12942,11 +13380,11 @@ const PAGES=[...document.querySelectorAll('.page')];
 (function(){
   let r=null;
   try{ r=new URLSearchParams(location.search).get('rail')||localStorage.getItem('kong-rail'); }catch(e){}
-  document.documentElement.dataset.rail=(['kong','ai','api'].indexOf(r)>=0)?r:'kong';
+  document.documentElement.dataset.rail=(RAILS.indexOf(r)>=0)?r:'kong';
   window.KONG_RAIL={
     get rail(){ return document.documentElement.dataset.rail||'kong'; },
     setRail(x,opt){
-      if(['kong','ai','api'].indexOf(x)<0) return;
+      if(RAILS.indexOf(x)<0) return;
       const ch=document.documentElement.dataset.rail!==x;
       document.documentElement.dataset.rail=x;
       try{ localStorage.setItem('kong-rail',x); }catch(_){}
@@ -13303,7 +13741,7 @@ function treeHTML(id){
   });
   return h;
 }
-const RAIL_LAB={kong:'Kong',ai:'AI',api:'API'};
+const RAIL_LAB={kong:'Kong',ai:'AI',api:'API',usecase:'Use cases'};
 function npNav(pg){
   PAGES.forEach(p=>{ const o=p.querySelector(':scope > .np-nav'); if(o) o.remove(); });
   const list=railPages(), i=list.indexOf(pg); if(i<0) return;
@@ -13605,13 +14043,27 @@ function setupSpy(){
 }
 function fromHash(){
   let h=location.hash.replace('#',''); try{ h=decodeURIComponent(h); }catch(_){}
-  const m=h.match(/^(kong|ai|api):(.*)$/); if(m) h=m[2];
+  const m=h.match(/^(kong|ai|api|usecase):(.*)$/); if(m) h=m[2];
   const [p,s]=h.split('/'); const pg=p&&document.getElementById('p-'+p);
   if(m&&pg&&pageRails(pg).includes(m[1])) window.KONG_RAIL.setRail(m[1],{stay:true});
   go(pg?p:railFirst(),s,false);
 }
 window.addEventListener('hashchange',fromHash);
 fromHash();
+
+/* ---------- Use cases: 주제 페이지 사례 업종 필터 ---------- */
+(function(){
+  function ucFilt(t,ind){
+    const pg=document.getElementById('p-uc-'+t); if(!pg) return;
+    if(ind!=='all'&&!pg.querySelector('.uc-case[data-ind="'+ind+'"]')) ind='all';
+    pg.querySelectorAll('.uc-fc').forEach(b=>{ const on=(b.dataset.ind||'all')===ind; b.classList.toggle('on',on); b.setAttribute('aria-pressed',on?'true':'false'); });
+    pg.querySelectorAll('.uc-case').forEach(c=>{ c.hidden=ind!=='all'&&c.dataset.ind!==ind; });
+  }
+  document.addEventListener('click',e=>{
+    const f=e.target.closest('.uc-fc'); if(f){ const pg=f.closest('.page'); if(pg) ucFilt(pg.id.slice(5),f.dataset.ind||'all'); return; }
+    const a=e.target.closest('a[href^="#uc-t"]'); if(a) ucFilt(a.getAttribute('href').slice(4).split('/')[0],a.dataset.ucInd||'all');
+  });
+})();
 
 
 /* ---------- AI 트레이스 목업 ---------- */
