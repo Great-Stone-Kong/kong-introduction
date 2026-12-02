@@ -43,6 +43,7 @@ Kong(The AI Connectivity Company) 소개 자료를 **단일 HTML 파일**로 만
 | `AGENTS.md` · `CLAUDE.md` · `.cursor/rules/` | 에이전트 규칙 | 추적 |
 | `Korean Docs of Kong Design System [v1.3]/` | 디자인 시스템(로컬 참고) | 미추적 |
 | `achive/` | 고객 요구사항 · 백데이터 · 아이콘 · 로고 등 참고 자료(로컬) | 미추적 |
+| `achive/cases/cases.yaml` | 고객 사례 원장(실명 · 출처 · 수주 메모). 덱 카드는 `data-uc-id`로만 연결. 절차는 `achive/cases/README.md` | 미추적 |
 | `kong-introduction-i18n.html` · `.tmp-*` | 과거 산출물 · 임시 파일 | 미추적 |
 
 `.gitignore`는 **allowlist 방식**이다(`*` 무시 후 `!경로`로 허용). 새로 추적할 파일이 생기면 `.gitignore`에 `!경로`를 추가한다.
