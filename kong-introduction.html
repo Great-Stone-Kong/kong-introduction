@@ -1112,6 +1112,8 @@ html[data-domain="ai"] .uc-ig,html[data-domain="api"] .uc-ig{grid-template-colum
 .uc-c-how dd{margin:0}
 .uc-c-r{margin:0;padding-left:18px}
 .uc-c .uc-key{margin-top:var(--space-1)}
+.uc-c-vs{margin:0;font-size:12px;color:var(--g300)}
+.uc-c-vs b{display:inline-block;margin-right:var(--space-2);padding:0 var(--space-2);border:1px solid var(--line);border-radius:var(--radius-pill);font:700 11px/18px var(--font);color:var(--heading)}
 .uc-c-ft{display:flex;flex-wrap:wrap;gap:var(--space-1);margin-top:auto;padding-top:var(--space-2)}
 .uc-c-ft a{font:700 11px var(--font);padding:2px var(--space-2);border:1px solid var(--line);border-radius:var(--radius-pill);color:var(--g300);text-decoration:none}
 .uc-c-ft a:hover{border-color:var(--mark);color:var(--heading)}
@@ -11120,7 +11122,12 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
 <article class="uc-c" data-ind="fin" data-topics="t8" data-uc-domain="api" data-show-lang="ko"><div class="uc-tag">유럽 대형 협동조합형 은행 그룹</div><h3 class="uc-c-t">무중단 · 무변경 원칙의 그룹 API 매니저 이전</h3><dl class="uc-c-how"><dt>과제</dt><dd>그룹 표준 차세대 API 매니저를 만들며 기존 플랫폼에서 소비 앱 변경 없이 이전</dd><dt>구성</dt><dd>자체 운영 Kong 플랫폼, PS 주도로 첫 계열 은행의 신규 디지털 상품부터 적용</dd></dl><ul class="uc-c-r"><li>첫 계열사 프로덕션 가동, 소비 앱 변경 · 운영 사고 · 서비스 중단 없음</li><li>전 계열사 이전은 단계 진행</li></ul><p class="uc-key">소비 앱을 건드리지 않는 이전이 규제 조직의 전제임</p></article>
 <article class="uc-c" data-ind="retail" data-topics="t8" data-uc-domain="api" data-show-lang="ko"><div class="uc-tag">글로벌 의류 · 스포츠웨어 리테일러</div><h3 class="uc-c-t">다크 모드 단계 이전으로 지원 종료 플랫폼 탈출</h3><dl class="uc-c-how"><dt>과제</dt><dd>지원 종료된 기존 API 플랫폼의 확장성 · 거버넌스 한계와 보안 · 컴플라이언스 위험</dd><dt>구성</dt><dd>Dedicated Cloud Gateway 3.13, 커스텀 AuthN/AuthZ · 로깅 · IP 제한 · Rate Limiting 플러그인 프레임워크</dd></dl><ul class="uc-c-r"><li>API 12개를 트래픽 없는 프로덕션 배포(다크 모드)로 선이전</li><li>이후 프로덕션 API를 소수부터 개통, 전체 이전은 진행 중</li><li>http-log · OTEL · correlation-ID 기반 관측</li></ul><p class="uc-key">트래픽 없이 먼저 배포해 두면 전환일의 위험이 줄어듦</p></article>
 <article class="uc-c" data-ind="fin" data-topics="t8" data-uc-domain="api" data-show-lang="ko"><div class="uc-tag">동남아 API 우선 결제 사업자</div><h3 class="uc-c-t">규제 · 데이터 현지화 요건의 하이브리드 이전</h3><dl class="uc-c-how"><dt>과제</dt><dd>거래당 비용 부담과 중앙은행 보안 · 데이터 현지화 요건에 맞는 커스텀 인증</dd><dt>구성</dt><dd>Konnect 컨트롤 플레인 + 클라우드 컨테이너 데이터 플레인(하이브리드), IaC 파이프라인, 커스텀 · 표준 플러그인</dd></dl><ul class="uc-c-r"><li>기존 API 플랫폼의 핵심 이전을 계획 3개월 대비 6주에 완료</li><li>커스텀 플러그인으로 규제 준수 · 현지 데이터 상주 확보</li><li>중앙 거버넌스 + 분산 실행</li></ul><p class="uc-key">컨트롤은 중앙에 두고 데이터는 현지에 둠</p></article>
-<article class="uc-c" data-ind="fin" data-topics="t1" data-uc-domain="ai"><div class="uc-tag">미국 대형 보험 · 금융 그룹</div><div class="uc-c-n">+50개 부서 표준화</div><h3 class="uc-c-t">LLM 접근을 단일 AI Gateway로 통합</h3><ul class="uc-c-r"><li>자체 AI 게이트웨이 구축 · 유지 비용 제거(예상)</li><li>코드 변경 없이 새 모델 추가</li><li>API · Mesh · KIC까지 같은 플랫폼으로 확장</li></ul></article>
+<article class="uc-c" data-ind="plat" data-topics="" data-show-lang="ko"><div class="uc-tag">글로벌 산업용 SaaS 기업</div><h3 class="uc-c-t">중단된 사용량 과금 서비스의 긴급 교체</h3><dl class="uc-c-how"><dt>과제</dt><dd>2023년부터 쓰던 소비 기반 과금 서비스가 갑자기 종료돼 대체가 시급함</dd><dt>구성</dt><dd>Konnect Metering &amp; Billing으로 SaaS 제품군 수익화 이관</dd></dl><ul class="uc-c-r"><li>SaaS 제품 전반의 소비 기반 과금을 Kong으로 일원화</li><li>게이트웨이 사용량 계량과 과금을 같은 플랫폼에서 운영</li></ul><p class="uc-c-vs" data-show-lang="ko"><b>대체</b>Amberflo</p><p class="uc-key">과금 공급자 종료를 게이트웨이 계량 · 과금 통합으로 대응함</p></article>
+<article class="uc-c" data-ind="pub" data-topics="t8" data-uc-domain="api" data-show-lang="ko"><div class="uc-tag">인도 국영 석유 · 에너지 기업</div><div class="uc-c-n">7년 TCO 우위로 단독 표준</div><h3 class="uc-c-t">잔여 라이선스가 남은 IBM 게이트웨이 대체</h3><dl class="uc-c-how"><dt>과제</dt><dd>2027년까지 쓸 수 있는 IBM 라이선스가 남아 교체 명분이 약함</dd><dt>구성</dt><dd>7년 TCO 비교로 Kong을 게이트웨이 표준으로 선정</dd></dl><ul class="uc-c-r"><li>잔여 라이선스에도 장기 TCO로 교체 결정</li><li>공공 부문 계정 전체의 단일 게이트웨이 표준</li></ul><p class="uc-c-vs" data-show-lang="ko"><b>대체</b>IBM DataPower</p><p class="uc-key">남은 라이선스보다 장기 총비용이 교체 근거가 됨</p></article>
+<article class="uc-c" data-ind="plat" data-topics="t4" data-uc-domain="ai" data-show-lang="ko"><div class="uc-tag">글로벌 게임 · e스포츠 기업</div><h3 class="uc-c-t">AI 비용 통제 요건의 AI Gateway 경쟁 평가</h3><dl class="uc-c-how"><dt>과제</dt><dd>AI 비용 통제 요건으로 TrueFoundry · AWS AgentCore · Databricks · Maxim Bifrost 등을 평가</dd><dt>구성</dt><dd>POC 도중 AI Gateway 2.0으로 재구성</dd></dl><ul class="uc-c-r"><li>TrueFoundry를 Kong AI Gateway로 대체한 초기 사례</li><li>주력 데이터 벤더 Databricks가 최종 경쟁 상대</li><li>AI Gateway 2.0으로 비용 통제 요건 충족</li></ul><p class="uc-c-vs" data-show-lang="ko"><b>대체</b>TrueFoundry</p><p class="uc-key">평가 도중에도 새 버전으로 POC를 다시 짜 요건을 맞춤</p></article>
+<article class="uc-c" data-ind="mfg" data-topics="t8" data-uc-domain="api" data-show-lang="ko"><div class="uc-tag">국내 대형 전자 제조사(완제품 사업부)</div><div class="uc-c-n">생산성 20%+ 목표</div><h3 class="uc-c-t">15년 된 PLM 재구축의 게이트웨이 표준화</h3><dl class="uc-c-how"><dt>과제</dt><dd>15년 된 PLM 시스템을 재구축하며 WSO2와 OSS Kong이 혼재</dd><dt>구성</dt><dd>Kong Gateway OSS를 Enterprise로 전환, IT 서비스 계열사와 공동 구축</dd></dl><ul class="uc-c-r"><li>WSO2를 Kong Gateway Enterprise로 대체</li><li>같은 그룹 반도체 사업부에 이은 레퍼런스</li><li>그룹 계열사 확장의 기준 게이트웨이</li></ul><p class="uc-c-vs" data-show-lang="ko"><b>대체</b>WSO2 · Kong Gateway OSS</p><p class="uc-key">OSS 사용 경험을 Enterprise 표준으로 넓힘</p></article>
+<article class="uc-c" data-ind="fin" data-topics="t8" data-uc-domain="api" data-show-lang="ko"><div class="uc-tag">유럽 완성차 계열 금융사</div><div class="uc-c-n">연 95억 건 무중단 전환</div><h3 class="uc-c-t">OSS 운영 환경의 Enterprise 드롭인 업그레이드</h3><dl class="uc-c-how"><dt>과제</dt><dd>서비스 약 500개를 OSS로 운영, 자체 구축 대안은 연간 비용 부담이 큼</dd><dt>구성</dt><dd>OSS에서 Enterprise로 드롭인 업그레이드</dd></dl><ul class="uc-c-r"><li>서비스 약 500개 · 연 95억 건 요청</li><li>다운타임 거의 없이 전환</li><li>자체 구축 대비 비용 우위</li></ul><p class="uc-c-vs" data-show-lang="ko"><b>대체</b>Kong Gateway OSS · 자체 구축</p><p class="uc-key">다시 만들지 않고 업그레이드로 운영 요건을 채움</p></article>
+<article class="uc-c" data-ind="fin" data-topics="t1" data-uc-domain="ai"><div class="uc-tag">미국 대형 보험 · 금융 그룹</div><div class="uc-c-n">+50개 부서 표준화</div><h3 class="uc-c-t">LLM 접근을 단일 AI Gateway로 통합</h3><ul class="uc-c-r"><li>자체 AI 게이트웨이 구축 · 유지 비용 제거(예상)</li><li>코드 변경 없이 새 모델 추가</li><li>API · Mesh · KIC까지 같은 플랫폼으로 확장</li><li data-show-lang="ko">AI Gateway · Event Gateway를 MCP 기반 에이전트 로드맵의 중심으로</li></ul><p class="uc-c-vs" data-show-lang="ko"><b>대체</b>Apigee · Postman(Insomnia 전사 도입)</p></article>
 <article class="uc-c" data-ind="fin" data-topics="t4" data-uc-domain="ai"><div class="uc-tag">미국 대형 건강보험사</div><div class="uc-c-n">수천 시간 절감</div><h3 class="uc-c-t">자체 AI Gateway 구축 · 운영 공수</h3><ul class="uc-c-r"><li>LLM 사용 데이터를 Dynatrace · Grafana · Splunk로 보내 MTTR 단축 · 차지백</li><li>시맨틱 캐시로 토큰 사용 · LLM 비용 절감</li><li>API · AI 관리를 Konnect 한 화면으로</li></ul></article>
 <article class="uc-c" data-ind="fin" data-topics="t8" data-uc-domain="api"><div class="uc-tag">미국 금융 서비스 기업</div><div class="uc-c-n">1,500개 API 무장애 이전</div><h3 class="uc-c-t">Konnect 단일 컨트롤 플레인으로 전환</h3><ul class="uc-c-r"><li>이전 기간 5개월</li><li>Community → Enterprise → Konnect 단계 전환</li><li>개발자 약 550명이 단일 컨트롤 플레인 · 포털 사용</li></ul></article>
 <article class="uc-c" data-ind="fin" data-topics="" data-uc-domain="api"><div class="uc-tag">미국 대형 자산운용사</div><div class="uc-c-n">연 $2.4M 절감</div><h3 class="uc-c-t">APIOps 자동화 효과</h3><ul class="uc-c-r"><li>앱 400개 이상이 30일 안에 자발적으로 채택</li><li>배포 시간 70% 단축</li><li>설정의 95–98%를 자동 생성</li></ul></article>
@@ -11211,7 +11218,7 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
 <section class="sec" id="uc-fin-gx" data-title="고객 성과">
   <h2>고객 성과</h2>
   <div class="uc-cl" data-uc-list="ind:fin"></div>
-  <p class="note" data-show-lang="ko">국내 기술 검증 · 요구사항 검토 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
+  <p class="note" data-show-lang="ko">국내 기술 검증 · 요구사항 검토 · 수주 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
   <p class="note">Kong Customer Story Library(2026년 3월) 기준 수치입니다. 고객사는 지역 · 업종 단위로 익명화했고, '예상' · '목표' 표기는 고객이 밝힌 추정치입니다.</p>
 </section>
 
@@ -11257,7 +11264,7 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
 <section class="sec" id="uc-tel-gx" data-title="고객 성과">
   <h2>고객 성과</h2>
   <div class="uc-cl" data-uc-list="ind:tel"></div>
-  <p class="note" data-show-lang="ko">국내 기술 검증 · 요구사항 검토 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
+  <p class="note" data-show-lang="ko">국내 기술 검증 · 요구사항 검토 · 수주 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
   <p class="note">Kong Customer Story Library(2026년 3월) 기준 수치입니다. 고객사는 지역 · 업종 단위로 익명화했고, '예상' · '목표' 표기는 고객이 밝힌 추정치입니다.</p>
 </section>
 
@@ -11302,7 +11309,7 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
 <section class="sec" id="uc-mfg-gx" data-title="고객 성과">
   <h2>고객 성과</h2>
   <div class="uc-cl" data-uc-list="ind:mfg"></div>
-  <p class="note" data-show-lang="ko">국내 기술 검증 · 요구사항 검토 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
+  <p class="note" data-show-lang="ko">국내 기술 검증 · 요구사항 검토 · 수주 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
   <p class="note">Kong Customer Story Library(2026년 3월) 기준 수치입니다. 고객사는 지역 · 업종 단위로 익명화했고, '예상' · '목표' 표기는 고객이 밝힌 추정치입니다.</p>
 </section>
 
@@ -11353,7 +11360,7 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
 <section class="sec" id="uc-pub-gx" data-title="고객 성과">
   <h2>고객 성과</h2>
   <div class="uc-cl" data-uc-list="ind:pub"></div>
-  <p class="note" data-show-lang="ko">국내 기술 검증 · 요구사항 검토 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
+  <p class="note" data-show-lang="ko">국내 기술 검증 · 요구사항 검토 · 수주 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
   <p class="note">Kong Customer Story Library(2026년 3월) 기준 수치입니다. 고객사는 지역 · 업종 단위로 익명화했고, '예상' · '목표' 표기는 고객이 밝힌 추정치입니다.</p>
 </section>
 
@@ -11399,7 +11406,7 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
 <section class="sec" id="uc-plat-gx" data-title="고객 성과">
   <h2>고객 성과</h2>
   <div class="uc-cl" data-uc-list="ind:plat"></div>
-  <p class="note" data-show-lang="ko">국내 기술 검증 · 요구사항 검토 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
+  <p class="note" data-show-lang="ko">국내 기술 검증 · 요구사항 검토 · 수주 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
   <p class="note">Kong Customer Story Library(2026년 3월) 기준 수치입니다. 고객사는 지역 · 업종 단위로 익명화했고, '예상' · '목표' 표기는 고객이 밝힌 추정치입니다.</p>
 </section>
 
@@ -11434,7 +11441,7 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
 <section class="sec" id="uc-retail-gx" data-title="고객 성과">
   <h2>고객 성과</h2>
   <div class="uc-cl" data-uc-list="ind:retail"></div>
-  <p class="note" data-show-lang="ko">국내 기술 검증 · 요구사항 검토 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
+  <p class="note" data-show-lang="ko">국내 기술 검증 · 요구사항 검토 · 수주 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
   <p class="note">Kong Customer Story Library(2026년 3월) 기준 수치입니다. 고객사는 지역 · 업종 단위로 익명화했고, '예상' · '목표' 표기는 고객이 밝힌 추정치입니다.</p>
 </section>
 
@@ -11468,7 +11475,7 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
 <section class="sec" id="uc-logi-gx" data-title="고객 성과">
   <h2>고객 성과</h2>
   <div class="uc-cl" data-uc-list="ind:logi"></div>
-  <p class="note" data-show-lang="ko">국내 기술 검증 · 요구사항 검토 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
+  <p class="note" data-show-lang="ko">국내 기술 검증 · 요구사항 검토 · 수주 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
   <p class="note">Kong Customer Story Library(2026년 3월) 기준 수치입니다. 고객사는 지역 · 업종 단위로 익명화했고, '예상' · '목표' 표기는 고객이 밝힌 추정치입니다.</p>
 </section>
 
@@ -11494,7 +11501,7 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
 <section class="sec" id="uc-t1-case" data-title="사례">
   <h2>사례</h2>
   <div class="uc-cl" data-uc-list="topic:t1"></div>
-  <p class="note" data-show-lang="ko">국내 기술 검증 · 요구사항 검토 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
+  <p class="note" data-show-lang="ko">국내 기술 검증 · 요구사항 검토 · 수주 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
   <p class="note">Kong Customer Story Library(2026년 3월) 기준 수치입니다. 고객사는 지역 · 업종 단위로 익명화했고, '예상' · '목표' 표기는 고객이 밝힌 추정치입니다.</p>
 </section>
 
@@ -11517,7 +11524,7 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
   <h2>사례</h2>
   <div class="uc-filt" role="group"><button type="button" class="uc-fc on" data-ind="all" aria-pressed="true">전체</button><button type="button" class="uc-fc" data-ind="fin" aria-pressed="false" data-show-lang="ko">금융</button><button type="button" class="uc-fc" data-ind="mfg" aria-pressed="false">제조 · 반도체</button><button type="button" class="uc-fc" data-ind="retail" aria-pressed="false">리테일</button></div>
   <div class="uc-cl" data-uc-list="topic:t2"></div>
-  <p class="note" data-show-lang="ko">국내 기술 검증 · 요구사항 검토 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
+  <p class="note" data-show-lang="ko">국내 기술 검증 · 요구사항 검토 · 수주 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
   <p class="note">Kong Customer Story Library(2026년 3월) 기준 수치입니다. 고객사는 지역 · 업종 단위로 익명화했고, '예상' · '목표' 표기는 고객이 밝힌 추정치입니다.</p>
 </section>
 
@@ -11539,7 +11546,7 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
 <section class="sec" id="uc-t3-case" data-title="사례" data-show-lang="ko">
   <h2>사례</h2>
   <div class="uc-cl" data-uc-list="topic:t3"></div>
-  <p class="note" data-show-lang="ko">국내 기술 검증 · 요구사항 검토 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
+  <p class="note" data-show-lang="ko">국내 기술 검증 · 요구사항 검토 · 수주 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
 </section>
 
 <section class="sec" id="uc-t3-feat" data-title="사용 기능">
@@ -11561,7 +11568,7 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
   <h2>사례</h2>
   <div class="uc-filt" role="group"><button type="button" class="uc-fc on" data-ind="all" aria-pressed="true">전체</button><button type="button" class="uc-fc" data-ind="fin" aria-pressed="false">금융</button><button type="button" class="uc-fc" data-ind="tel" aria-pressed="false" data-show-lang="ko">통신</button><button type="button" class="uc-fc" data-ind="pub" aria-pressed="false" data-show-lang="ko">공공</button><button type="button" class="uc-fc" data-ind="plat" aria-pressed="false" data-show-lang="ko">플랫폼 · IT</button></div>
   <div class="uc-cl" data-uc-list="topic:t4"></div>
-  <p class="note" data-show-lang="ko">국내 기술 검증 · 요구사항 검토 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
+  <p class="note" data-show-lang="ko">국내 기술 검증 · 요구사항 검토 · 수주 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
   <p class="note">Kong Customer Story Library(2026년 3월) 기준 수치입니다. 고객사는 지역 · 업종 단위로 익명화했고, '예상' · '목표' 표기는 고객이 밝힌 추정치입니다.</p>
 </section>
 
@@ -11583,7 +11590,7 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
 <section class="sec" id="uc-t5-case" data-title="사례">
   <h2>사례</h2>
   <div class="uc-cl" data-uc-list="topic:t5"></div>
-  <p class="note" data-show-lang="ko">국내 기술 검증 · 요구사항 검토 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
+  <p class="note" data-show-lang="ko">국내 기술 검증 · 요구사항 검토 · 수주 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
   <p class="note">Kong Customer Story Library(2026년 3월) 기준 수치입니다. 고객사는 지역 · 업종 단위로 익명화했고, '예상' · '목표' 표기는 고객이 밝힌 추정치입니다.</p>
 </section>
 
@@ -11606,7 +11613,7 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
   <h2>사례</h2>
   <div class="uc-filt" role="group"><button type="button" class="uc-fc on" data-ind="all" aria-pressed="true">전체</button><button type="button" class="uc-fc" data-ind="fin" aria-pressed="false" data-show-lang="ko">금융</button><button type="button" class="uc-fc" data-ind="pub" aria-pressed="false" data-show-lang="ko">공공</button><button type="button" class="uc-fc" data-ind="plat" aria-pressed="false" data-show-lang="ko">플랫폼 · IT</button><button type="button" class="uc-fc" data-ind="logi" aria-pressed="false" data-show-lang="ko">물류 · 운송</button></div>
   <div class="uc-cl" data-uc-list="topic:t6"></div>
-  <p class="note" data-show-lang="ko">국내 기술 검증 · 요구사항 검토 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
+  <p class="note" data-show-lang="ko">국내 기술 검증 · 요구사항 검토 · 수주 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
 </section>
 
 <section class="sec" id="uc-t6-feat" data-title="사용 기능">
@@ -11628,7 +11635,7 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
   <h2>사례</h2>
   <div class="uc-filt" role="group"><button type="button" class="uc-fc on" data-ind="all" aria-pressed="true">전체</button><button type="button" class="uc-fc" data-ind="fin" aria-pressed="false">금융</button><button type="button" class="uc-fc" data-ind="tel" aria-pressed="false" data-show-lang="ko">통신</button><button type="button" class="uc-fc" data-ind="pub" aria-pressed="false">공공</button><button type="button" class="uc-fc" data-ind="plat" aria-pressed="false" data-show-lang="ko">플랫폼 · IT</button></div>
   <div class="uc-cl" data-uc-list="topic:t7"></div>
-  <p class="note" data-show-lang="ko">국내 기술 검증 · 요구사항 검토 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
+  <p class="note" data-show-lang="ko">국내 기술 검증 · 요구사항 검토 · 수주 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
   <p class="note">Kong Customer Story Library(2026년 3월) 기준 수치입니다. 고객사는 지역 · 업종 단위로 익명화했고, '예상' · '목표' 표기는 고객이 밝힌 추정치입니다.</p>
 </section>
 
@@ -11649,9 +11656,9 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
 
 <section class="sec" id="uc-t8-case" data-title="사례">
   <h2>사례</h2>
-  <div class="uc-filt" role="group"><button type="button" class="uc-fc on" data-ind="all" aria-pressed="true">전체</button><button type="button" class="uc-fc" data-ind="fin" aria-pressed="false">금융</button><button type="button" class="uc-fc" data-ind="mfg" aria-pressed="false" data-show-lang="ko">제조 · 반도체</button><button type="button" class="uc-fc" data-ind="retail" aria-pressed="false" data-show-lang="ko">리테일</button></div>
+  <div class="uc-filt" role="group"><button type="button" class="uc-fc on" data-ind="all" aria-pressed="true">전체</button><button type="button" class="uc-fc" data-ind="fin" aria-pressed="false">금융</button><button type="button" class="uc-fc" data-ind="mfg" aria-pressed="false" data-show-lang="ko">제조 · 반도체</button><button type="button" class="uc-fc" data-ind="pub" aria-pressed="false" data-show-lang="ko">공공</button><button type="button" class="uc-fc" data-ind="retail" aria-pressed="false" data-show-lang="ko">리테일</button></div>
   <div class="uc-cl" data-uc-list="topic:t8"></div>
-  <p class="note" data-show-lang="ko">국내 기술 검증 · 요구사항 검토 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
+  <p class="note" data-show-lang="ko">국내 기술 검증 · 요구사항 검토 · 수주 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
   <p class="note">Kong Customer Story Library(2026년 3월) 기준 수치입니다. 고객사는 지역 · 업종 단위로 익명화했고, '예상' · '목표' 표기는 고객이 밝힌 추정치입니다.</p>
 </section>
 
