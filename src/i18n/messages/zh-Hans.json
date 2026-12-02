@@ -7766,5 +7766,17 @@
   "m.1cd35dad3455": "在 Dedicated Cloud Gateway 上完成合作伙伴对接首发",
   "m.c24f68ab17b7": "12 周内为 11 家旅行合作伙伴开通生产流量",
   "m.6fb2bb6b62ce": "每家合作伙伴 2 个 API",
-  "m.95bf9a59a59d": "在扩大合作伙伴开放前替换频发故障的网关"
+  "m.95bf9a59a59d": "在扩大合作伙伴开放前替换频发故障的网关",
+  "m.9640116f2e58": "旧版 APIM 替换",
+  "m.ca3a00b52d2e": "APIOps · 开发者体验",
+  "m.12bcd659be33": "大规模流量",
+  "m.7920beb44f5b": "将 Apigee、MuleSoft、DataPower、3scale 等商用与旧版 APIM 替换为 Kong。",
+  "m.1ac10a1b3412": "现有 APIM 的成本、性能、故障与混合部署局限阻碍了新 API 与合作伙伴开放。",
+  "m.5fad99af693d": "将流量迁到 Kong Gateway 与 Konnect，并在同一平台运行认证、限流、可观测性与 Dev Portal。",
+  "m.e181bb6bcab8": "缩短设计、部署与入驻周期，并通过 Dev Portal 与 GitOps 开放自助服务。",
+  "m.bb5f9092c35f": "人工审核与 ClickOps 使 API 上线与开发者入驻需要数天到数月。",
+  "m.3e964408d43e": "用 decK、CI/CD、Dev Portal 与 Insomnia 标准化声明式交付与自助目录。",
+  "m.851bbbee76f8": "在高峰季与持续高调用量下仍保持延迟、可用率与吞吐量。",
+  "m.faca9205a367": "黑五、支付或车联网等请求突增时，现有网关会成为瓶颈。",
+  "m.c4e4eb3e1af7": "用水平扩展的数据平面与标准插件达到吞吐量、延迟与可用性目标。"
 }

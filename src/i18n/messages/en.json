@@ -7766,5 +7766,17 @@
   "m.1cd35dad3455": "First partner-integration release on Dedicated Cloud Gateway",
   "m.c24f68ab17b7": "Live traffic for 11 travel partners in 12 weeks",
   "m.6fb2bb6b62ce": "2 APIs per partner",
-  "m.95bf9a59a59d": "Replace the failing gateway before opening to more partners"
+  "m.95bf9a59a59d": "Replace the failing gateway before opening to more partners",
+  "m.9640116f2e58": "Legacy APIM displacement",
+  "m.ca3a00b52d2e": "APIOps · developer experience",
+  "m.12bcd659be33": "High-scale traffic",
+  "m.7920beb44f5b": "Replace commercial and legacy APIMs such as Apigee, MuleSoft, DataPower, and 3scale with Kong.",
+  "m.1ac10a1b3412": "Cost, performance, reliability, and hybrid limits of the current APIM block new APIs and partner access.",
+  "m.5fad99af693d": "Move traffic to Kong Gateway and Konnect, and run auth, limits, observability, and the Dev Portal on one platform.",
+  "m.e181bb6bcab8": "Shorten design, deploy, and onboarding cycles and open self-service with Dev Portal and GitOps.",
+  "m.bb5f9092c35f": "Manual review and ClickOps stretch API launches and developer onboarding from days to months.",
+  "m.3e964408d43e": "Standardize declarative delivery and a self-service catalog with decK, CI/CD, Dev Portal, and Insomnia.",
+  "m.851bbbee76f8": "Hold latency, availability, and throughput through peak seasons and steady high volume.",
+  "m.faca9205a367": "Existing gateways bottleneck when traffic spikes for Black Friday, payments, or connected services.",
+  "m.c4e4eb3e1af7": "Meet throughput, latency, and availability targets with horizontally scaled data planes and standard plugins."
 }
