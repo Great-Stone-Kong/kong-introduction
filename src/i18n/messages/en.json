@@ -4760,7 +4760,7 @@
   "m.a4a277f8b7f4": "Cached response",
   "m.a4a30050ab76": "3.8M tokens",
   "m.a4aa8ae069c6": "Coming to Enterprise · available now on Konnect",
-  "m.a4b69faf0c11": "Everyone",
+  "m.a4b69faf0c11": "All",
   "m.a4b936df011a": "The API key a caller presents to AI Gateway. Original credentials stay in the Vault; each person or group gets only a Virtual Key.",
   "m.a4bbe0ae3bc4": "Air-gapped",
   "m.a4bddf5063dc": "Kong re-entry after an external service",
@@ -7367,5 +7367,6 @@
   "m.fcd7d91e8bbf": "→ Expand to AI",
   "m.a201d0556235": "→ Expand to API",
   "m.d99c86d4ac7a": "Shared",
-  "m.3684fe463aa3": "Gateway focus"
+  "m.3684fe463aa3": "Gateway focus",
+  "m.5d0a7c3e91b4": "Switched to ${d} view"
 }

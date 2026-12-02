@@ -1083,13 +1083,12 @@ html[data-rail="usecase"] .nt-lb{white-space:normal;overflow:visible;text-overfl
 .uc-tog button{appearance:none;border:0;background:transparent;color:var(--g400);font:700 13px/1 var(--font);padding:var(--space-2) var(--space-4);border-radius:var(--radius-pill);cursor:pointer}
 .uc-tog button[aria-pressed="true"]{background:var(--mark);color:var(--on-lime)}
 .uc-tog button:focus-visible{outline:2px solid var(--mark);outline-offset:2px}
-.page[data-uc-domain="ai"] [data-uc-domain="api"],
-.page[data-uc-domain="api"] [data-uc-domain="ai"]{display:none!important}
-@media print{
-  .page[data-uc-domain] [data-uc-domain="ai"],
-  .page[data-uc-domain] [data-uc-domain="api"]{display:block!important}
-  .uc-tog{display:none!important}
-}
+html[data-domain="ai"] [data-uc-domain="api"],
+html[data-domain="api"] [data-uc-domain="ai"]{display:none!important}
+.nt-dom{display:flex;width:100%;margin:0 0 var(--space-4);box-sizing:border-box}
+.nt-dom button{flex:1;padding-inline:var(--space-2);white-space:nowrap}
+html[data-domain="ai"] .uc-ig,html[data-domain="api"] .uc-ig{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.uc-bg:has(>li:only-child){grid-template-columns:1fr}
 .uc-flow{display:grid;grid-template-columns:minmax(0,1fr) 28px minmax(0,1fr);gap:var(--space-2);margin-top:var(--space-6);align-items:stretch}
 .uc-fl{padding:var(--space-4);border:1px solid var(--line);border-radius:var(--radius-md)}
 .uc-fl.on{border-color:color-mix(in srgb,var(--mark) 45%,var(--line))}
@@ -1110,7 +1109,7 @@ html[data-rail="usecase"] .nt-lb{white-space:normal;overflow:visible;text-overfl
 .uc-case dt{color:var(--g400);font-weight:700}
 .uc-case dd{margin:0}
 .uc-case ul{margin:var(--space-3) 0 0;padding-left:18px;font-size:13px;color:var(--g300)}
-.uc-key{margin:var(--space-3) 0 0;padding-top:var(--space-3);border-top:1px solid var(--line);font-weight:700;color:var(--heading)}
+.uc-key{margin:var(--space-3) 0 0;padding-top:var(--space-3);border-top:1px solid var(--line);font-size:14px;font-weight:700;color:var(--heading)}
 .uc-feat{display:flex;flex-wrap:wrap;gap:var(--space-2);margin-top:var(--space-3)}
 .uc-bd{font:700 10px var(--font);font-style:normal;padding:1px 6px;border-radius:var(--radius-xs);background:var(--accent-wash);color:var(--mark);margin-left:var(--space-1)}
 .uc-oos{margin:var(--space-3) 0 0;padding:var(--space-2) var(--space-4);border-left:3px solid var(--line2);color:var(--g300)}
@@ -11064,21 +11063,16 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
   <h1>수치로 확인된 Kong 도입 성과</h1>
   <p class="lead">API · AI · 이벤트 게이트웨이와 운영 규모 영역의 도입 결과입니다.</p>
   <p class="uc-ig-src" data-show-lang="ko"><i>참고</i>수치는 Kong 내부 고객 성과 자료 기준이며, 개별 출처는 확인 중입니다.</p>
-  <div class="uc-ig-wrap"><div class="uc-ig" id="uc-ig"><div class="uc-ig-col"><div class="uc-ig-hd"><div><small>API Gateway</small><b>API 게이트웨이 성과</b></div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-build-anywhere"/></svg></div><div class="uc-ig-grid"><div class="uc-ig-c" style="--i:0"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-install"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><span data-to="97" data-d="0">97</span>%</div><div class="uc-ig-l">배포 시간 감소</div><div class="uc-ig-s">5시간 → 10분</div></div></div><div class="uc-ig-c" style="--i:1"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-maintenance"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><span data-to="99.9" data-d="1">99.9</span>%</div><div class="uc-ig-l">업그레이드 가속</div><div class="uc-ig-s">2개월 → 1시간</div></div></div><div class="uc-ig-c" style="--i:2"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-saving"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><small>연간</small>$<span data-to="2.2" data-d="1">2.2</span>M</div><div class="uc-ig-l">비용 절감</div><div class="uc-ig-s">기존 API 관리 솔루션 전환</div></div></div><div class="uc-ig-c" style="--i:3"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-time"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><span data-to="6" data-d="0">6</span><small>주 만에</small></div><div class="uc-ig-l">초고속 마이그레이션</div><div class="uc-ig-s">타사 대비 전환 기간 50% 단축</div></div></div></div></div><div class="uc-ig-col"><div class="uc-ig-hd"><div><small>AI Gateway</small><b>AI 게이트웨이 성과</b></div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-professional"/></svg></div><div class="uc-ig-grid"><div class="uc-ig-c" style="--i:4"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-validation"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><span data-to="98.7" data-d="1">98.7</span>%</div><div class="uc-ig-l">AI 요구사항 충족</div><div class="uc-ig-s">RFI 157개 중 155개</div></div></div><a class="uc-ig-c" href="#uc-t4" style="--i:5"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-analytics-bar"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><small>연간</small>$<span data-to="450" data-d="0">450</span>K</div><div class="uc-ig-l">토큰 절감</div><div class="uc-ig-s">3개월 반에 투자금 회수</div><span class="uc-ig-go">비용 · 토큰 거버넌스 <i aria-hidden="true">→</i></span></div></a><a class="uc-ig-c" href="#uc-t2" style="--i:6"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-ready"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><span data-to="7" data-d="0">7</span><small>주 이내</small></div><div class="uc-ig-l">프로덕션 전환</div><div class="uc-ig-s">멀티 모델 AI 통합</div><span class="uc-ig-go">멀티모델 라우팅 · 가용성 <i aria-hidden="true">→</i></span></div></a><a class="uc-ig-c" href="#uc-t4" style="--i:7"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-performance"/></svg><div class="uc-ig-tx"><div class="uc-ig-n">&lt;<span data-to="1" data-d="0">1</span>ms</div><div class="uc-ig-l">토큰 조회 지연</div><div class="uc-ig-s">Redis 기반 제어</div><span class="uc-ig-go">비용 · 토큰 거버넌스 <i aria-hidden="true">→</i></span></div></a><a class="uc-ig-c w" href="#uc-t3" style="--i:8"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-shield-check"/></svg><div class="uc-ig-tx"><div class="uc-ig-n">$<span data-to="4.3" data-d="1">4.3</span>M</div><div class="uc-ig-l">리스크 노출 완화</div><div class="uc-ig-s">PII 마스킹 · 보안 적용</div><span class="uc-ig-go">개인정보 보호 · 가드레일 <i aria-hidden="true">→</i></span></div></a></div></div><div class="uc-ig-col"><div class="uc-ig-hd"><div><small>Event · Mesh</small><b>이벤트 게이트웨이 · 메시 성과</b></div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-event-gateway"/></svg></div><div class="uc-ig-grid"><div class="uc-ig-c w" style="--i:9"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-gateway"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><span data-to="3" data-d="0">3</span><small>대 게이트웨이</small></div><div class="uc-ig-l">단일 통합</div><div class="uc-ig-s">API · Event · AI 거버넌스 일원화</div></div></div><div class="uc-ig-c w" style="--i:10"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-mesh"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><span data-to="1000" data-d="0">1,000</span>+</div><div class="uc-ig-l">백엔드 메시 전환</div><div class="uc-ig-s">온프레미스 · 클라우드 통합</div></div></div><div class="uc-ig-c w" style="--i:11"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-event-gateway"/></svg><div class="uc-ig-tx"><div class="uc-ig-n">실시간</div><div class="uc-ig-l">Kafka 스트리밍 연동</div><div class="uc-ig-s">이벤트 기반 아키텍처 표준화</div></div></div></div></div><div class="uc-ig-col"><div class="uc-ig-hd"><div><small>Scale · Efficiency</small><b>운영 규모 · 효율성</b></div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-scorecard"/></svg></div><div class="uc-ig-grid"><div class="uc-ig-c" style="--i:12"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-globe"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><b data-show-lang="ko"><small>연간</small><span data-to="450" data-d="0">450</span><small>억 건</small></b><b data-show-lang="en ja zh-Hant zh-Hans"><span data-to="45" data-d="0">45</span>B</b></div><div class="uc-ig-l">API 처리</div><div class="uc-ig-s">트랜잭션 중단 없는 고성능</div></div></div><div class="uc-ig-c" style="--i:13"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-operation"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><span data-to="50" data-d="0">50</span>%</div><div class="uc-ig-l">운영 비용 절감</div><div class="uc-ig-s">관리 인력 0.5명 수준</div></div></div><div class="uc-ig-c" style="--i:14"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-shield"/></svg><div class="uc-ig-tx"><div class="uc-ig-n">손실 0</div><div class="uc-ig-l">피크 타임 장애</div><div class="uc-ig-s">30분당 $180K 손실 위험 차단</div></div></div><div class="uc-ig-c" style="--i:15"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-speed"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><span data-to="60" data-d="0">60</span>%</div><div class="uc-ig-l">평균 응답 시간 개선</div><div class="uc-ig-s">20.1ms → 8.19ms</div></div></div></div></div></div></div>
+  <div class="uc-ig-wrap"><div class="uc-ig" id="uc-ig"><div class="uc-ig-col" data-uc-domain="api"><div class="uc-ig-hd"><div><small>API Gateway</small><b>API 게이트웨이 성과</b></div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-build-anywhere"/></svg></div><div class="uc-ig-grid"><div class="uc-ig-c" style="--i:0"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-install"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><span data-to="97" data-d="0">97</span>%</div><div class="uc-ig-l">배포 시간 감소</div><div class="uc-ig-s">5시간 → 10분</div></div></div><div class="uc-ig-c" style="--i:1"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-maintenance"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><span data-to="99.9" data-d="1">99.9</span>%</div><div class="uc-ig-l">업그레이드 가속</div><div class="uc-ig-s">2개월 → 1시간</div></div></div><div class="uc-ig-c" style="--i:2"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-saving"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><small>연간</small>$<span data-to="2.2" data-d="1">2.2</span>M</div><div class="uc-ig-l">비용 절감</div><div class="uc-ig-s">기존 API 관리 솔루션 전환</div></div></div><div class="uc-ig-c" style="--i:3"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-time"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><span data-to="6" data-d="0">6</span><small>주 만에</small></div><div class="uc-ig-l">초고속 마이그레이션</div><div class="uc-ig-s">타사 대비 전환 기간 50% 단축</div></div></div></div></div><div class="uc-ig-col" data-uc-domain="ai"><div class="uc-ig-hd"><div><small>AI Gateway</small><b>AI 게이트웨이 성과</b></div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-professional"/></svg></div><div class="uc-ig-grid"><div class="uc-ig-c" style="--i:4"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-validation"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><span data-to="98.7" data-d="1">98.7</span>%</div><div class="uc-ig-l">AI 요구사항 충족</div><div class="uc-ig-s">RFI 157개 중 155개</div></div></div><a class="uc-ig-c" href="#uc-t4" style="--i:5"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-analytics-bar"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><small>연간</small>$<span data-to="450" data-d="0">450</span>K</div><div class="uc-ig-l">토큰 절감</div><div class="uc-ig-s">3개월 반에 투자금 회수</div><span class="uc-ig-go">비용 · 토큰 거버넌스 <i aria-hidden="true">→</i></span></div></a><a class="uc-ig-c" href="#uc-t2" style="--i:6"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-ready"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><span data-to="7" data-d="0">7</span><small>주 이내</small></div><div class="uc-ig-l">프로덕션 전환</div><div class="uc-ig-s">멀티 모델 AI 통합</div><span class="uc-ig-go">멀티모델 라우팅 · 가용성 <i aria-hidden="true">→</i></span></div></a><a class="uc-ig-c" href="#uc-t4" style="--i:7"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-performance"/></svg><div class="uc-ig-tx"><div class="uc-ig-n">&lt;<span data-to="1" data-d="0">1</span>ms</div><div class="uc-ig-l">토큰 조회 지연</div><div class="uc-ig-s">Redis 기반 제어</div><span class="uc-ig-go">비용 · 토큰 거버넌스 <i aria-hidden="true">→</i></span></div></a><a class="uc-ig-c w" href="#uc-t3" style="--i:8"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-shield-check"/></svg><div class="uc-ig-tx"><div class="uc-ig-n">$<span data-to="4.3" data-d="1">4.3</span>M</div><div class="uc-ig-l">리스크 노출 완화</div><div class="uc-ig-s">PII 마스킹 · 보안 적용</div><span class="uc-ig-go">개인정보 보호 · 가드레일 <i aria-hidden="true">→</i></span></div></a></div></div><div class="uc-ig-col" data-uc-domain="api"><div class="uc-ig-hd"><div><small>Event · Mesh</small><b>이벤트 게이트웨이 · 메시 성과</b></div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-event-gateway"/></svg></div><div class="uc-ig-grid"><div class="uc-ig-c w" style="--i:9"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-gateway"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><span data-to="3" data-d="0">3</span><small>대 게이트웨이</small></div><div class="uc-ig-l">단일 통합</div><div class="uc-ig-s">API · Event · AI 거버넌스 일원화</div></div></div><div class="uc-ig-c w" style="--i:10"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-mesh"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><span data-to="1000" data-d="0">1,000</span>+</div><div class="uc-ig-l">백엔드 메시 전환</div><div class="uc-ig-s">온프레미스 · 클라우드 통합</div></div></div><div class="uc-ig-c w" style="--i:11"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-event-gateway"/></svg><div class="uc-ig-tx"><div class="uc-ig-n">실시간</div><div class="uc-ig-l">Kafka 스트리밍 연동</div><div class="uc-ig-s">이벤트 기반 아키텍처 표준화</div></div></div></div></div><div class="uc-ig-col"><div class="uc-ig-hd"><div><small>Scale · Efficiency</small><b>운영 규모 · 효율성</b></div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-scorecard"/></svg></div><div class="uc-ig-grid"><div class="uc-ig-c" style="--i:12"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-globe"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><b data-show-lang="ko"><small>연간</small><span data-to="450" data-d="0">450</span><small>억 건</small></b><b data-show-lang="en ja zh-Hant zh-Hans"><span data-to="45" data-d="0">45</span>B</b></div><div class="uc-ig-l">API 처리</div><div class="uc-ig-s">트랜잭션 중단 없는 고성능</div></div></div><div class="uc-ig-c" style="--i:13"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-operation"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><span data-to="50" data-d="0">50</span>%</div><div class="uc-ig-l">운영 비용 절감</div><div class="uc-ig-s">관리 인력 0.5명 수준</div></div></div><div class="uc-ig-c" style="--i:14"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-shield"/></svg><div class="uc-ig-tx"><div class="uc-ig-n">손실 0</div><div class="uc-ig-l">피크 타임 장애</div><div class="uc-ig-s">30분당 $180K 손실 위험 차단</div></div></div><div class="uc-ig-c" style="--i:15"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-speed"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><span data-to="60" data-d="0">60</span>%</div><div class="uc-ig-l">평균 응답 시간 개선</div><div class="uc-ig-s">20.1ms → 8.19ms</div></div></div></div></div></div></div>
   <div class="uc-ig-ind"><b>업종별로 보기</b><a class="uc-chip" href="#uc-fin"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-saving"/></svg>금융</a><a class="uc-chip" href="#uc-tel"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-wifi"/></svg>통신</a><a class="uc-chip" href="#uc-mfg"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-manufacturing"/></svg>제조 · 반도체</a><a class="uc-chip" href="#uc-pub"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-deployment"/></svg>공공</a><a class="uc-chip" href="#uc-plat"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-service-hub"/></svg>플랫폼 · IT</a></div>
 </section>
 </div>
-<div class="page" id="p-uc-fin" data-rail="usecase" data-rgroup="산업별" data-uc-domain="ai" data-icon="saving" data-label="금융">
+<div class="page" id="p-uc-fin" data-rail="usecase" data-rgroup="산업별" data-icon="saving" data-label="금융">
 
 <section class="sec hero" id="uc-fin" data-title="개요">
   <div class="eyebrow">은행 · 증권 · 보험 · 핀테크</div>
   <h1>금융 도입 배경과 효과</h1>
   <p class="lead">망분리 · 개인정보 규제 아래에서 AI를 안전하게 여는 것이 출발점입니다.</p>
-  <div class="uc-tog" role="group" aria-label="관심 게이트웨이">
-  <button type="button" data-dom="ai" aria-pressed="true">AI Gateway</button>
-  <button type="button" data-dom="api" aria-pressed="false">API Gateway</button>
-  <button type="button" data-dom="all" aria-pressed="false">전체</button>
-</div>
   <p class="uc-reg" data-show-lang="ko">관련 규제 · <a href="#sec/x-fsi">금보원 AI 에이전트 평가기준 ↗</a> · <a href="#sec/x-map">규제-Kong 기능 매핑 ↗</a></p>
 </section>
 
@@ -11120,17 +11114,12 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
   <div class="uc-path-g" data-uc-domain="api"><b>API 연결</b><ol class="uc-path"><li><a href="#uc-t8">OSS → Enterprise 전환</a></li><li><a href="#uc-t7">API 권한 관리 · 대외 개방</a></li><li class="out"><a href="#license">라이선스 모델</a></li></ol></div>
 </section>
 </div>
-<div class="page" id="p-uc-tel" data-rail="usecase" data-rgroup="산업별" data-uc-domain="ai" data-icon="wifi" data-label="통신">
+<div class="page" id="p-uc-tel" data-rail="usecase" data-rgroup="산업별" data-icon="wifi" data-label="통신">
 
 <section class="sec hero" id="uc-tel" data-title="개요">
   <div class="eyebrow">이동통신 · 유선 · 미디어</div>
   <h1>통신 도입 배경과 효과</h1>
   <p class="lead">수천 명 규모의 AI 사용을 보이게 만드는 것이 출발점입니다.</p>
-  <div class="uc-tog" role="group" aria-label="관심 게이트웨이">
-  <button type="button" data-dom="ai" aria-pressed="true">AI Gateway</button>
-  <button type="button" data-dom="api" aria-pressed="false">API Gateway</button>
-  <button type="button" data-dom="all" aria-pressed="false">전체</button>
-</div>
 </section>
 
 <section class="sec" id="uc-tel-ai" data-title="AI 연결 도입 배경" data-uc-domain="ai">
@@ -11163,17 +11152,12 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
   <div class="uc-path-g" data-uc-domain="api"><b>API 연결</b><ol class="uc-path"><li><a href="#uc-t7">API 권한 관리 · 대외 개방</a></li><li><a href="#uc-t8">OSS → Enterprise 전환</a></li><li class="out"><a href="#apigw">API Gateway</a></li><li class="out"><a href="#license">라이선스 모델</a></li></ol></div>
 </section>
 </div>
-<div class="page" id="p-uc-mfg" data-rail="usecase" data-rgroup="산업별" data-uc-domain="ai" data-icon="manufacturing" data-label="제조 · 반도체">
+<div class="page" id="p-uc-mfg" data-rail="usecase" data-rgroup="산업별" data-icon="manufacturing" data-label="제조 · 반도체">
 
 <section class="sec hero" id="uc-mfg" data-title="개요">
   <div class="eyebrow">전자 · 반도체 · 소재 · 에너지</div>
   <h1>제조 · 반도체 도입 배경과 효과</h1>
   <p class="lead">수만 명 · 수백 개 AI 자산을 사람 단위로 식별하는 것이 출발점입니다.</p>
-  <div class="uc-tog" role="group" aria-label="관심 게이트웨이">
-  <button type="button" data-dom="ai" aria-pressed="true">AI Gateway</button>
-  <button type="button" data-dom="api" aria-pressed="false">API Gateway</button>
-  <button type="button" data-dom="all" aria-pressed="false">전체</button>
-</div>
 </section>
 
 <section class="sec" id="uc-mfg-ai" data-title="AI 연결 도입 배경" data-uc-domain="ai">
@@ -11206,17 +11190,12 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
   <div class="uc-path-g" data-uc-domain="api"><b>API 연결</b><ol class="uc-path"><li><a href="#uc-t8">OSS → Enterprise 전환</a></li><li class="out"><a href="#infra">인프라 구성</a></li></ol></div>
 </section>
 </div>
-<div class="page" id="p-uc-pub" data-rail="usecase" data-rgroup="산업별" data-uc-domain="ai" data-icon="deployment" data-label="공공">
+<div class="page" id="p-uc-pub" data-rail="usecase" data-rgroup="산업별" data-icon="deployment" data-label="공공">
 
 <section class="sec hero" id="uc-pub" data-title="개요">
   <div class="eyebrow">중앙부처 · 공공기관</div>
   <h1>공공 도입 배경과 효과</h1>
   <p class="lead">규제 점검 항목을 게이트웨이 설정으로 증명하는 것이 출발점입니다.</p>
-  <div class="uc-tog" role="group" aria-label="관심 게이트웨이">
-  <button type="button" data-dom="ai" aria-pressed="true">AI Gateway</button>
-  <button type="button" data-dom="api" aria-pressed="false">API Gateway</button>
-  <button type="button" data-dom="all" aria-pressed="false">전체</button>
-</div>
   <p class="uc-reg" data-show-lang="ko">관련 규제 · <a href="#sec/x-pipc">개인정보위 API 점검 ↗</a> · <a href="#sec/x-zt">과기부 Agentic AI 제로트러스트 ↗</a> · <a href="#sec/x-map">규제-Kong 기능 매핑 ↗</a></p>
 </section>
 
@@ -11256,17 +11235,12 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
   <div class="uc-path-g" data-uc-domain="ai"><b>AI 연결</b><ol class="uc-path"><li><a href="#uc-t3">개인정보 보호 · 가드레일</a></li><li><a href="#uc-t6">폐쇄망 · 하이브리드 운영</a></li><li class="out"><a href="#infra">인프라 구성</a></li></ol></div>
 </section>
 </div>
-<div class="page" id="p-uc-plat" data-rail="usecase" data-rgroup="산업별" data-uc-domain="ai" data-icon="service-hub" data-label="플랫폼 · IT">
+<div class="page" id="p-uc-plat" data-rail="usecase" data-rgroup="산업별" data-icon="service-hub" data-label="플랫폼 · IT">
 
 <section class="sec hero" id="uc-plat" data-title="개요">
   <div class="eyebrow">인터넷 서비스 · 핀테크 플랫폼</div>
   <h1>플랫폼 · IT 도입 배경과 효과</h1>
   <p class="lead">코딩 에이전트가 사내 시스템을 무제한 호출하지 못하게 하는 것이 출발점입니다.</p>
-  <div class="uc-tog" role="group" aria-label="관심 게이트웨이">
-  <button type="button" data-dom="ai" aria-pressed="true">AI Gateway</button>
-  <button type="button" data-dom="api" aria-pressed="false">API Gateway</button>
-  <button type="button" data-dom="all" aria-pressed="false">전체</button>
-</div>
 </section>
 
 <section class="sec" id="uc-plat-ai" data-title="AI 연결 도입 배경" data-uc-domain="ai">
@@ -11300,7 +11274,7 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
   <div class="uc-path-g" data-uc-domain="api"><b>API 연결</b><ol class="uc-path"><li><a href="#uc-t7">API 권한 관리 · 대외 개방</a></li><li class="out"><a href="#idm">Access Management</a></li></ol></div>
 </section>
 </div>
-<div class="page" id="p-uc-t1" data-rail="usecase" data-rgroup="AI 사례" data-icon="identity" data-label="접근 통제 · Shadow AI">
+<div class="page" id="p-uc-t1" data-rail="usecase" data-rgroup="AI 사례" data-uc-domain="ai" data-icon="identity" data-label="접근 통제 · Shadow AI">
 
 <section class="sec hero" id="uc-t1-intro" data-title="개요">
   <div class="eyebrow">Use cases</div>
@@ -11322,7 +11296,7 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
 </section>
 
 </div>
-<div class="page" id="p-uc-t2" data-rail="usecase" data-rgroup="AI 사례" data-icon="routing" data-label="멀티모델 라우팅 · 가용성">
+<div class="page" id="p-uc-t2" data-rail="usecase" data-rgroup="AI 사례" data-uc-domain="ai" data-icon="routing" data-label="멀티모델 라우팅 · 가용성">
 
 <section class="sec hero" id="uc-t2-intro" data-title="개요">
   <div class="eyebrow">Use cases</div>
@@ -11344,7 +11318,7 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
 </section>
 
 </div>
-<div class="page" id="p-uc-t3" data-rail="usecase" data-rgroup="AI 사례" data-icon="shield-check" data-label="개인정보 보호 · 가드레일">
+<div class="page" id="p-uc-t3" data-rail="usecase" data-rgroup="AI 사례" data-uc-domain="ai" data-icon="shield-check" data-label="개인정보 보호 · 가드레일">
 
 <section class="sec hero" id="uc-t3-intro" data-title="개요">
   <div class="eyebrow">Use cases</div>
@@ -11366,7 +11340,7 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
 </section>
 
 </div>
-<div class="page" id="p-uc-t4" data-rail="usecase" data-rgroup="AI 사례" data-icon="percentage" data-label="비용 · 토큰 거버넌스">
+<div class="page" id="p-uc-t4" data-rail="usecase" data-rgroup="AI 사례" data-uc-domain="ai" data-icon="percentage" data-label="비용 · 토큰 거버넌스">
 
 <section class="sec hero" id="uc-t4-intro" data-title="개요">
   <div class="eyebrow">Use cases</div>
@@ -11377,7 +11351,7 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
 
 <section class="sec" id="uc-t4-case" data-title="사례" data-show-lang="ko">
   <h2>사례</h2>
-  <div class="uc-filt" role="group"><button type="button" class="uc-fc on" data-ind="all" aria-pressed="true">전체</button><button type="button" class="uc-fc" data-ind="tel" aria-pressed="false">통신</button><button type="button" class="uc-fc" data-ind="fin" aria-pressed="false">금융</button><button type="button" class="uc-fc" data-ind="plat" aria-pressed="false">플랫폼 · IT</button></div>
+  <div class="uc-filt" role="group"><button type="button" class="uc-fc on" data-ind="all" aria-pressed="true">전체</button><button type="button" class="uc-fc" data-ind="tel" aria-pressed="false">통신</button><button type="button" class="uc-fc" data-ind="fin" aria-pressed="false">금융</button><button type="button" class="uc-fc" data-ind="plat" aria-pressed="false">플랫폼 · IT</button><button type="button" class="uc-fc" data-ind="pub" aria-pressed="false">공공</button></div>
   <div class="uc-cases"><article class="uc-case" data-ind="tel"><div class="uc-tag">통신사</div><h3>조직 · 팀 · 개인별 토큰 대시보드</h3><dl><dt>과제</dt><dd>대규모 사용자 토큰 사용량 가시화 · 예산 통제</dd><dt>구성</dt><dd>Prometheus · Grafana, Consumer별 토큰 한도</dd></dl><ul><li>수천 Consumer 규모 시뮬레이션</li><li>개요 · 기간별 · Consumer 상세 대시보드</li></ul><p class="uc-key">누가 얼마나 쓰는지 보이면 정책을 세울 수 있음</p></article><article class="uc-case" data-ind="fin"><div class="uc-tag">대형 자산운용 · 증권사</div><h3>AI Gateway 6대 영역 통합 검증</h3><dl><dt>과제</dt><dd>라우팅 · 가용성 · 계정 분산 · 스트리밍 · 비용 · 보안을 한 구조에서</dd><dt>구성</dt><dd>하이브리드 CP + DP, 부서별 Consumer · ACL · 토큰 한도</dd></dl><ul><li>단일 인터페이스 다중 모델 · 부서별 접근</li><li>모델 장애 자동 전환</li><li>다중 계정 로드밸런싱</li><li>부서별 토큰 한도</li></ul><p class="uc-key">여섯 영역을 하나의 데이터 플레인으로 처리</p></article><article class="uc-case" data-ind="plat"><div class="uc-tag">기업용 소프트웨어</div><h3>고객 단위 토큰 예산</h3><dl><dt>과제</dt><dd>고객 대면 AI의 토큰을 고객 · 사용자에 귀속하거나 상한을 걸지 못함. 고객마다 Consumer를 만들면 제품 개발과 운영이 겹침</dd><dt>구성</dt><dd>AI Gateway, 비용 태그 · 예산</dd></dl><ul><li>조직 · 사용자 단위 예산</li><li>Consumer 전수 등록 없는 귀속</li><li>출시 전 소비 통제</li></ul><p class="uc-key">고객 수만큼 Consumer를 만들지 않고도 예산을 걸 수 있음</p></article><article class="uc-case" data-ind="pub"><div class="uc-tag">미국 연방 세무 기관</div><h3>티어별 토큰 쿼터와 크로스 클라우드 라우팅</h3><dl><dt>과제</dt><dd>민감 정보(PII/FTI)를 보호하며 급증하는 생성형 AI 수요를 라우팅 · 계측해야 함</dd><dt>구성</dt><dd>멀티 클라우드 하이브리드 CP/DP, Redis 토큰 예산 조회, decK GitOps, 감사 로깅</dd></dl><ul><li>티어별 월 토큰 쿼터 그룹을 1ms 미만 조회로 적용</li><li>한 클라우드의 Kong에서 다른 클라우드 모델로 라우팅(사용 사례 2건)</li><li>보안 통제 15개 항목 증적을 조건부 ATO에 제출, 프로덕션 수동 변경 금지</li></ul><p class="uc-key">구축 · 인가 진행 중 — 목표 가동 전에 증적 구조부터 갖춤</p></article></div>
   <p class="note">국내 기술 검증 · 요구사항 검토 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
 </section>
@@ -11388,7 +11362,7 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
 </section>
 
 </div>
-<div class="page" id="p-uc-t5" data-rail="usecase" data-rgroup="AI 사례" data-icon="ai-runner" data-label="에이전트 · MCP 통제">
+<div class="page" id="p-uc-t5" data-rail="usecase" data-rgroup="AI 사례" data-uc-domain="ai" data-icon="ai-runner" data-label="에이전트 · MCP 통제">
 
 <section class="sec hero" id="uc-t5-intro" data-title="개요">
   <div class="eyebrow">Use cases</div>
@@ -11410,7 +11384,7 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
 </section>
 
 </div>
-<div class="page" id="p-uc-t6" data-rail="usecase" data-rgroup="AI 사례" data-icon="onprem" data-label="폐쇄망 · 하이브리드 운영">
+<div class="page" id="p-uc-t6" data-rail="usecase" data-rgroup="AI 사례" data-uc-domain="ai" data-icon="onprem" data-label="폐쇄망 · 하이브리드 운영">
 
 <section class="sec hero" id="uc-t6-intro" data-title="개요">
   <div class="eyebrow">Use cases</div>
@@ -11421,7 +11395,7 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
 
 <section class="sec" id="uc-t6-case" data-title="사례" data-show-lang="ko">
   <h2>사례</h2>
-  <div class="uc-filt" role="group"><button type="button" class="uc-fc on" data-ind="all" aria-pressed="true">전체</button><button type="button" class="uc-fc" data-ind="fin" aria-pressed="false">금융</button><button type="button" class="uc-fc" data-ind="pub" aria-pressed="false">공공</button></div>
+  <div class="uc-filt" role="group"><button type="button" class="uc-fc on" data-ind="all" aria-pressed="true">전체</button><button type="button" class="uc-fc" data-ind="fin" aria-pressed="false">금융</button><button type="button" class="uc-fc" data-ind="pub" aria-pressed="false">공공</button><button type="button" class="uc-fc" data-ind="plat" aria-pressed="false">플랫폼 · IT</button></div>
   <div class="uc-cases"><article class="uc-case" data-ind="fin"><div class="uc-tag">대형 손해보험사</div><h3>폐쇄망 + 한국어 개인정보 + 장애 대응</h3><dl><dt>과제</dt><dd>인터넷 단절 온프레미스에서 한국어 민감정보를 외부 LLM 전에 탐지 · 마스킹</dd><dt>구성</dt><dd>Gateway Enterprise + 채팅 UI, 승인 · 개인 · MCP 사용자 그룹 분리</dd></dl><ul><li>한국어 PII 탐지(문장 · 표 · 긴 프롬프트)</li><li>성능: 인증 · PII · 로깅 · 급증 · 스트리밍</li><li>감사로그: 사용자 · 모델 · 도구 · 차단 사유</li><li>장애: LLM · 노드 · CP · 망 단절 Failover</li></ul><p class="uc-key">설명이 아니라 동작으로 확인함</p></article><article class="uc-case" data-ind="pub"><div class="uc-tag">전력 계통 운영 기관</div><h3>점대점 AI 연동 전의 중앙 통제</h3><dl><dt>과제</dt><dd>클라우드 모델 · 온프레미스 오픈 모델 · 데이터 플랫폼 · MCP를 팀마다 직접 붙여 중복 개발. 호출이 단일 네트워크 주소로만 남음</dd><dt>구성</dt><dd>Konnect AI Gateway, 클라우드와 온프레미스 모델을 한 통제점으로</dd></dl><ul><li>중앙 AI 거버넌스(모델 · 도구 접근) 확인</li><li>사용자별 토큰 가시성은 도입 목적</li></ul><p class="uc-key">점대점 연동이 늘기 전에 게이트웨이를 먼저 둠</p></article><article class="uc-case" data-ind=""><div class="uc-tag">미국 대형 물류 · 운송 기업</div><h3>온프레미스 K8s 서비스 메시 표준화</h3><dl><dt>과제</dt><dd>온프레미스 K8s에서 애플리케이션 트래픽 · 보안 · 배포 요건을 메시로 표준화</dd><dt>구성</dt><dd>기존 Gateway 고객이 Kong Mesh로 범위 확장, 개발 · 통합 · 운영 · DR 환경 분리</dd></dl><ul><li>초기 내부 도구 8개 앱으로 가동(첫 앱은 교육용)</li><li>온프레미스 백엔드 서비스를 단계 이전, 이후 클라우드 K8s로 확장</li><li>기존 Gateway 업그레이드와 병행</li></ul><p class="uc-key">게이트웨이에서 메시로 같은 정책 체계를 K8s 안쪽까지 넓힘</p></article><article class="uc-case" data-ind="plat"><div class="uc-tag">미디어 · 디지털 오디오 플랫폼 기업</div><h3>대규모 K8s 트래픽의 연합 거버넌스</h3><dl><dt>과제</dt><dd>수동 K8s 설정 · 무분별한 API · 제한된 관측성과 보안 공백</dd><dt>구성</dt><dd>KIC 기반 Gateway EE를 Konnect로 운영, 전역 보안 정책 · RBAC</dd></dl><ul><li>다수의 API를 KIC 기반으로 처리하는 대규모 K8s 운영</li><li>200개 이상 기기 클라이언트에 전역 보안 정책 일괄 적용</li><li>배포 가속 · 인프라 · 유지 비용 절감 · 전사 가시성 확보</li></ul><p class="uc-key">K8s마다 따로 두지 않고 Konnect 한 곳에서 연합 운영함</p></article><article class="uc-case" data-ind="plat"><div class="uc-tag">글로벌 사이버보안 · 디지털 신원 기업</div><h3>규제 워크로드의 어플라이언스 병행 점진 이전</h3><dl><dt>과제</dt><dd>정부 · 금융용 클라우드 HSM 서비스에서 어플라이언스 게이트웨이를 클라우드 네이티브로 교체하되 보안 · 지연 · 컴플라이언스 유지</dd><dt>구성</dt><dd>기존 어플라이언스와 병행, 유스케이스 단위로 Kong Gateway Enterprise로 이전, GitOps 배포</dd></dl><ul><li>첫 유스케이스 프로덕션 처리, 초기 롤아웃 서비스 중단 없음</li><li>OCSP 스테이플링 · 엣지 정책 · PKCS#11 워크로드 최적화 라우팅</li><li>전체 이전 후 기존 어플라이언스 폐기 예정</li></ul><p class="uc-key">병행 운영 뒤 유스케이스 단위로 넘기면 고민감 워크로드도 중단 없이 이전함</p></article></div>
   <p class="note">국내 기술 검증 · 요구사항 검토 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
 </section>
@@ -11432,7 +11406,7 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
 </section>
 
 </div>
-<div class="page" id="p-uc-t7" data-rail="usecase" data-rgroup="API 사례" data-icon="dev-portal" data-label="API 권한 관리 · 대외 개방">
+<div class="page" id="p-uc-t7" data-rail="usecase" data-rgroup="API 사례" data-uc-domain="api" data-icon="dev-portal" data-label="API 권한 관리 · 대외 개방">
 
 <section class="sec hero" id="uc-t7-intro" data-title="개요">
   <div class="eyebrow">Use cases</div>
@@ -11454,7 +11428,7 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
 </section>
 
 </div>
-<div class="page" id="p-uc-t8" data-rail="usecase" data-rgroup="API 사례" data-icon="oss" data-label="OSS → Enterprise 전환">
+<div class="page" id="p-uc-t8" data-rail="usecase" data-rgroup="API 사례" data-uc-domain="api" data-icon="oss" data-label="OSS → Enterprise 전환">
 
 <section class="sec hero" id="uc-t8-intro" data-title="개요">
   <div class="eyebrow">Use cases</div>
@@ -13462,9 +13436,11 @@ function lockedFor(el){
   const lk=el&&el.getAttribute('data-edition-lock'); if(!lk) return false;
   return (' '+lk+' ').indexOf(' '+(document.documentElement.dataset.edition||'enterprise')+' ')<0;
 }
+function domOk(el){ const t=el&&el.getAttribute('data-uc-domain'), d=document.documentElement.dataset.domain||'ai'; return !t||d==='all'||t===d; }
 function audienceOk(el){
   if(!el) return false;
   if(lockedFor(el)) return false;
+  if(!domOk(el)) return false;
   const lang=document.documentElement.dataset.lang||'ko';
   const ed=document.documentElement.dataset.edition||'enterprise';
   const sl=el.getAttribute('data-show-lang');
@@ -13545,6 +13521,32 @@ const PAGES=[...document.querySelectorAll('.page')];
       document.documentElement.dataset.edition=e;
       try{ localStorage.setItem('kong-edition',e); }catch(_){}
       if(typeof window.rebuildAudience==='function') window.rebuildAudience();
+    }
+  };
+})();
+/* Use cases 관심 게이트웨이(AI · API · 전체). data-uc-domain 태그를 audienceOk가 거름 */
+(function(){
+  const KEY='kong-uc-domain', OK={ai:1,api:1,all:1}, LAB={ai:'AI Gateway',api:'API Gateway'};
+  let d='ai';
+  try{ const s=localStorage.getItem(KEY); if(OK[s]) d=s; }catch(_){}
+  try{ const q=new URLSearchParams(location.search).get('domain'); if(OK[q]) d=q; }catch(_){}
+  document.documentElement.dataset.domain=d;
+  window.KONG_DOMAIN={
+    get domain(){ return document.documentElement.dataset.domain||'ai'; },
+    set(x,quiet){
+      if(!OK[x]||x===this.domain) return;
+      document.documentElement.dataset.domain=x;
+      try{ localStorage.setItem(KEY,x); }catch(_){}
+      if(quiet){ if(typeof rebuildNav==='function') rebuildNav(); }
+      else if(typeof window.rebuildAudience==='function') window.rebuildAudience();
+    },
+    /* 비활성 도메인 콘텐츠로 진입(해시 · 링크 · 검색)하면 그 도메인으로 전환 */
+    reveal(el){
+      const t=el&&el.closest&&el.closest('[data-uc-domain]'); if(!t||this.domain==='all') return;
+      const w=t.dataset.ucDomain; if(!LAB[w]||w===this.domain) return;
+      this.set(w,true);
+      const tx=(window.KONG_I18N&&typeof window.KONG_I18N.t==='function')?window.KONG_I18N.t('m.5d0a7c3e91b4',{d:LAB[w]}):LAB[w];
+      if(typeof neToast==='function') neToast(tx);
     }
   };
 })();
@@ -13857,8 +13859,12 @@ const nr=document.getElementById('nr'), nb=document.getElementById('nb');
 const NT_CV='<svg class="nt-cv" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 2l4 4-4 4"/></svg>';
 function pageIcon(p,r){ return pageAttr(p,'icon',r); }
 function ntIcon(p){ const i=pageIcon(p); return i?'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-'+i+'"/></svg>':''; }
+function domSegHTML(){
+  const d=document.documentElement.dataset.domain||'ai';
+  return '<div class="uc-tog nt-dom" role="group" aria-label="관심 게이트웨이">'+[['ai','AI Gateway'],['api','API Gateway'],['all','전체']].map(v=>'<button type="button" data-dom="'+v[0]+'" aria-pressed="'+(v[0]===d)+'">'+v[1]+'</button>').join('')+'</div>';
+}
 function treeHTML(id){
-  let h='', lastG=null;
+  let h=curRail()==='usecase'?domSegHTML():'', lastG=null;
   navPages().forEach(p=>{
     const g=pageRgroup(p)||''; if(g!==lastG){ h+='<div class="nt-g">'+g+'</div>'; lastG=g; }
     const pid=p.id.slice(2), pl=pageLabel(p);
@@ -13886,7 +13892,8 @@ function npNav(pg){
 function setCrumb(secEl){
   if(!nb) return; const pg=document.getElementById('p-'+cur); if(!pg) return;
   const tr=x=>(window.KONG_I18N&&window.KONG_I18N.lang!=='ko'&&typeof window.KONG_I18N.t==='function')?window.KONG_I18N.t(x):x;
-  nb.innerHTML='<span>'+RAIL_LAB[curRail()]+'</span><i aria-hidden="true">›</i><span>'+tr(pageLabel(pg))+'</span>'+(secEl?'<i aria-hidden="true">›</i><b aria-current="location">'+tr(secTitle(secEl))+'</b>':'');
+  const dm=document.documentElement.dataset.domain;
+  nb.innerHTML='<span>'+RAIL_LAB[curRail()]+(curRail()==='usecase'&&dm!=='all'?' · '+(dm==='api'?'API':'AI')+' Gateway':'')+'</span><i aria-hidden="true">›</i><span>'+tr(pageLabel(pg))+'</span>'+(secEl?'<i aria-hidden="true">›</i><b aria-current="location">'+tr(secTitle(secEl))+'</b>':'');
 }
 function secBadge(s){
   const ed=document.documentElement.dataset.edition||'enterprise';
@@ -13900,7 +13907,7 @@ function secBadge(s){
   return '<em class="ne-sb">'+(se.trim()==='enterprise'?'EE':'Konnect')+'</em>';
 }
 function hidNote(pg){
-  const n=[...pg.querySelectorAll('.sec')].filter(x=>langOk(x)&&!audienceOk(x)).length; if(!n) return '';
+  const n=[...pg.querySelectorAll('.sec')].filter(x=>langOk(x)&&domOk(x)&&!audienceOk(x)).length; if(!n) return '';
   const e=(document.documentElement.dataset.edition==='konnect')?'Konnect':'EE';
   const t=(window.KONG_I18N&&typeof window.KONG_I18N.t==='function')?window.KONG_I18N.t('m.b0629c01ce90',{e:e,n:n}):(e+' · '+n);
   return '<div class="ne-hid i18n-no">'+t+'</div>';
@@ -13974,6 +13981,7 @@ window.rebuildAudience=function(){
 };
 function go(id,sec,push,keepScroll){
   let page=document.getElementById('p-'+id);
+  if(window.KONG_DOMAIN) window.KONG_DOMAIN.reveal((sec&&document.getElementById(sec))||page);
   if(page&&lockedFor(page)){ neToast(neLockT()); const cp=cur&&document.getElementById('p-'+cur); if(cp&&audienceOk(cp)&&cp.classList.contains('on')) return; }
   if(!page||!audienceOk(page)) { id=railFirst(); page=document.getElementById('p-'+id); }
   let secEl=sec?document.getElementById(sec):null;
@@ -13988,12 +13996,13 @@ function go(id,sec,push,keepScroll){
   npNav(pg);
   side.classList.remove('open');
   document.title=pageLabel(pg)+' | Kong 소개';
-  if(secEl){ if(window.ucReveal) window.ucReveal(secEl); setTimeout(()=>secEl.scrollIntoView(),30); }
+  if(secEl){ setTimeout(()=>secEl.scrollIntoView(),30); }
   else if(!keepScroll) window.scrollTo(0,0);
   if(push!==false){ const hh=hashFor(id,sec); try{ history.replaceState(null,'',hh); }catch(e){ location.hash=hh.slice(1); } }
   setupSpy();
 }
 side.addEventListener('click',e=>{
+  const dm=e.target.closest('.nt-dom [data-dom]'); if(dm){ e.preventDefault(); window.KONG_DOMAIN.set(dm.dataset.dom); return; }
   const it=e.target.closest('.nt-it[data-p]'); if(it){ e.preventDefault(); go(it.dataset.p); return; }
   if(e.target.closest('.nt-it.dis')){ e.preventDefault(); neToast(neLockT()); return; }
   const a=e.target.closest('a'); if(!a) return; e.preventDefault();
@@ -14002,7 +14011,7 @@ side.addEventListener('click',e=>{
     neToast(el?secAvailToast(el):neLockT());
     return;
   }
-  const s=a.dataset.s, se=document.getElementById(s); if(window.ucReveal) window.ucReveal(se); se.scrollIntoView({behavior:'smooth'});
+  const s=a.dataset.s; document.getElementById(s).scrollIntoView({behavior:'smooth'});
   try{ history.replaceState(null,'',hashFor(cur,s)); }catch(_){}
   side.classList.remove('open');
 });
@@ -14217,39 +14226,9 @@ fromHash();
   }
   document.addEventListener('click',e=>{
     const f=e.target.closest('.uc-fc'); if(f){ const pg=f.closest('.page'); if(pg) ucFilt(pg.id.slice(5),f.dataset.ind||'all'); return; }
-    const a=e.target.closest('a[href^="#uc-t"]'); if(a) ucFilt(a.getAttribute('href').slice(4).split('/')[0],a.dataset.ucInd||'all');
+    const a=e.target.closest('a[href^="#uc-t"]'); if(a) ucFilt(a.getAttribute('href').slice(4).split('/')[0],((a.closest('.page')||{}).id||'').slice(5)||'all');
   });
 })();
-
-/* ---------- Use cases: 산업 페이지 AI/API 토글 (V4) ---------- */
-(function(){
-  const KEY='kong-uc-domain', OK={ai:1,api:1,all:1};
-  const pages=()=>[...document.querySelectorAll('.page')].filter(pg=>pg.querySelector('.uc-tog'));
-  function apply(domain){
-    if(!OK[domain]) domain='ai';
-    pages().forEach(pg=>{
-      pg.dataset.ucDomain=domain;
-      pg.querySelectorAll('.uc-tog [data-dom]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.dom===domain?'true':'false'));
-    });
-  }
-  function set(domain){ apply(domain); try{ localStorage.setItem(KEY,domain); }catch(_){} }
-  /* 숨겨진 도메인 섹션으로 이동하면(트리 · 검색 · 해시) 해당 도메인으로 전환 */
-  window.ucReveal=function(el){
-    const d=el&&el.closest&&el.closest('[data-uc-domain]:not(.page)');
-    const pg=d&&d.closest('.page');
-    if(!d||!pg||!pg.querySelector('.uc-tog')) return;
-    const want=d.dataset.ucDomain, now=pg.dataset.ucDomain;
-    if(now!=='all'&&now!==want) set(want);
-  };
-  let init='ai';
-  try{ const s=localStorage.getItem(KEY); if(OK[s]) init=s; }catch(_){}
-  try{ const q=new URLSearchParams(location.search).get('domain'); if(OK[q]) init=q; }catch(_){}
-  apply(init);
-  const sec=(location.hash.split('/')[1]||'').split('?')[0];
-  if(sec) window.ucReveal(document.getElementById(sec));
-  document.addEventListener('click',e=>{ const b=e.target.closest('.uc-tog [data-dom]'); if(b) set(b.dataset.dom); });
-})();
-
 
 /* ---------- AI 트레이스 목업 ---------- */
 (function(){
