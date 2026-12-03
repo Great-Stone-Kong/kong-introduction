@@ -3,6 +3,8 @@ const INL=new Set(['B','STRONG','EM','I','A','BR','CODE','U','SMALL','SUP','SUB'
 const LANG_ALIAS={zh:'zh-Hans','zh-CN':'zh-Hans','zh-SG':'zh-Hans','zh-TW':'zh-Hant','zh-HK':'zh-Hant','zh-MO':'zh-Hant'};
 let L='ko';
 try{ const q=new URLSearchParams(location.search).get('lang'); L=q||localStorage.getItem('kong-lang')||'ko'; }catch(e){}
+/* Use cases 산업 팩: 생성 시 언어로 연다(?lang 우선, 언어 고정 빌드는 제외) */
+if(window.KONG_UC_PACK&&window.KONG_UC_PACK.lang&&typeof KONG_LANG_LOCKED==='undefined'){ try{ if(!new URLSearchParams(location.search).get('lang')) L=window.KONG_UC_PACK.lang; }catch(e){} }
 if(LANG_ALIAS[L]) L=LANG_ALIAS[L];
 if(LANGS.indexOf(L)<0) L='ko';
 const oT=new Map(), oH=new Map(), oA=new Map(), oI18n=new Map();

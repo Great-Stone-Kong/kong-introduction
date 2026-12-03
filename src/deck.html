@@ -1299,6 +1299,15 @@ body.uc-bc-pr .uc-bc-r2{grid-template-columns:1.3fr 1fr}
 body.uc-bc-pr .uc-bc-rwhy,body.uc-bc-pr .uc-bc-rcat,body.uc-bc-pr .uc-bc-kpi{grid-template-columns:repeat(3,1fr)}
 body.uc-bc-pr .uc-bc-rep.has-cost .uc-bc-kpi{grid-template-columns:repeat(4,1fr)}
 body.uc-bc-pr .uc-bc-kpi b{font-size:19px}
+/* ---------- Use cases 산업 팩 다운로드 (uc-pack) ---------- */
+.uc-pack{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-2) var(--space-3);margin-top:var(--space-4)}
+.uc-pack-btn{display:inline-flex;align-items:center;gap:var(--space-2);border:1px solid var(--mark);background:none;color:var(--heading);font:700 13px var(--font);border-radius:var(--radius-pill);padding:6px var(--space-4);cursor:pointer}
+.uc-pack-btn:hover{background:var(--accent-wash)}
+.uc-pack-btn svg{width:16px;height:16px;fill:currentColor;color:var(--mark)}
+.uc-pack-btn[aria-busy="true"]{opacity:.6;cursor:progress}
+.uc-pack-note{font-size:12px;color:var(--g400)}
+html.uc-pack .uc-pack{display:none}
+.uc-dead{color:inherit;cursor:default}
 .uc-impl{margin:var(--space-3) 0 0;padding-left:18px;color:var(--g300);font-size:14px}
 .uc-impl li{margin:var(--space-1) 0}
 @media (prefers-reduced-motion:reduce){.uc-ig.arm .uc-ig-c{opacity:1;transform:none;transition:none}}
@@ -4882,6 +4891,7 @@ html:not([data-lang="ko"]) .tabs button,html:not([data-lang="ko"]) .btn{white-sp
 <!-- Kong Iconography: transportation --><symbol id="ki-transportation" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M23 21.2496C23.4141 21.2496 23.7498 21.5855 23.75 21.9996C23.75 22.4138 23.4142 22.7496 23 22.7496H1C0.585786 22.7496 0.25 22.4138 0.25 21.9996C0.25015 21.5855 0.585879 21.2496 1 21.2496H23ZM5.36621 1.25448C5.37823 1.25541 5.39041 1.25395 5.40234 1.25546C5.43846 1.25994 5.47398 1.26892 5.50977 1.27889C5.52002 1.28175 5.5309 1.28244 5.54102 1.28573C5.54297 1.28636 5.54492 1.28703 5.54688 1.28768L5.61816 1.316L15.3984 5.7369L19.2471 3.76327L19.249 3.76229L19.5049 3.64803C20.8004 3.14514 22.3013 3.69362 22.9473 4.95956C23.6343 6.30669 23.1005 7.96759 21.751 8.65682L21.752 8.6578L5.74219 16.8775C5.50979 16.9967 5.23174 16.9863 5.00879 16.8502C4.92251 16.7975 4.84939 16.7285 4.79199 16.649L0.554688 12.1764C0.392399 12.005 0.320676 11.7664 0.360352 11.5338C0.400285 11.3011 0.54774 11.1004 0.757812 10.9928L2.53809 10.0826L2.65527 10.0348C2.77566 9.99701 2.90434 9.98978 3.0293 10.0152L5.91113 10.6031L8.53516 9.25643L1.89941 4.10311L1.88184 4.08749C1.87827 4.08454 1.87461 4.08171 1.87109 4.0787L1.84082 4.05233C1.82674 4.03889 1.81556 4.02268 1.80273 4.00839C1.78756 3.99143 1.77154 3.97515 1.75781 3.95663C1.75192 3.9487 1.74676 3.94033 1.74121 3.93221C1.72361 3.9064 1.70601 3.87969 1.69141 3.85116C1.68882 3.84609 1.68703 3.84064 1.68457 3.83553C1.68115 3.82843 1.67799 3.82124 1.6748 3.81405C1.65919 3.77898 1.64562 3.74365 1.63574 3.7076C1.59958 3.57494 1.60056 3.43341 1.63965 3.2994L1.64551 3.27987C1.6503 3.26503 1.65836 3.25142 1.66406 3.2369C1.67478 3.20961 1.68511 3.1821 1.69922 3.15585C1.70668 3.14191 1.71626 3.12928 1.72461 3.11581C1.73818 3.09399 1.75052 3.07113 1.7666 3.05038C1.7702 3.04575 1.77464 3.04123 1.77832 3.03671C1.78848 3.02422 1.80051 3.01341 1.81152 3.00155C1.83486 2.97637 1.85785 2.95157 1.88379 2.93026C1.90884 2.90974 1.93573 2.89107 1.96387 2.87362C1.97295 2.86797 1.98193 2.86225 1.99121 2.85702C1.99993 2.85211 2.00859 2.84697 2.01758 2.84237L4.96777 1.33163C5.01811 1.30589 5.0705 1.28755 5.12305 1.27401C5.15156 1.26663 5.18067 1.26238 5.20996 1.25839C5.22794 1.25598 5.24568 1.25264 5.26367 1.25155C5.29773 1.24939 5.33181 1.2519 5.36621 1.25448ZM21.6113 5.6412C21.3003 5.03172 20.5431 4.78594 19.9307 5.09823L19.9297 5.09725L15.7314 7.25057C15.7259 7.25312 15.7205 7.25597 15.7148 7.25839L10.3232 10.025C10.2931 10.0437 10.2616 10.0587 10.2295 10.0728L6.3623 12.0572C6.24876 12.1154 6.12225 12.1442 5.99609 12.1402L5.87012 12.1256L2.9873 11.5367L2.33301 11.8717L5.56348 15.2828L21.0674 7.32284L21.0684 7.32186L21.1787 7.25839C21.7066 6.91666 21.904 6.21524 21.6113 5.6412ZM3.75 3.64022L10.0078 8.50155L13.6914 6.6119L5.3291 2.83163L3.75 3.64022Z" fill="currentColor"/></symbol><!-- Kong Iconography: healthcare --><symbol id="ki-healthcare" viewBox="0 0 24 24"><path d="M12 0.25C14.0074 0.25 15.704 1.50132 16.4014 3.25H19C20.5142 3.25 21.75 4.48579 21.75 6V21C21.75 22.5142 20.5142 23.75 19 23.75H5C3.48579 23.75 2.25 22.5142 2.25 21V6C2.25 4.48579 3.48579 3.25 5 3.25H7.59863C8.29603 1.50132 9.99255 0.25 12 0.25ZM12 1.75C10.4961 1.75 9.23281 2.78498 8.86523 4.18945C8.7789 4.51945 8.48075 4.75 8.13965 4.75H5C4.31421 4.75 3.75 5.31421 3.75 6V16.25H5.53613L8.3291 10.665L8.38281 10.5742C8.52149 10.3731 8.75132 10.25 9 10.25C9.28408 10.25 9.54385 10.411 9.6709 10.665L12.4639 16.25H17C17.4142 16.25 17.75 16.5858 17.75 17C17.75 17.4142 17.4142 17.75 17 17.75H12C11.7159 17.75 11.4561 17.589 11.3291 17.335L9 12.6768L6.6709 17.335C6.54385 17.589 6.28408 17.75 6 17.75H3.75V21C3.75 21.6858 4.31421 22.25 5 22.25H19C19.6858 22.25 20.25 21.6858 20.25 21V6C20.25 5.31421 19.6858 4.75 19 4.75H15.8604C15.5192 4.75 15.2211 4.51945 15.1348 4.18945C14.7672 2.78498 13.5039 1.75 12 1.75ZM12 4.24023C12.4142 4.24023 12.75 4.57602 12.75 4.99023V5C12.7499 5.4141 12.4141 5.75 12 5.75C11.5859 5.75 11.2501 5.4141 11.25 5V4.99023C11.25 4.57602 11.5858 4.24023 12 4.24023Z" fill="currentColor"/></symbol>
 <!-- Kong Iconography: retail --><symbol id="ki-retail" viewBox="0 0 24 24"><path d="M10 18.25C11.5188 18.25 12.75 19.4812 12.75 21C12.75 22.5188 11.5188 23.75 10 23.75C8.48122 23.75 7.25 22.5188 7.25 21C7.25 19.4812 8.48122 18.25 10 18.25ZM18 18.25C19.5188 18.25 20.75 19.4812 20.75 21C20.75 22.5188 19.5188 23.75 18 23.75C16.4812 23.75 15.25 22.5188 15.25 21C15.25 19.4812 16.4812 18.25 18 18.25ZM10 19.75C9.30964 19.75 8.75 20.3096 8.75 21C8.75 21.6904 9.30964 22.25 10 22.25C10.6904 22.25 11.25 21.6904 11.25 21C11.25 20.3096 10.6904 19.75 10 19.75ZM18 19.75C17.3096 19.75 16.75 20.3096 16.75 21C16.75 21.6904 17.3096 22.25 18 22.25C18.6904 22.25 19.25 21.6904 19.25 21C19.25 20.3096 18.6904 19.75 18 19.75ZM3.11719 0.258789C3.3848 0.301016 3.61264 0.486287 3.70605 0.74707L8.23633 13.418L8.23828 13.4219L8.27344 13.5127C8.47011 13.9577 8.91745 14.25 9.41016 14.25H18.5098C19.0526 14.25 19.54 13.8934 19.708 13.3613L21.7705 4.82422C21.8677 4.42172 22.2733 4.17351 22.6758 4.27051C23.0783 4.36773 23.3265 4.77328 23.2295 5.17578L21.1592 13.7461C21.1557 13.7605 21.1518 13.7749 21.1475 13.7891C20.7921 14.9508 19.7232 15.75 18.5098 15.75H9.41016C8.25557 15.75 7.20895 15.0225 6.82227 13.918V13.917L2.47168 1.75H1C0.585786 1.75 0.25 1.41421 0.25 1C0.25 0.585786 0.585786 0.25 1 0.25H3L3.11719 0.258789ZM14 4.25C14.4142 4.25 14.75 4.58579 14.75 5V7.25H17C17.4142 7.25 17.75 7.58579 17.75 8C17.75 8.41421 17.4142 8.75 17 8.75H14.75V11C14.75 11.4142 14.4142 11.75 14 11.75C13.5858 11.75 13.25 11.4142 13.25 11V8.75H11C10.5858 8.75 10.25 8.41421 10.25 8C10.25 7.58579 10.5858 7.25 11 7.25H13.25V5C13.25 4.58579 13.5858 4.25 14 4.25Z" fill="currentColor"/></symbol>
 <!-- Kong Iconography: oss --><symbol id="ki-oss" viewBox="0 0 24 24"><g clip-path="url(#kioss_clip0_8040_325477)"> <path fill-rule="evenodd" clip-rule="evenodd" d="M14.3799 2.35962C18.2898 -0.10035 21.2597 -0.659646 22.7197 0.790281C24.3095 2.38009 23.34 5.63569 21.1318 9.14087C22.0371 12.4182 21.2069 16.0824 18.6396 18.6497C16.7396 20.5497 14.25 21.5002 11.75 21.5002C10.87 21.5002 9.98985 21.3799 9.12986 21.1399C9.17059 21.1139 9.21022 21.086 9.25095 21.0598C6.90158 22.5544 4.65776 23.5001 2.9404 23.5002L2.95017 23.51C2.08017 23.51 1.33978 23.26 0.79978 22.72C-0.659229 21.2607 -0.101586 18.2922 2.37497 14.3655C1.47089 11.089 2.30137 7.42834 4.87009 4.85962C7.43794 2.29195 11.0965 1.46191 14.372 2.3645C14.3746 2.36287 14.3772 2.36122 14.3799 2.35962ZM3.05955 16.1448C1.39653 19.1004 1.22864 21.0178 1.86033 21.6497C2.55513 22.3445 4.60524 21.9919 7.36521 20.4475C6.467 19.9978 5.61875 19.3983 4.87009 18.6497C4.11683 17.8964 3.51416 17.0487 3.05955 16.1448ZM9.97947 20.5813C10.013 20.5586 10.0465 20.5358 10.0801 20.5129C10.0465 20.5358 10.013 20.5586 9.97947 20.5813ZM10.3886 20.2991C10.4578 20.2507 10.5272 20.202 10.5967 20.1526C10.5273 20.2019 10.4579 20.2506 10.3886 20.2991ZM19.9502 10.8821C18.7345 12.5539 17.2925 14.2301 15.7597 15.76C14.2066 17.3131 12.5064 18.7734 10.8125 19.9983C10.8347 19.9822 10.8576 19.9667 10.8799 19.9504C13.2798 20.2104 15.7598 19.42 17.5898 17.5901C19.4193 15.7606 20.1995 13.2814 19.9502 10.8821ZM19.7373 8.55688C19.6601 8.6768 19.5813 8.79821 19.5 8.92016C19.1 7.83016 18.4698 6.80016 17.5898 5.92016C14.373 2.70339 9.15045 2.70004 5.92966 5.9104L5.63767 6.21802C2.71339 9.45529 2.81034 14.461 5.92966 17.5803C6.79909 18.4597 7.82853 19.0895 8.92771 19.4895C10.6931 18.3221 12.6658 16.7338 14.7099 14.6897C16.8889 12.5107 18.5518 10.4115 19.7373 8.55688ZM20.7627 9.71313C20.8124 9.63819 20.8616 9.56338 20.9101 9.48852C20.8615 9.56331 20.8124 9.63818 20.7627 9.71313ZM21.6699 1.84009C21.0371 1.2074 19.1062 1.37675 16.1484 3.04712C17.0546 3.50208 17.9052 4.10468 18.6601 4.85962C19.4095 5.60898 20.0091 6.45851 20.459 7.35766C22.0083 4.59253 22.3654 2.53558 21.6699 1.84009ZM8.62693 19.6868C8.72498 19.6238 8.82345 19.5591 8.92283 19.4934C8.82368 19.5595 8.72473 19.6234 8.62693 19.6868Z" fill="currentColor"/> </g> <defs> <clipPath id="kioss_clip0_8040_325477"> <rect width="23.51" height="23.51" fill="white"/> </clipPath> </defs></symbol>
+<!-- Kong Iconography: download --><symbol id="ki-download" viewBox="0 0 24 24"><path d="M8 2.25C8.41421 2.25 8.75 2.58579 8.75 3C8.75 3.41421 8.41421 3.75 8 3.75H3C2.31421 3.75 1.75 4.31421 1.75 5V20C1.75 20.6858 2.31421 21.25 3 21.25H21C21.6858 21.25 22.25 20.6858 22.25 20V8C22.25 7.31421 21.6858 6.75 21 6.75H16C15.5858 6.75 15.25 6.41421 15.25 6C15.25 5.58579 15.5858 5.25 16 5.25H21C22.5142 5.25 23.75 6.48579 23.75 8V20C23.75 21.5142 22.5142 22.75 21 22.75H3C1.48579 22.75 0.25 21.5142 0.25 20V5C0.25 3.48579 1.48579 2.25 3 2.25H8ZM12 0.25C12.4142 0.250031 12.75 0.585805 12.75 1V14.1895L15.4697 11.4697C15.7626 11.1769 16.2374 11.1768 16.5303 11.4697C16.8231 11.7626 16.8231 12.2374 16.5303 12.5303L12.5303 16.5303C12.4817 16.5789 12.4261 16.616 12.3691 16.6484C12.342 16.6639 12.3153 16.6803 12.2861 16.6924C12.2541 16.7056 12.2208 16.7141 12.1875 16.7227C12.1744 16.726 12.1618 16.7317 12.1484 16.7344C12.1429 16.7355 12.1374 16.7363 12.1318 16.7373C12.089 16.7449 12.045 16.75 12 16.75C11.9546 16.75 11.9103 16.745 11.8672 16.7373C11.8617 16.7363 11.8561 16.7355 11.8506 16.7344C11.8372 16.7317 11.8246 16.7261 11.8115 16.7227C11.7783 16.714 11.7449 16.7056 11.7129 16.6924C11.6838 16.6803 11.657 16.664 11.6299 16.6484C11.5732 16.616 11.5181 16.5787 11.4697 16.5303L7.46973 12.5303C7.17683 12.2374 7.17683 11.7626 7.46973 11.4697C7.76262 11.1769 8.23739 11.1768 8.53027 11.4697L11.25 14.1895V1C11.25 0.585786 11.5858 0.25 12 0.25Z" fill="currentColor"/></symbol>
 <!-- Kong Iconography: install --><symbol id="ki-install" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M11.7499 0.25C12.1642 0.25 12.4999 0.585786 12.4999 1V9.18945L16.2197 5.46973C16.5126 5.17683 16.9873 5.17683 17.2802 5.46973C17.5731 5.76262 17.5731 6.23738 17.2802 6.53027L12.2802 11.5303C12.2316 11.5789 12.176 11.616 12.1191 11.6484C12.0919 11.6639 12.0652 11.6803 12.0361 11.6924C12.004 11.7056 11.9707 11.7141 11.9374 11.7227C11.9243 11.7261 11.9118 11.7317 11.8984 11.7344C11.8929 11.7355 11.8873 11.7363 11.8818 11.7373C11.8389 11.7449 11.795 11.75 11.7499 11.75C11.7046 11.75 11.6603 11.745 11.6171 11.7373C11.6116 11.7363 11.606 11.7355 11.6005 11.7344C11.5871 11.7317 11.5746 11.7261 11.5615 11.7227C11.5282 11.714 11.4949 11.7057 11.4628 11.6924C11.4337 11.6803 11.407 11.664 11.3798 11.6484C11.3231 11.616 11.2681 11.5787 11.2197 11.5303L6.21967 6.53027C5.92678 6.23738 5.92678 5.76262 6.21967 5.46973C6.51256 5.17683 6.98732 5.17683 7.28022 5.46973L10.9999 9.18945V1C10.9999 0.585786 11.3357 0.25 11.7499 0.25Z" fill="currentColor"/> <path d="M20.75 14.25C22.2688 14.25 23.5 15.4812 23.5 17V21C23.5 22.5188 22.2688 23.75 20.75 23.75H2.75C1.23122 23.75 0 22.5188 0 21V17C0 15.4812 1.23122 14.25 2.75 14.25H20.75ZM2.75 15.75C2.05964 15.75 1.5 16.3096 1.5 17V21C1.5 21.6904 2.05964 22.25 2.75 22.25H20.75C21.4404 22.25 22 21.6904 22 21V17C22 16.3096 21.4404 15.75 20.75 15.75H2.75ZM4.75 18.25C5.16421 18.25 5.5 18.5858 5.5 19V19.0098C5.5 19.424 5.16421 19.7598 4.75 19.7598C4.33579 19.7598 4 19.424 4 19.0098V19C4 18.5858 4.33579 18.25 4.75 18.25ZM8.75 18.25C9.16421 18.25 9.5 18.5858 9.5 19V19.0098C9.5 19.424 9.16421 19.7598 8.75 19.7598C8.33579 19.7598 8 19.424 8 19.0098V19C8 18.5858 8.33579 18.25 8.75 18.25Z" fill="currentColor"/></symbol>
 <!-- Kong Iconography: maintenance --><symbol id="ki-maintenance" viewBox="0 0 24 24"><g clip-path="url(#kimaintenance_clip0_8040_326302)"> <path d="M4.18031 23.5C4.18031 23.5 4.10031 23.5 4.06031 23.5C2.89031 23.47 1.82031 22.97 1.04031 22.1C-0.459692 20.43 -0.329691 17.82 1.34031 16.16L8.28031 9.22997C7.66031 6.26997 8.82031 3.24997 11.3003 1.43997C13.5503 -0.190029 16.5303 -0.450029 19.1003 0.759971C19.3203 0.859971 19.4803 1.06997 19.5203 1.30997C19.5603 1.54997 19.4803 1.79997 19.3103 1.96997L15.8403 5.42997L16.3903 7.07997L18.0603 7.63997L21.5403 4.16997C21.7103 3.99997 21.9503 3.91997 22.2003 3.95997C22.4403 3.99997 22.6403 4.15997 22.7503 4.37997C24.1503 7.31997 23.5503 10.84 21.2503 13.12C19.4103 14.95 16.7603 15.73 14.2503 15.2L7.17031 22.27C6.38031 23.06 5.30031 23.5 4.18031 23.5ZM15.7803 1.50997C14.5003 1.50997 13.2303 1.89997 12.1903 2.64997C10.0903 4.17997 9.16031 6.77997 9.83031 9.26997C9.90031 9.52997 9.83031 9.80997 9.64031 9.99997L2.40031 17.23C1.32031 18.31 1.21031 20.05 2.16031 21.11C2.66031 21.67 3.36031 21.99 4.11031 22.01C4.86031 22.03 5.58031 21.75 6.12031 21.22L13.5003 13.85C13.6903 13.66 13.9703 13.59 14.2203 13.66C16.3503 14.23 18.6403 13.62 20.2103 12.06C21.8003 10.48 22.3803 8.16997 21.7903 6.04997L18.8003 9.02997C18.6003 9.22997 18.3003 9.29997 18.0303 9.20997L15.5703 8.38997C15.3503 8.31997 15.1703 8.13997 15.1003 7.91997L14.2803 5.46997C14.1903 5.19997 14.2603 4.89997 14.4603 4.69997L17.4303 1.73997C16.8903 1.58997 16.3303 1.51997 15.7803 1.51997V1.50997Z" fill="currentColor"/> <path d="M4.75977 19.51C4.34977 19.51 4.00977 19.17 4.00977 18.76C4.00977 18.35 4.34977 18.01 4.75977 18.01C5.16977 18.01 5.50977 18.34 5.50977 18.76C5.50977 19.18 5.16977 19.52 4.75977 19.52V19.51Z" fill="currentColor"/> </g> <defs> <clipPath id="kimaintenance_clip0_8040_326302"> <rect width="24" height="24" fill="white"/> </clipPath> </defs></symbol>
 <!-- Kong Iconography: time --><symbol id="ki-time" viewBox="0 0 24 24"><path d="M18.793 5.29297C19.1835 4.90244 19.8165 4.90244 20.207 5.29297C20.5976 5.68349 20.5976 6.31651 20.207 6.70703L18.8027 8.11035C20.1707 9.689 21 11.7472 21 14C21 18.9706 16.9706 23 12 23C7.02944 23 3 18.9706 3 14C3 9.02944 7.02944 5 12 5C13.9967 5 15.8412 5.65072 17.334 6.75098L18.793 5.29297ZM12 7C8.13401 7 5 10.134 5 14C5 17.866 8.13401 21 12 21C15.866 21 19 17.866 19 14C19 10.134 15.866 7 12 7ZM14 1C14.5523 1 15 1.44772 15 2C15 2.55228 14.5523 3 14 3H10C9.44772 3 9 2.55228 9 2C9 1.44772 9.44772 1 10 1H14Z" fill="currentColor"/> <path fill-rule="evenodd" clip-rule="evenodd" d="M12 8C12.5523 8 13 8.44772 13 9V14C13 14.5523 12.5523 15 12 15C11.4477 15 11 14.5523 11 14V9C11 8.44772 11.4477 8 12 8Z" fill="currentColor"/></symbol>
@@ -11443,6 +11453,8 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
   <h1>금융 도입 배경과 효과</h1>
   <p class="lead">망분리 · 개인정보 규제 아래에서 AI를 안전하게 여는 것이 출발점입니다.</p>
   <p class="uc-reg" data-show-lang="ko">관련 규제 · <a href="#sec/x-fsi">금보원 AI 에이전트 평가기준 ↗</a> · <a href="#sec/x-map">규제-Kong 기능 매핑 ↗</a></p>
+
+  <div class="uc-pack"><button type="button" class="uc-pack-btn" data-pack="fin"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-download"/></svg><span>이 산업 자료 HTML 다운로드</span></button><span class="uc-pack-note">Use case 맵 · 비즈니스 케이스 · 이 산업의 사례만 담은 단일 HTML · 현재 언어 · 에디션 기준</span></div>
 </section>
 
 <section class="sec" id="uc-fin-both" data-title="공통 기반">
@@ -11496,6 +11508,8 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
   <div class="eyebrow">이동통신 · 유선 · 미디어</div>
   <h1>통신 도입 배경과 효과</h1>
   <p class="lead">수천 명 규모의 AI 사용을 보이게 만드는 것이 출발점입니다.</p>
+
+  <div class="uc-pack"><button type="button" class="uc-pack-btn" data-pack="tel"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-download"/></svg><span>이 산업 자료 HTML 다운로드</span></button><span class="uc-pack-note">Use case 맵 · 비즈니스 케이스 · 이 산업의 사례만 담은 단일 HTML · 현재 언어 · 에디션 기준</span></div>
 </section>
 
 <section class="sec" id="uc-tel-ai" data-title="AI 연결 도입 배경" data-uc-domain="ai">
@@ -11541,6 +11555,8 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
   <div class="eyebrow">전자 · 반도체 · 소재 · 에너지</div>
   <h1>제조 · 반도체 도입 배경과 효과</h1>
   <p class="lead">수만 명 · 수백 개 AI 자산을 사람 단위로 식별하는 것이 출발점입니다.</p>
+
+  <div class="uc-pack"><button type="button" class="uc-pack-btn" data-pack="mfg"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-download"/></svg><span>이 산업 자료 HTML 다운로드</span></button><span class="uc-pack-note">Use case 맵 · 비즈니스 케이스 · 이 산업의 사례만 담은 단일 HTML · 현재 언어 · 에디션 기준</span></div>
 </section>
 
 <section class="sec" id="uc-mfg-ai" data-title="AI 연결 도입 배경" data-uc-domain="ai">
@@ -11587,6 +11603,8 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
   <h1>공공 도입 배경과 효과</h1>
   <p class="lead">규제 점검 항목을 게이트웨이 설정으로 증명하는 것이 출발점입니다.</p>
   <p class="uc-reg" data-show-lang="ko">관련 규제 · <a href="#sec/x-pipc">개인정보위 API 점검 ↗</a> · <a href="#sec/x-zt">과기부 Agentic AI 제로트러스트 ↗</a> · <a href="#sec/x-map">규제-Kong 기능 매핑 ↗</a></p>
+
+  <div class="uc-pack"><button type="button" class="uc-pack-btn" data-pack="pub"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-download"/></svg><span>이 산업 자료 HTML 다운로드</span></button><span class="uc-pack-note">Use case 맵 · 비즈니스 케이스 · 이 산업의 사례만 담은 단일 HTML · 현재 언어 · 에디션 기준</span></div>
 </section>
 
 <section class="sec" id="uc-pub-both" data-title="공통 기반">
@@ -11638,6 +11656,8 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
   <div class="eyebrow">인터넷 서비스 · 핀테크 플랫폼</div>
   <h1>플랫폼 · IT 도입 배경과 효과</h1>
   <p class="lead">코딩 에이전트가 사내 시스템을 무제한 호출하지 못하게 하는 것이 출발점입니다.</p>
+
+  <div class="uc-pack"><button type="button" class="uc-pack-btn" data-pack="plat"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-download"/></svg><span>이 산업 자료 HTML 다운로드</span></button><span class="uc-pack-note">Use case 맵 · 비즈니스 케이스 · 이 산업의 사례만 담은 단일 HTML · 현재 언어 · 에디션 기준</span></div>
 </section>
 
 <section class="sec" id="uc-plat-ai" data-title="AI 연결 도입 배경" data-uc-domain="ai">
@@ -11684,6 +11704,8 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
   <div class="eyebrow">이커머스 · 패션 · 홈 리빙</div>
   <h1>리테일 도입 배경과 효과</h1>
   <p class="lead">피크 시즌 트래픽과 늘어나는 AI 서비스를 같은 게이트웨이 정책으로 감당하는 것이 출발점입니다.</p>
+
+  <div class="uc-pack"><button type="button" class="uc-pack-btn" data-pack="retail"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-download"/></svg><span>이 산업 자료 HTML 다운로드</span></button><span class="uc-pack-note">Use case 맵 · 비즈니스 케이스 · 이 산업의 사례만 담은 단일 HTML · 현재 언어 · 에디션 기준</span></div>
 </section>
 
 <section class="sec" id="uc-retail-ai" data-title="AI 연결 도입 배경" data-uc-domain="ai">
@@ -11718,6 +11740,8 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
   <div class="eyebrow">해운 · 물류 · 항공 운송</div>
   <h1>물류 · 운송 도입 배경과 효과</h1>
   <p class="lead">24×7 운송 API와 운영 AI 에이전트를 같은 통제 아래 두는 것이 출발점입니다.</p>
+
+  <div class="uc-pack"><button type="button" class="uc-pack-btn" data-pack="logi"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-download"/></svg><span>이 산업 자료 HTML 다운로드</span></button><span class="uc-pack-note">Use case 맵 · 비즈니스 케이스 · 이 산업의 사례만 담은 단일 HTML · 현재 언어 · 에디션 기준</span></div>
 </section>
 
 <section class="sec" id="uc-logi-ai" data-title="AI 연결 도입 배경" data-uc-domain="ai">
@@ -11754,6 +11778,8 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
   <div class="eyebrow">병원 · 제약 · 의료 SaaS</div>
   <h1>헬스케어 · 제약 도입 배경과 효과</h1>
   <p class="lead">임상 · 환자 데이터를 다루는 AI와 규제 워크로드 API를 같은 게이트웨이 정책으로 묶는 것이 출발점입니다.</p>
+
+  <div class="uc-pack"><button type="button" class="uc-pack-btn" data-pack="health"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-download"/></svg><span>이 산업 자료 HTML 다운로드</span></button><span class="uc-pack-note">Use case 맵 · 비즈니스 케이스 · 이 산업의 사례만 담은 단일 HTML · 현재 언어 · 에디션 기준</span></div>
 </section>
 
 <section class="sec" id="uc-health-ai" data-title="AI 연결 도입 배경" data-uc-domain="ai">
@@ -12067,6 +12093,7 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
     <div class="mf"><span>© Gartner, Inc · As of September 2026</span><a href="https://konghq.com/resources/reports/gartner-magic-quadrant-full-lifecycle-api-management" target="_blank" rel="noopener noreferrer">전체 리포트 보기 ↗</a></div>
   </div>
 </div>
+<script id="kong-src-cap">window.__KONG_SRC=document.documentElement.outerHTML;</script>
 <script>
 /* ---------- 경쟁 비교 데이터 ---------- */
 // 값: 1=지원, 2=부분, 0=미지원
@@ -14053,7 +14080,7 @@ function audienceOk(el){
 }
 function visiblePages(){ return PAGES.filter(audienceOk); }
 /* ---------- rail (Kong · AI · API) ---------- */
-const RAILS=['kong','ai','api','usecase'];
+const RAILS=window.KONG_UC_PACK?['usecase']:['kong','ai','api','usecase'];
 function pageRails(p){ return ((p&&p.dataset.rail)||'api').split(/\s+/); }
 function curRail(){ return document.documentElement.dataset.rail||'kong'; }
 function pageAttr(p,base,r){ if(!p) return ''; r=r||curRail(); return p.getAttribute('data-'+base+'-'+r)||p.getAttribute('data-'+base)||''; }
@@ -14090,7 +14117,7 @@ const PAGES=[...document.querySelectorAll('.page')];
 (function(){
   let r=null;
   try{ r=new URLSearchParams(location.search).get('rail')||localStorage.getItem('kong-rail'); }catch(e){}
-  document.documentElement.dataset.rail=(RAILS.indexOf(r)>=0)?r:'kong';
+  document.documentElement.dataset.rail=(RAILS.indexOf(r)>=0)?r:(window.KONG_UC_PACK?'usecase':'kong');
   window.KONG_RAIL={
     get rail(){ return document.documentElement.dataset.rail||'kong'; },
     setRail(x,opt){
@@ -14113,7 +14140,7 @@ const PAGES=[...document.querySelectorAll('.page')];
 })();
 (function(){
   let ed='enterprise';
-  try{ const q=new URLSearchParams(location.search).get('edition'); ed=q||localStorage.getItem('kong-edition')||'enterprise'; }catch(e){}
+  try{ const q=new URLSearchParams(location.search).get('edition'); ed=q||(window.KONG_UC_PACK&&window.KONG_UC_PACK.ed)||localStorage.getItem('kong-edition')||'enterprise'; }catch(e){}
   if(ed!=='enterprise'&&ed!=='konnect') ed='enterprise';
   document.documentElement.dataset.edition=ed;
   window.KONG_EDITION={
@@ -14868,7 +14895,56 @@ fromHash();
     (d.fonts&&d.fonts.ready?d.fonts.ready:Promise.resolve()).then(()=>setTimeout(go,120));
   });
   new MutationObserver(()=>calc()).observe(document.documentElement,{attributes:true,attributeFilter:['data-lang']});
-  load('a');
+  load((window.KONG_UC_PACK&&window.KONG_UC_PACK.scn)||'a');
+})();
+/* ---------- Use cases 산업 팩: 원본(__KONG_SRC)에서 해당 산업 페이지만 남긴 단일 HTML ---------- */
+(function(){
+  const PK=window.KONG_UC_PACK; if(PK) document.documentElement.classList.add('uc-pack');
+  const SCN={fin:'a',tel:'d',mfg:'b',pub:'c',plat:'b',retail:'b',logi:'d',health:'c'};
+  function build(ind){
+    const src=window.__KONG_SRC, cap=document.getElementById('kong-src-cap'); if(!src||!cap) return null;
+    const all=[...document.scripts], at=all.indexOf(cap);
+    const tail=all.slice(at+1).map(x=>x.outerHTML).join('\n');
+    const doc=new DOMParser().parseFromString('<!doctype html>'+src,'text/html');
+    const ip=doc.getElementById('p-uc-'+ind); if(!ip) return null;
+    const keep=new Set(['p-uc-map','p-uc-bc','p-uc-'+ind]);
+    ip.querySelectorAll('a[href^="#uc-t"]').forEach(a=>keep.add('p-uc-'+a.getAttribute('href').slice(1).split('/')[0]));
+    const tpl=doc.getElementById('uc-lib');
+    if(tpl) [...tpl.content.querySelectorAll('article.uc-c')].forEach(c=>{
+      if(c.getAttribute('data-ind')!==ind){ c.remove(); return; }
+      (c.getAttribute('data-topics')||'').split(/\s+/).filter(Boolean).forEach(t=>keep.add('p-uc-'+t));
+    });
+    doc.querySelectorAll('.page').forEach(pg=>{ if(!keep.has(pg.id)) pg.remove(); });
+    doc.querySelectorAll('.uc-fc[data-ind]').forEach(b=>{ const d=b.getAttribute('data-ind'); if(d!=='all'&&d!==ind) b.remove(); });
+    doc.querySelectorAll('#nr .nr-b[data-rail]').forEach(b=>{ const r=b.getAttribute('data-rail'); if(r==='ai'||r==='api') b.remove(); });
+    doc.querySelectorAll('a[href^="#"]').forEach(a=>{
+      const raw=a.getAttribute('href').slice(1).replace(/^(kong|ai|api|usecase):/,''), pid=raw.split('/')[0];
+      if(!pid||doc.getElementById('p-'+pid)||doc.getElementById(pid)) return;
+      const sp=doc.createElement('span'); sp.className=((a.getAttribute('class')||'')+' uc-dead').trim(); sp.innerHTML=a.innerHTML.replace(/\s*↗\s*$/,''); a.replaceWith(sp);
+    });
+    const he=doc.documentElement; [...he.attributes].forEach(at=>{ if(at.name!=='lang') he.removeAttribute(at.name); });
+    const meta=doc.createElement('script');
+    const cfg={ind:ind,scn:SCN[ind]||'a',lang:document.documentElement.dataset.lang||'ko',ed:document.documentElement.dataset.edition||'enterprise'};
+    meta.textContent='window.KONG_UC_PACK='+JSON.stringify(cfg)+';try{if(!location.hash)history.replaceState(null,"",location.pathname+location.search+"#uc-'+ind+'");}catch(e){}';
+    doc.head.insertBefore(meta,doc.head.firstChild);
+    const lbl=(document.getElementById('p-uc-'+ind)||{}).getAttribute?document.getElementById('p-uc-'+ind).getAttribute('data-label'):ind;
+    const tt=doc.querySelector('title'); if(tt) tt.textContent='Kong Use cases · '+ind;
+    doc.body.insertAdjacentHTML('beforeend',tail);
+    return '<!doctype html>\n'+he.outerHTML;
+  }
+  window.KONG_UC_PACK_BUILD=build;
+  document.addEventListener('click',e=>{
+    const b=e.target.closest('.uc-pack-btn'); if(!b) return;
+    const ind=b.getAttribute('data-pack'); b.setAttribute('aria-busy','true');
+    setTimeout(()=>{
+      try{
+        const html=build(ind); if(!html) return;
+        const url=URL.createObjectURL(new Blob([html],{type:'text/html'}));
+        const a=document.createElement('a'); a.href=url; a.download='kong-usecases-'+ind+'-'+(document.documentElement.dataset.lang||'ko')+'.html';
+        document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(url),4000);
+      } finally { b.removeAttribute('aria-busy'); }
+    },30);
+  });
 })();
 /* ---------- Use cases: 맵 인포그래픽 카운트업 · 스태거 ---------- */
 (function(){
