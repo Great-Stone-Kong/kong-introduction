@@ -1253,6 +1253,9 @@ html[data-theme="light"] .uc-bc-ty{color:#fff}
 #uc-bc-calc .uc-bc-roi1,.uc-bc-rep .uc-bc-roi1{display:none}
 #uc-bc-calc.has-cost .uc-bc-roi1,.uc-bc-rep.has-cost .uc-bc-roi1{display:block}#uc-bc-calc.has-cost .uc-bc-roi0{display:none}
 #uc-bc-calc.has-cost .uc-bc-nocost{display:none}#uc-bc-calc:not(.has-cost) [data-o="cost"]{display:none}
+.uc-bc-basis ul{margin:0;padding-left:18px;font-size:12.5px;line-height:1.6;color:var(--g300);word-break:keep-all}
+.uc-bc-basis li{margin:var(--space-1) 0}
+.uc-bc-basis li::marker{color:var(--g400)}
 .uc-bc-acts{display:flex;align-items:center;gap:var(--space-3);margin:var(--space-3) 0}
 .uc-bc-btn{border:1px solid var(--mark);background:var(--mark);color:var(--navy);font:700 13px "Space Grotesk",var(--font);border-radius:var(--radius-pill);padding:6px var(--space-4);cursor:pointer}
 .uc-bc-rep{border:1px solid var(--line);border-radius:var(--radius-lg);background:var(--card);padding:var(--space-6);font-size:13px}
@@ -11415,13 +11418,13 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
         <p class="note uc-bc-roi0">견적이 있으면 연간 비용을 넣어 ROI와 회수 기간을 확인하세요.</p>
         <p class="note uc-bc-roi1"><span>3년 ROI</span> <b data-o="roi"></b> · <span>회수 기간</span> <b data-o="pb"></b></p></div>
       <p class="note">예시 입력과 공개 연구 · 고객 사례 범위로 만든 추정 모델이며, 결과를 보장하지 않습니다. 귀사의 실제 값으로 바꿔 계산하세요.</p>
-      <details class="vr-more"><summary>산정 기준</summary><ul>
+      <details class="vr-more uc-bc-basis"><summary>산정 기준</summary><div class="vr-mb"><ul>
         <li>가치 가설을 세우는 모델이며 ROI 약속이 아닙니다.</li>
         <li>기본 효과율은 API 관리 플랫폼 범주의 공개 경제성 연구(3년 ROI 227–674%, 벤더 의뢰 · 합성 조직 기준), Kong 고객 사례 실측 범위, 업계 통계의 보수적 값입니다.</li>
         <li>편익은 현금 절감 · 인력 재배치 · 장애 손실 회피 · 성장 이익으로 나눕니다. 인력 재배치는 예산 절감이 아닙니다.</li>
         <li>연차 실현 40 · 70 · 100%, 위험 조정은 현금 10% · 인력 15% · 회피 15% · 성장 20% 하향입니다.</li>
         <li>손익분기 연간 비용은 Kong 가격이 아니라, 이 편익으로 회수 가능한 연간 총 도입 비용(라이선스 · 인프라 · 운영)의 상한입니다.</li>
-      </ul></details>
+      </ul></div></details>
     </div>
   </div>
 </section>
