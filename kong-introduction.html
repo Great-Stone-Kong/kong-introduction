@@ -1306,7 +1306,7 @@ body.uc-bc-pr .uc-bc-kpi b{font-size:19px}
 .uc-pack-btn svg{width:16px;height:16px;fill:currentColor;color:var(--mark)}
 .uc-pack-btn[aria-busy="true"]{opacity:.6;cursor:progress}
 .uc-pack-note{font-size:12px;color:var(--g400)}
-html.uc-pack .uc-pack{display:none}
+html.uc-pack .uc-pack,html.uc-pack #ne-seg,html.uc-pack .ne-cap,html.uc-pack #lib-btn,html.uc-pack #nl-btn,html.uc-pack #vi-btn,html.uc-pack .lsw,html.uc-pack .vbox{display:none!important}
 .uc-dead{color:inherit;cursor:default}
 .uc-impl{margin:var(--space-3) 0 0;padding-left:18px;color:var(--g300);font-size:14px}
 .uc-impl li{margin:var(--space-1) 0}
@@ -14901,13 +14901,28 @@ fromHash();
 (function(){
   const PK=window.KONG_UC_PACK; if(PK) document.documentElement.classList.add('uc-pack');
   const SCN={fin:'a',tel:'d',mfg:'b',pub:'c',plat:'b',retail:'b',logi:'d',health:'c'};
+  function lockI18n(t,lang){
+    const a=t.indexOf('const D='), b=t.indexOf(', HG=',a), c=t.indexOf('LANGS=',b), d=t.indexOf(', IX=',c), e=t.indexOf(';\n',d);
+    if(a<0||b<0||c<0||d<0||e<0) return t;
+    const D=JSON.parse(t.slice(a+8,b)), LS=JSON.parse(t.slice(c+6,d)), IX=JSON.parse(t.slice(d+5,e));
+    let P;
+    if(lang==='ko') P={T:{},I:D.I,U:{},F:[],S:{}};
+    else{ const col=IX[lang]; if(col==null) return t; const pick=o=>{ const r={}; for(const k in o) r[k]=[o[k][col]]; return r; };
+      const si=LS.indexOf(lang), S={}; for(const k in (D.S||{})) S[k]=[D.S[k][si]];
+      P={T:pick(D.T||{}),I:D.I,U:pick(D.U||{}),F:D.F||[],S:S}; }
+    const esc=o=>JSON.stringify(o).replace(/</g,'\\u003c').replace(/\u2028/g,'\\u2028').replace(/\u2029/g,'\\u2029');
+    const head=t.slice(0,a), lock=/KONG_LANG_LOCKED/.test(head)?'':'const KONG_LANG_LOCKED=true;\n';
+    const eng=t.slice(e+2).replace("L=q||localStorage.getItem('kong-lang')||'ko';","L=q||'"+lang+"';");
+    return head+lock+'const D='+esc(P)+t.slice(b,c)+'LANGS='+JSON.stringify([lang])+', IX='+JSON.stringify(lang==='ko'?{}:{[lang]:0})+';\n'+eng;
+  }
   function build(ind){
     const src=window.__KONG_SRC, cap=document.getElementById('kong-src-cap'); if(!src||!cap) return null;
     const all=[...document.scripts], at=all.indexOf(cap);
-    const tail=all.slice(at+1).map(x=>x.outerHTML).join('\n');
+    const lang=document.documentElement.dataset.lang||'ko';
+    const tail=all.slice(at+1).map(x=>x.id==='i18n-js'?'<script id="i18n-js">'+lockI18n(x.textContent,lang)+'</'+'script>':x.outerHTML).join('\n');
     const doc=new DOMParser().parseFromString('<!doctype html>'+src,'text/html');
     const ip=doc.getElementById('p-uc-'+ind); if(!ip) return null;
-    const keep=new Set(['p-uc-map','p-uc-bc','p-uc-'+ind]);
+    const keep=new Set(['p-uc-map','p-uc-'+ind]);
     ip.querySelectorAll('a[href^="#uc-t"]').forEach(a=>keep.add('p-uc-'+a.getAttribute('href').slice(1).split('/')[0]));
     const tpl=doc.getElementById('uc-lib');
     if(tpl) [...tpl.content.querySelectorAll('article.uc-c')].forEach(c=>{
@@ -14922,7 +14937,7 @@ fromHash();
       if(!pid||doc.getElementById('p-'+pid)||doc.getElementById(pid)) return;
       const sp=doc.createElement('span'); sp.className=((a.getAttribute('class')||'')+' uc-dead').trim(); sp.innerHTML=a.innerHTML.replace(/\s*↗\s*$/,''); a.replaceWith(sp);
     });
-    const he=doc.documentElement; [...he.attributes].forEach(at=>{ if(at.name!=='lang') he.removeAttribute(at.name); });
+    const he=doc.documentElement; [...he.attributes].forEach(at=>{ he.removeAttribute(at.name); }); he.setAttribute('lang',lang); he.setAttribute('data-lang-locked','1');
     const meta=doc.createElement('script');
     const cfg={ind:ind,scn:SCN[ind]||'a',lang:document.documentElement.dataset.lang||'ko',ed:document.documentElement.dataset.edition||'enterprise'};
     meta.textContent='window.KONG_UC_PACK='+JSON.stringify(cfg)+';try{if(!location.hash)history.replaceState(null,"",location.pathname+location.search+"#uc-'+ind+'");}catch(e){}';
