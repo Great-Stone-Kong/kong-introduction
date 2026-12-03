@@ -1169,6 +1169,136 @@ a.uc-ig-c:hover{border-color:var(--mark)}
 .uc-ig-ind{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-2);margin-top:var(--space-6)}
 .uc-ig-ind b{font-size:12px;color:var(--g400);margin-right:var(--space-2)}
 .uc-ig-ind svg.ic{width:16px;height:16px;fill:currentColor;color:var(--mark)}
+/* ---------- Use case 맵 비즈니스 분석 (uc-bc-) ---------- */
+.uc-bc-step{display:inline-flex;align-items:center;gap:var(--space-2);font:700 12px var(--font);color:var(--g400);margin-bottom:var(--space-2)}
+.uc-bc-step i{font-style:normal;width:22px;height:22px;border-radius:50%;background:var(--mark);color:var(--navy);display:inline-grid;place-items:center;font-weight:800}
+.uc-bc-bd{display:inline-block;font:700 10px var(--font);font-style:normal;padding:1px 6px;border-radius:var(--radius-xs);border:1px solid var(--line2);color:var(--g400);vertical-align:2px;white-space:nowrap}
+.uc-bc-bd.m{border-color:var(--mark);color:var(--mark)}
+.uc-bc-src{font:700 10px var(--font);font-style:normal;padding:0 5px;border-radius:var(--radius-xs);border:1px dashed var(--line2);color:var(--g400);white-space:nowrap}
+.uc-bc-src.e{border-style:solid;border-color:var(--mark);color:var(--mark)}.uc-bc-src.g{border-style:solid}
+.uc-bc-why{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-5);margin-top:var(--space-4)}
+.uc-bc-col{border:1px solid var(--line);border-radius:var(--radius-lg);padding:var(--space-5);background:var(--card)}
+.uc-bc-col h3{font-size:15px;margin:0 0 var(--space-2)}
+.uc-bc-stat{display:grid;grid-template-columns:128px 1fr;gap:2px var(--space-3);padding:var(--space-3) 0;border-top:1px solid var(--line);align-items:baseline}
+.uc-bc-stat:first-of-type{border-top:0}
+.uc-bc-stat>b{font:800 20px/1.15 var(--font);color:var(--mark);font-variant-numeric:tabular-nums}
+.uc-bc-stat>span{font-size:13.5px;color:var(--heading)}
+.uc-bc-stat small{grid-column:2;color:var(--g400);font-size:11.5px}
+.uc-bc-reg{margin-top:var(--space-4)}.uc-bc-reg ul{margin:0;padding-left:20px;font-size:13.5px}.uc-bc-reg li{margin:var(--space-1) 0}
+.uc-bc-bund{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--space-3);margin-top:var(--space-3)}
+.uc-bc-bund div{border-left:3px solid var(--mark);padding:var(--space-1) var(--space-3)}
+.uc-bc-bund b{display:block;color:var(--heading)}.uc-bc-bund em{font-style:normal;color:var(--mark);font-weight:800}
+.uc-bc-bund p{margin:var(--space-1) 0 0;font-size:12.5px;color:var(--g400);word-break:keep-all}
+.uc-bc-h3{margin-top:var(--space-5)!important}
+.uc-bc-qs{margin:var(--space-2) 0 0;padding-left:20px;font-size:13.5px}.uc-bc-qs li{margin:var(--space-1) 0}
+.uc-bc-vw{overflow-x:auto;margin-top:var(--space-4)}
+.uc-bc-vm{width:100%;min-width:760px;border-collapse:separate;border-spacing:0;font-size:13.5px}
+.uc-bc-vm th,.uc-bc-vm td{text-align:left;vertical-align:top;padding:var(--space-3);border-bottom:1px solid var(--line);white-space:normal;background:none;text-transform:none;letter-spacing:0;font-size:inherit;color:var(--g200);font-weight:400}
+.uc-bc-vm thead th{font:800 11px var(--font);letter-spacing:.1em;text-transform:uppercase;color:var(--g400)}
+.uc-bc-vm tbody th{color:var(--heading);font-weight:800;white-space:nowrap;border-left:3px solid var(--mark)}
+.uc-bc-vm td:first-child{font-weight:400}
+.uc-bc-vm ul{margin:0;padding-left:18px}.uc-bc-vm li{margin:2px 0}
+.uc-bc-tabs{display:flex;flex-wrap:wrap;gap:var(--space-1);border-bottom:1px solid var(--line);margin:var(--space-4) 0 var(--space-2)}
+.uc-bc-tabs button{border:0;background:none;color:var(--g400);font:700 13px var(--font);padding:var(--space-2) var(--space-3);border-bottom:2px solid transparent;margin-bottom:-1px;cursor:pointer}
+.uc-bc-tabs button:hover{color:var(--heading)}
+.uc-bc-tabs button[aria-selected="true"]{color:var(--heading);border-bottom-color:var(--mark)}
+.uc-bc-scn{font-size:12.5px;color:var(--g400);margin:0 0 var(--space-4)}.uc-bc-scn b{color:var(--heading)}
+[data-scn-only],[data-prof-only]{display:none}
+.uc-bc-sim{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:var(--space-5);align-items:start}
+.uc-bc-panel{border:1px solid var(--line);border-radius:var(--radius-lg);background:var(--card);padding:var(--space-5)}
+.uc-bc-panel h3{display:flex;justify-content:space-between;align-items:center;font-size:15px;margin:0 0 var(--space-3)}
+.uc-bc-row{display:grid;grid-template-columns:150px minmax(0,1fr) 96px;gap:var(--space-2);align-items:center;font-size:12.5px;margin-top:var(--space-2)}
+.uc-bc-row>span:first-child{word-break:keep-all}
+.uc-bc-row output{text-align:right;font-variant-numeric:tabular-nums;color:var(--heading)}
+.uc-bc-row select{background:var(--card);color:var(--heading);border:1px solid var(--line2);border-radius:var(--radius-sm);padding:var(--space-1) var(--space-2);font:600 13px var(--font)}
+.uc-bc-row input[type=range]{width:100%;accent-color:var(--mark)}
+.uc-bc-rt{margin:var(--space-1) 0 0 158px;font-size:11.5px;color:var(--g400)}
+.uc-bc-seg{display:inline-flex;border:1px solid var(--line2);border-radius:var(--radius-pill);padding:2px;justify-self:start}
+.uc-bc-seg button{border:0;background:none;color:var(--g300);font:600 12px var(--font);padding:3px var(--space-3);border-radius:var(--radius-pill);cursor:pointer}
+.uc-bc-seg button[aria-checked="true"]{background:var(--mark);color:var(--navy)}
+.uc-bc-lv{border-top:1px solid var(--line);padding:var(--space-3) 0}
+.uc-bc-lvh{display:flex;align-items:center;gap:var(--space-2);font-weight:700;color:var(--heading)}
+.uc-bc-lvh label{display:flex;align-items:center;gap:var(--space-2);cursor:pointer;flex:1;word-break:keep-all}
+.uc-bc-ty{font:700 10px var(--font);padding:1px 6px;border-radius:var(--radius-xs);color:#000F06;white-space:nowrap}
+.uc-bc-ty.uc-bc-t-cash,[data-ty="cash"]>i,.uc-bc-stack [data-ty="cash"]{background:#CCFF00}
+.uc-bc-ty.uc-bc-t-cap,[data-ty="cap"]>i,.uc-bc-stack [data-ty="cap"]{background:#7FD6B0}
+.uc-bc-ty.uc-bc-t-avoid,[data-ty="avoid"]>i,.uc-bc-stack [data-ty="avoid"]{background:#B7BDB5}
+.uc-bc-ty.uc-bc-t-grow,[data-ty="grow"]>i,.uc-bc-stack [data-ty="grow"]{background:#F2C14E}
+html[data-theme="light"] .uc-bc-ty.uc-bc-t-cash,html[data-theme="light"] [data-ty="cash"]>i,html[data-theme="light"] .uc-bc-stack [data-ty="cash"]{background:#4D8C00}
+html[data-theme="light"] .uc-bc-ty.uc-bc-t-cap,html[data-theme="light"] [data-ty="cap"]>i,html[data-theme="light"] .uc-bc-stack [data-ty="cap"]{background:#1F7A5A}
+html[data-theme="light"] .uc-bc-ty.uc-bc-t-avoid,html[data-theme="light"] [data-ty="avoid"]>i,html[data-theme="light"] .uc-bc-stack [data-ty="avoid"]{background:#8A9187}
+html[data-theme="light"] .uc-bc-ty.uc-bc-t-grow,html[data-theme="light"] [data-ty="grow"]>i,html[data-theme="light"] .uc-bc-stack [data-ty="grow"]{background:#A26B00}
+html[data-theme="light"] .uc-bc-ty{color:#fff}
+.uc-bc-lvv{margin-left:auto;font-variant-numeric:tabular-nums;color:var(--mark);font-weight:800;white-space:nowrap}
+.uc-bc-off{display:none;color:var(--g400)}
+.uc-bc-lv.off .uc-bc-rows{opacity:.35;pointer-events:none}.uc-bc-lv.off [data-o^="v-"]{display:none}.uc-bc-lv.off .uc-bc-off{display:inline}
+.uc-bc-row b{color:var(--heading);font-weight:700}
+.uc-bc-res{position:sticky;top:calc(var(--top) + var(--space-4))}
+.uc-bc-big{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-3);margin:var(--space-2) 0}
+.uc-bc-big div{border:1px solid var(--line);border-radius:var(--radius-md);padding:var(--space-3)}
+.uc-bc-big small{display:block;color:var(--g400);font-size:11.5px}
+.uc-bc-big b{display:block;font:800 22px/1.2 var(--font);color:var(--heading);font-variant-numeric:tabular-nums}
+.uc-bc-big .hl{border-color:var(--mark)}.uc-bc-big .hl b{color:var(--mark)}
+.uc-bc-bar{display:grid;grid-template-columns:92px minmax(0,1fr) 84px;gap:var(--space-2);align-items:center;font-size:12px;margin:6px 0}
+.uc-bc-bar i{display:block;height:12px;border-radius:var(--radius-xs);transition:width .32s cubic-bezier(.2,.8,.2,1)}
+.uc-bc-bar span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.uc-bc-yrs,.uc-bc-ryr{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-2);height:110px;align-items:end;margin:var(--space-3) 0}
+.uc-bc-yrs div,.uc-bc-ryr div{height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:2px;font-size:11.5px;font-variant-numeric:tabular-nums}
+.uc-bc-yrs i,.uc-bc-ryr i{display:block;width:100%;background:var(--accent-wash);border-top:3px solid var(--mark);border-radius:var(--radius-xs) var(--radius-xs) 0 0;min-height:4px;transition:height .32s cubic-bezier(.2,.8,.2,1)}
+.uc-bc-yrs small,.uc-bc-ryr small{color:var(--g400)}
+.uc-bc-be{display:grid;grid-template-columns:1fr auto;gap:var(--space-1) var(--space-3);margin:var(--space-3) 0 0;padding-top:var(--space-3);border-top:1px solid var(--line);font-size:13px}
+.uc-bc-be dt{color:var(--g300)}.uc-bc-be dd{margin:0;text-align:right;font-weight:700;color:var(--heading);font-variant-numeric:tabular-nums}
+.uc-bc-cost{margin-top:var(--space-3);border:1px dashed var(--line2);border-radius:var(--radius-md);padding:var(--space-1) var(--space-3) var(--space-3)}
+.uc-bc-cost .note{margin:var(--space-2) 0 0}.uc-bc-roi1 b{color:var(--mark)}
+#uc-bc .uc-bc-roi1,.uc-bc-rep .uc-bc-roi1{display:none}
+#uc-bc.has-cost .uc-bc-roi1,.uc-bc-rep.has-cost .uc-bc-roi1{display:block}#uc-bc.has-cost .uc-bc-roi0{display:none}
+#uc-bc.has-cost .uc-bc-nocost{display:none}#uc-bc:not(.has-cost) [data-o="cost"]{display:none}
+.uc-bc-acts{display:flex;align-items:center;gap:var(--space-3);margin:var(--space-3) 0}
+.uc-bc-btn{border:1px solid var(--mark);background:var(--mark);color:var(--navy);font:700 13px "Space Grotesk",var(--font);border-radius:var(--radius-pill);padding:6px var(--space-4);cursor:pointer}
+.uc-bc-rep{border:1px solid var(--line);border-radius:var(--radius-lg);background:var(--card);padding:var(--space-6);font-size:13px}
+.uc-bc-rep h4{margin:var(--space-4) 0 var(--space-2);font-size:14px;color:var(--heading)}
+.uc-bc-rhd{display:flex;justify-content:space-between;align-items:flex-end;gap:var(--space-4);padding-bottom:var(--space-3);border-bottom:2px solid var(--mark)}
+.uc-bc-rhd small{display:block;font:800 11px var(--font);letter-spacing:.12em;color:var(--mark)}
+.uc-bc-rname b{font:800 20px/1.3 var(--font);color:var(--heading)}
+.uc-bc-meta{display:flex;gap:var(--space-2)}.uc-bc-meta>span{font-size:11.5px;border:1px solid var(--line2);border-radius:var(--radius-pill);padding:1px var(--space-2);color:var(--g400);white-space:nowrap}
+.uc-bc-meta b{font-weight:700;color:var(--heading)}
+.uc-bc-kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:var(--space-3);margin:var(--space-4) 0}
+.uc-bc-kpi>div{border:1px solid var(--line);border-radius:var(--radius-md);padding:var(--space-3) var(--space-4)}
+.uc-bc-kpi .on{border-color:var(--mark)}
+.uc-bc-kpi small{display:block;font-size:11.5px;color:var(--g400)}
+.uc-bc-kpi b{display:block;font:800 24px/1.2 var(--font);color:var(--heading);font-variant-numeric:tabular-nums}
+.uc-bc-kpi .on b{color:var(--mark)}.uc-bc-kpi em{font-style:normal;font-size:11.5px;color:var(--g400)}
+.uc-bc-r2{display:grid;grid-template-columns:1.3fr 1fr;gap:var(--space-5)}
+.uc-bc-r2 h4{margin-top:0}
+.uc-bc-stack{display:flex;height:22px;border-radius:var(--radius-xs);overflow:hidden;gap:2px;margin:var(--space-2) 0}
+.uc-bc-stack i{display:block}
+.uc-bc-leg{list-style:none;margin:0;padding:0;font-size:12.5px}
+.uc-bc-leg li{display:grid;grid-template-columns:12px 1fr auto 44px;gap:var(--space-2);align-items:center;padding:3px 0;border-bottom:1px solid var(--line)}
+.uc-bc-leg li>i{width:10px;height:10px;border-radius:2px}
+.uc-bc-leg b{font-variant-numeric:tabular-nums;color:var(--heading)}.uc-bc-leg li>span:last-child{text-align:right;color:var(--g400)}
+.uc-bc-rwhy{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-3)}
+.uc-bc-rwhy div{border-left:3px solid var(--mark);padding:2px var(--space-3)}
+.uc-bc-rwhy b{display:block;font:800 19px/1.2 var(--font);color:var(--heading)}.uc-bc-rwhy div>span{font-size:12px;color:var(--g400)}
+.uc-bc-rreg{font-size:12.5px;margin:var(--space-3) 0 0}.uc-bc-rreg b{color:var(--heading);margin-right:var(--space-2)}
+.uc-bc-rcat{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-2)}
+.uc-bc-rcat div{border:1px solid var(--line);border-radius:var(--radius-sm);padding:var(--space-2) var(--space-3)}
+.uc-bc-rcat small{display:block;font:700 11px var(--font);color:var(--mark)}
+.uc-bc-rcat b{display:block;color:var(--heading);font-size:15px}.uc-bc-rcat span{font-size:12px;color:var(--g400)}
+.uc-bc-rft{margin-top:var(--space-4);padding-top:var(--space-3);border-top:1px solid var(--line);font-size:11.5px;color:var(--g400)}
+.uc-bc-rft p{margin:2px 0}.uc-bc-rft b{color:var(--heading);margin-right:var(--space-2)}
+@media (max-width:900px){.uc-bc-why,.uc-bc-sim,.uc-bc-r2,.uc-bc-rwhy,.uc-bc-rcat{grid-template-columns:1fr}.uc-bc-bund{grid-template-columns:1fr 1fr}.uc-bc-res{position:static}.uc-bc-row{grid-template-columns:120px minmax(0,1fr) 84px}.uc-bc-rt{margin-left:0}}
+@media (prefers-reduced-motion:reduce){.uc-bc-bar i,.uc-bc-yrs i,.uc-bc-ryr i{transition:none}}
+body.uc-bc-pr{margin:0;background:#fff;color:#1B2A20;-webkit-print-color-adjust:exact;print-color-adjust:exact;
+  --line:#C9D0C6;--line2:#AAB2A8;--heading:#000F06;--g200:#1B2A20;--g300:#33403A;--g400:#4F5B52;--mark:#3F7A00;--accent-wash:rgba(80,130,0,.14);--card:#fff}
+body.uc-bc-pr .uc-bc-rep{border:0;padding:0;background:#fff}
+body.uc-bc-pr [data-ty="cash"]>i,body.uc-bc-pr .uc-bc-stack [data-ty="cash"]{background:#4D8C00}
+body.uc-bc-pr [data-ty="cap"]>i,body.uc-bc-pr .uc-bc-stack [data-ty="cap"]{background:#1F7A5A}
+body.uc-bc-pr [data-ty="avoid"]>i,body.uc-bc-pr .uc-bc-stack [data-ty="avoid"]{background:#8A9187}
+body.uc-bc-pr [data-ty="grow"]>i,body.uc-bc-pr .uc-bc-stack [data-ty="grow"]{background:#A26B00}
+body.uc-bc-pr .uc-bc-r2{grid-template-columns:1.3fr 1fr}
+body.uc-bc-pr .uc-bc-rwhy,body.uc-bc-pr .uc-bc-rcat,body.uc-bc-pr .uc-bc-kpi{grid-template-columns:repeat(3,1fr)}
+body.uc-bc-pr .uc-bc-rep.has-cost .uc-bc-kpi{grid-template-columns:repeat(4,1fr)}
+body.uc-bc-pr .uc-bc-kpi b{font-size:19px}
 .uc-impl{margin:var(--space-3) 0 0;padding-left:18px;color:var(--g300);font-size:14px}
 .uc-impl li{margin:var(--space-1) 0}
 @media (prefers-reduced-motion:reduce){.uc-ig.arm .uc-ig-c{opacity:1;transform:none;transition:none}}
@@ -11082,6 +11212,108 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
   <div class="uc-ig-wrap"><div class="uc-ig" id="uc-ig"><div class="uc-ig-col" data-uc-domain="api"><div class="uc-ig-hd"><div><small>API Gateway</small><b>API 게이트웨이 성과</b></div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-build-anywhere"/></svg></div><div class="uc-ig-grid"><div class="uc-ig-c" style="--i:0"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-install"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><span data-to="97" data-d="0">97</span>%</div><div class="uc-ig-l">배포 시간 감소</div><div class="uc-ig-s">5시간 → 10분</div></div></div><div class="uc-ig-c" style="--i:1"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-maintenance"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><span data-to="99.9" data-d="1">99.9</span>%</div><div class="uc-ig-l">업그레이드 가속</div><div class="uc-ig-s">2개월 → 1시간</div></div></div><div class="uc-ig-c" style="--i:2"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-saving"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><small>연간</small>$<span data-to="2.2" data-d="1">2.2</span>M</div><div class="uc-ig-l">비용 절감</div><div class="uc-ig-s">기존 API 관리 솔루션 전환</div></div></div><div class="uc-ig-c" style="--i:3"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-time"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><span data-to="6" data-d="0">6</span><small>주 만에</small></div><div class="uc-ig-l">초고속 마이그레이션</div><div class="uc-ig-s">타사 대비 전환 기간 50% 단축</div></div></div></div></div><div class="uc-ig-col" data-uc-domain="ai"><div class="uc-ig-hd"><div><small>AI Gateway</small><b>AI 게이트웨이 성과</b></div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-professional"/></svg></div><div class="uc-ig-grid"><div class="uc-ig-c" style="--i:4"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-validation"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><span data-to="98.7" data-d="1">98.7</span>%</div><div class="uc-ig-l">AI 요구사항 충족</div><div class="uc-ig-s">RFI 157개 중 155개</div></div></div><a class="uc-ig-c" href="#uc-t4" style="--i:5"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-analytics-bar"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><small>연간</small>$<span data-to="450" data-d="0">450</span>K</div><div class="uc-ig-l">토큰 절감</div><div class="uc-ig-s">3개월 만에 투자금 회수</div><span class="uc-ig-go">비용 · 토큰 거버넌스 <i aria-hidden="true">→</i></span></div></a><a class="uc-ig-c" href="#uc-t2" style="--i:6"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-ready"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><span data-to="7" data-d="0">7</span><small>주 이내</small></div><div class="uc-ig-l">프로덕션 전환</div><div class="uc-ig-s">멀티 모델 AI 통합</div><span class="uc-ig-go">멀티모델 라우팅 · 가용성 <i aria-hidden="true">→</i></span></div></a><a class="uc-ig-c" href="#uc-t4" style="--i:7"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-performance"/></svg><div class="uc-ig-tx"><div class="uc-ig-n">&lt;<span data-to="1" data-d="0">1</span>ms</div><div class="uc-ig-l">토큰 조회 지연</div><div class="uc-ig-s">Redis 기반 제어</div><span class="uc-ig-go">비용 · 토큰 거버넌스 <i aria-hidden="true">→</i></span></div></a><a class="uc-ig-c w" href="#uc-t3" style="--i:8"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-shield-check"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><small>연간</small>$<span data-to="4.3" data-d="1">4.3</span>M</div><div class="uc-ig-l">보안 리스크 노출 감소(추정)</div><div class="uc-ig-s">Shadow AI · API 키 노출 · PII 유출 위험을 연간 금액으로 환산한 고객 추정치</div><span class="uc-ig-go">개인정보 보호 · 가드레일 <i aria-hidden="true">→</i></span></div></a></div></div><div class="uc-ig-col" data-uc-domain="api"><div class="uc-ig-hd"><div><small>Event · Mesh</small><b>이벤트 게이트웨이 · 메시 성과</b></div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-event-gateway"/></svg></div><div class="uc-ig-grid"><div class="uc-ig-c w" style="--i:9"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-gateway"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><span data-to="3" data-d="0">3</span><small>대 게이트웨이</small></div><div class="uc-ig-l">단일 통합</div><div class="uc-ig-s">API · Event · AI 거버넌스 일원화</div></div></div><div class="uc-ig-c w" style="--i:10"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-mesh"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><span data-to="1000" data-d="0">1,000</span>+</div><div class="uc-ig-l">백엔드 메시 전환</div><div class="uc-ig-s">온프레미스 · 클라우드 통합</div></div></div><div class="uc-ig-c w" style="--i:11"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-event-gateway"/></svg><div class="uc-ig-tx"><div class="uc-ig-n">실시간</div><div class="uc-ig-l">Kafka 스트리밍 연동</div><div class="uc-ig-s">이벤트 기반 아키텍처 표준화</div></div></div></div></div><div class="uc-ig-col"><div class="uc-ig-hd"><div><small>Scale · Efficiency</small><b>운영 규모 · 효율성</b></div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-scorecard"/></svg></div><div class="uc-ig-grid"><div class="uc-ig-c" style="--i:12"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-globe"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><b data-show-lang="ko"><small>연간</small><span data-to="450" data-d="0">450</span><small>억 건</small></b><b data-show-lang="en ja zh-Hant zh-Hans"><span data-to="45" data-d="0">45</span>B</b></div><div class="uc-ig-l">API 처리</div><div class="uc-ig-s">트랜잭션 중단 없는 고성능</div></div></div><div class="uc-ig-c" style="--i:13"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-operation"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><span data-to="50" data-d="0">50</span>%</div><div class="uc-ig-l">운영 비용 절감</div><div class="uc-ig-s">관리 인력 0.5명 수준</div></div></div><div class="uc-ig-c" style="--i:14"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-shield"/></svg><div class="uc-ig-tx"><div class="uc-ig-n">손실 0</div><div class="uc-ig-l">피크 타임 장애</div><div class="uc-ig-s">30분당 $180K 손실 위험 차단</div></div></div><div class="uc-ig-c" style="--i:15"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-speed"/></svg><div class="uc-ig-tx"><div class="uc-ig-n"><span data-to="60" data-d="0">60</span>%</div><div class="uc-ig-l">평균 응답 시간 개선</div><div class="uc-ig-s">20.1ms → 8.19ms</div></div></div></div></div></div></div>
   <div class="uc-ig-ind"><b>업종별로 보기</b><a class="uc-chip" href="#uc-fin"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-saving"/></svg>금융</a><a class="uc-chip" href="#uc-tel"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-wifi"/></svg>통신</a><a class="uc-chip" href="#uc-mfg"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-manufacturing"/></svg>제조 · 반도체</a><a class="uc-chip" href="#uc-pub"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-deployment"/></svg>공공</a><a class="uc-chip" href="#uc-plat"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-service-hub"/></svg>플랫폼 · IT</a><a class="uc-chip" href="#uc-retail"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-retail"/></svg>리테일</a><a class="uc-chip" href="#uc-logi"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-transportation"/></svg>물류 · 운송</a><a class="uc-chip" href="#uc-health"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ki-healthcare"/></svg>헬스케어 · 제약</a></div>
 </section>
+
+<section class="sec" id="uc-bc-why" data-title="도입 당위성">
+  <div class="uc-bc-step"><i>1</i>추진 배경 · 필요성</div>
+  <h2>도입 당위성</h2>
+  <p class="lead">API와 AI 호출이 한 관문을 거치지 않으면, 보안 사고 · 규제 대응 · 비용 통제의 책임 지점이 흩어집니다.</p>
+  <div class="uc-bc-why">
+    <div class="uc-bc-col">
+      <h3>외부 환경</h3>
+      <div class="uc-bc-stat"><b><span data-show-lang="ko">약 69.9억 원</span><span data-show-lang="en ja zh-Hant zh-Hans">$4.99M</span></b><span>데이터 침해 1건 평균 비용</span><small>IBM Cost of a Data Breach 2026 <em class="uc-bc-bd">외부 통계</em></small></div>
+      <div class="uc-bc-stat"><b>27%</b><span>AI 모델 · 앱 침해 원인 공동 1위 — 손상된 API · 앱 · 플러그인</span><small>IBM 2026 <em class="uc-bc-bd">외부 통계</em></small></div>
+      <div class="uc-bc-stat"><b>97%</b><span>AI 침해를 겪은 조직 중 AI 접근통제가 없던 비율</span><small>IBM 2025 <em class="uc-bc-bd">외부 통계</em></small></div>
+      <div class="uc-bc-stat"><b><span data-show-lang="ko">+약 9.4억 원</span><span data-show-lang="en ja zh-Hant zh-Hans">+$670K</span></b><span>섀도 AI가 많은 조직의 침해 1건당 추가 비용</span><small>IBM 2025 <em class="uc-bc-bd">외부 통계</em></small></div>
+      <div class="uc-bc-stat"><b>50%</b><span>API 보안 우려로 신규 서비스 출시를 미룬 기업</span><small>Salt Security 2H 2025 <em class="uc-bc-bd">외부 통계</em></small></div>
+      <div class="uc-bc-reg" data-show-lang="ko"><h3>국내 규제</h3><ul><li><b>AI 기본법</b> 2026-01-22 시행 — 고영향 AI 위험관리 · 사람 감독 · 문서 보관</li><li><b>금융 AI 가이드라인</b> 2026-06-22 시행 — 보안성 포함 7대 원칙</li><li><b>금융위 망분리 개선</b> — 생성형 AI를 보안대책 조건부 허용</li><li><b>개인정보위 생성형 AI 안내서</b> — 다층 안전조치 · 에이전트 관리</li></ul></div>
+    </div>
+    <div class="uc-bc-col">
+      <h3>고객이 도입을 결정한 이유 <em class="uc-bc-bd">Kong 고객 사례 336건 분석</em></h3>
+      <div class="uc-bc-bund">
+        <div><b>위험 축소</b><em>229</em><p>보안 · 규제 · 민감정보, 레거시 지원 종료</p></div>
+        <div><b>통제 회복</b><em>188</em><p>분산된 게이트웨이 · 가시성 부족, AI 거버넌스 공백</p></div>
+        <div><b>비용 구조</b><em>88</em><p>라이선스 · 운영비 상승, 자체 구축 인력</p></div>
+        <div><b>속도</b><em>130</em><p>수작업 배포 · 출시 지연, 클라우드 전환</p></div>
+      </div>
+      <p class="note">한 사례가 여러 이유에 걸칠 수 있습니다(중복 집계).</p>
+      <h3 class="uc-bc-h3">도입하지 않을 때의 리스크 점검</h3>
+      <ol class="uc-bc-qs">
+        <li>누가 어떤 모델 · API를 호출했는지 감사 시점에 증명할 수 있는가?</li>
+        <li>개인 계정 · 개인 키로 나가는 AI 호출을 지금 막을 수 있는가?</li>
+        <li>팀마다 다른 게이트웨이 · 인증 방식의 운영 인력은 몇 명인가?</li>
+        <li>LLM 토큰 비용을 팀 · 서비스별로 나눠 볼 수 있는가?</li>
+        <li>현재 게이트웨이 · 레거시 플랫폼의 지원 종료 시점은 언제인가?</li>
+      </ol>
+    </div>
+  </div>
+  <p class="note">출처: <a href="https://www.ibm.com/reports/data-breach" target="_blank" rel="noopener noreferrer">IBM Cost of a Data Breach ↗</a> · <a href="https://salt.security/press-releases/salt-security-report-shows-api-security-blind-spots-could-put-ai-agent-deployments-at-risk" target="_blank" rel="noopener noreferrer">Salt Security ↗</a></p>
+</section>
+
+<section class="sec" id="uc-bc-value" data-title="기대 효과">
+  <div class="uc-bc-step"><i>2</i>기대 효과 — 정량 · 정성</div>
+  <h2>기대 효과</h2>
+  <p class="lead">각 범주의 대표 근거는 Kong 고객 공개 사례의 달성치입니다.</p>
+  <div class="uc-bc-vw"><table class="uc-bc-vm"><thead><tr><th scope="col">범주</th><th scope="col">정량 지표</th><th scope="col">고객 사례 근거</th><th scope="col">정성 효과</th></tr></thead><tbody><tr><th scope="row">운영 효율화</th><td>배포 · 처리 리드타임, 수작업 시간</td><td><ul><li>배포 60분 → 6분 <em class="uc-bc-bd m">실측</em></li><li>API 설계 · 배포 3개월 → 48시간 <em class="uc-bc-bd m">실측</em></li></ul></td><td>표준화 · 자동화로 팀 간 편차 축소</td></tr><tr><th scope="row">비용 효율화</th><td>운영비 · 개발비 · 인프라 · 토큰</td><td><ul><li>게이트웨이 운영비 70% 절감 <em class="uc-bc-bd m">실측</em></li><li>운영비 57% 절감 <em class="uc-bc-bd m">실측</em></li></ul></td><td>자체 구축 · 유지 인력의 재배치</td></tr><tr><th scope="row">출시 속도</th><td>신규 서비스 · AI 기능 출시 기간</td><td><ul><li>모바일 뱅킹 앱 출시 7개월 → 3개월 <em class="uc-bc-bd m">실측</em></li><li>AI 서비스 온보딩 수주 → 수일 <em class="uc-bc-bd m">실측</em></li></ul></td><td>사업 요구에 맞춘 출시 주기</td></tr><tr><th scope="row">보안 · 규제 · 안정성</th><td>가용성 · 장애 건수 · 감사 대응</td><td><ul><li>가용성 97% → 99.98% <em class="uc-bc-bd m">실측</em></li><li>API 관련 장애 25% 감소 <em class="uc-bc-bd m">실측</em></li></ul></td><td>일관된 통제 · 감사 증적 · 규제 대응</td></tr><tr><th scope="row">파트너 · 생태계</th><td>파트너 · 개발자 온보딩 기간, 연동 수</td><td><ul><li>개발자 온보딩 수일 → 수시간 <em class="uc-bc-bd m">실측</em></li><li>12주에 파트너 11곳 운영 개시 <em class="uc-bc-bd m">실측</em></li></ul></td><td>대외 개방 · 오픈 API 대응</td></tr></tbody></table></div>
+</section>
+
+<section class="sec" id="uc-bc-sim" data-title="효과 시뮬레이션">
+  <div class="uc-bc-step"><i>3</i>편익 산정 근거</div>
+  <h2>효과 시뮬레이션</h2>
+  <p class="lead">규모 예시 시나리오에서 시작해 슬라이더와 선택 상자로 귀사 값을 넣으면 연간 편익과 회수 가능한 연간 도입 비용이 바로 바뀝니다.</p>
+  <div class="uc-bc-tabs" role="tablist"><button type="button" role="tab" data-scn="a" aria-selected="false">대형 은행 규모 예시</button><button type="button" role="tab" data-scn="b" aria-selected="false">제조 · 플랫폼 AI 확산 규모 예시</button><button type="button" role="tab" data-scn="c" aria-selected="false">중견 금융 · 공공 규모 예시</button><button type="button" role="tab" data-scn="d" aria-selected="false">통신 대규모 트래픽 예시</button></div>
+  <p class="uc-bc-scn"><b data-scn-only="a">레거시 라이선스 폐기와 개발 · 운영 인력 재배치가 중심</b><b data-scn-only="b">LLM 토큰 비용과 AI 유스케이스 온보딩이 중심 · 레거시 폐기는 기본 꺼짐</b><b data-scn-only="c">레거시 폐기와 장애 손실 회피 · 규제 대응이 중심</b><b data-scn-only="d">게이트웨이 인프라와 장애 손실 회피가 중심 · 레거시 폐기는 기본 꺼짐</b> <span>효과율 · 산정식은 모든 시나리오 공통이며 규모 입력과 기본 레버만 다릅니다.</span> <span><em class="uc-bc-src">가정</em> 표시 값부터 귀사 값으로 바꾸세요.</span></p>
+  <div class="uc-bc-sim" id="uc-bc">
+    <div class="uc-bc-panel">
+      <h3>입력</h3>
+      <div class="uc-bc-row"><span>효과율 기준</span><span class="uc-bc-seg" role="radiogroup"><button type="button" data-prof="0">보수</button><button type="button" data-prof="1">일반</button><button type="button" data-prof="2">공격</button></span><i></i></div>
+      <div class="uc-bc-row"><span>1인 연간 인건비 <em class="uc-bc-src e">외부 근거</em></span><input type="range" data-k="sal" min="0.5" max="2" step="0.05" aria-label="1인 연간 인건비"><output><span data-o="sal" data-unit="m"></span></output></div>
+      <p class="uc-bc-rt">한국 SW기술자 평균임금(2026 적용) 연 환산 기준</p>
+      <div class="uc-bc-row"><span>생산성 → 가치 회수율</span><select data-k="rec" aria-label="생산성 → 가치 회수율"><option>30</option><option>40</option><option>50</option><option>60</option><option>70</option><option>80</option></select><output><span data-o="rec" data-unit="%"></span></output></div>
+      <div class="uc-bc-levers" id="uc-bc-levers"><div class="uc-bc-lv" data-lv="l1"><div class="uc-bc-lvh"><label><input type="checkbox" data-t="l1"><span class="uc-bc-ty uc-bc-t-cap">인력 재배치</span>개발 생산성</label><span class="uc-bc-lvv"><span data-o="v-l1"></span><span class="uc-bc-off">꺼짐</span></span></div><div class="uc-bc-rows"><div class="uc-bc-row"><span>API · 연동 개발자 <em class="uc-bc-src">가정</em></span><input type="range" data-k="dev" min="5" max="500" step="5" aria-label="API · 연동 개발자"><output><span data-o="dev" data-unit="p"></span></output></div><div class="uc-bc-row"><span>효과율</span><b><span data-o="rt-l1"></span><span> × 회수율 </span><span data-o="rec2"></span></b><i></i></div><p class="uc-bc-rt">팀 단위 실측 중앙값 30%(10–60%)</p></div></div><div class="uc-bc-lv" data-lv="l2"><div class="uc-bc-lvh"><label><input type="checkbox" data-t="l2"><span class="uc-bc-ty uc-bc-t-cap">인력 재배치</span>게이트웨이 운영 · 자체 구축 유지</label><span class="uc-bc-lvv"><span data-o="v-l2"></span><span class="uc-bc-off">꺼짐</span></span></div><div class="uc-bc-rows"><div class="uc-bc-row"><span>플랫폼 운영 인력 <em class="uc-bc-src">가정</em></span><input type="range" data-k="fte" min="1" max="50" step="1" aria-label="플랫폼 운영 인력"><output><span data-o="fte" data-unit="p"></span></output></div><div class="uc-bc-row"><span>효과율</span><b><span data-o="rt-l2"></span><span> × 회수율 </span><span data-o="rec2"></span></b><i></i></div><p class="uc-bc-rt">범주 연구 관리 공수 70–80% · 실측 운영비 57–70%</p></div></div><div class="uc-bc-lv" data-lv="l3a"><div class="uc-bc-lvh"><label><input type="checkbox" data-t="l3a"><span class="uc-bc-ty uc-bc-t-cash">현금 절감</span>레거시 라이선스 · 유지보수 폐기</label><span class="uc-bc-lvv"><span data-o="v-l3a"></span><span class="uc-bc-off">꺼짐</span></span></div><div class="uc-bc-rows"><div class="uc-bc-row"><span>폐기 대상 연간 비용 <em class="uc-bc-src">가정</em></span><input type="range" data-k="leg" min="0" max="50" step="0.5" aria-label="폐기 대상 연간 비용"><output><span data-o="leg" data-unit="m"></span></output></div><p class="uc-bc-rt">계약 종료 시 전액 절감</p></div></div><div class="uc-bc-lv" data-lv="l3b"><div class="uc-bc-lvh"><label><input type="checkbox" data-t="l3b"><span class="uc-bc-ty uc-bc-t-cash">현금 절감</span>게이트웨이 인프라 절감</label><span class="uc-bc-lvv"><span data-o="v-l3b"></span><span class="uc-bc-off">꺼짐</span></span></div><div class="uc-bc-rows"><div class="uc-bc-row"><span>연간 인프라 비용 <em class="uc-bc-src">가정</em></span><input type="range" data-k="inf" min="0" max="100" step="1" aria-label="연간 인프라 비용"><output><span data-o="inf" data-unit="m"></span></output></div><div class="uc-bc-row"><span>효과율</span><b><span data-o="rt-l3b"></span></b><i></i></div><p class="uc-bc-rt">실측 20 · 30%</p></div></div><div class="uc-bc-lv" data-lv="l4"><div class="uc-bc-lvh"><label><input type="checkbox" data-t="l4"><span class="uc-bc-ty uc-bc-t-cash">현금 절감</span>LLM 토큰 비용 절감</label><span class="uc-bc-lvv"><span data-o="v-l4"></span><span class="uc-bc-off">꺼짐</span></span></div><div class="uc-bc-rows"><div class="uc-bc-row"><span>연간 LLM 지출 <em class="uc-bc-src e" data-scn-only="c">외부 근거</em><em class="uc-bc-src" data-scn-not="c">가정</em></span><input type="range" data-k="llm" min="0" max="100" step="0.5" aria-label="연간 LLM 지출"><output><span data-o="llm" data-unit="m"></span></output></div><div class="uc-bc-row"><span>효과율</span><b><span data-o="rt-l4"></span></b><i></i></div><p class="uc-bc-rt">실측 없음 — 목표 · 추정 하단 기준</p></div></div><div class="uc-bc-lv" data-lv="l5"><div class="uc-bc-lvh"><label><input type="checkbox" data-t="l5"><span class="uc-bc-ty uc-bc-t-avoid">장애 손실 회피</span>장애 손실 회피</label><span class="uc-bc-lvv"><span data-o="v-l5"></span><span class="uc-bc-off">꺼짐</span></span></div><div class="uc-bc-rows"><div class="uc-bc-row"><span>현재 가용성 <em class="uc-bc-src">가정</em></span><select data-k="av" aria-label="현재 가용성"><option>99.0</option><option>99.5</option><option>99.9</option><option>99.95</option><option>99.99</option></select><output><span data-o="avh"></span><span data-u="hdown"></span></output></div><div class="uc-bc-row"><span>시간당 장애 손실 <em class="uc-bc-src e">외부 근거</em></span><input type="range" data-k="loss" min="0.1" max="20" step="0.1" aria-label="시간당 장애 손실"><output><span data-o="loss" data-unit="m"></span></output></div><div class="uc-bc-row"><span>효과율</span><b><span data-o="rt-l5"></span></b><i></i></div><p class="uc-bc-rt">실측 API 장애 25% 감소</p></div></div><div class="uc-bc-lv" data-lv="l6"><div class="uc-bc-lvh"><label><input type="checkbox" data-t="l6"><span class="uc-bc-ty uc-bc-t-cap">인력 재배치</span>파트너 · AI 유스케이스 온보딩</label><span class="uc-bc-lvv"><span data-o="v-l6"></span><span class="uc-bc-off">꺼짐</span></span></div><div class="uc-bc-rows"><div class="uc-bc-row"><span>연간 온보딩 건수 <em class="uc-bc-src">가정</em></span><input type="range" data-k="onb" min="0" max="500" step="5" aria-label="연간 온보딩 건수"><output><span data-o="onb" data-unit="c"></span></output></div><div class="uc-bc-row"><span>건당 공수 <em class="uc-bc-src">가정</em></span><input type="range" data-k="eff" min="1" max="40" step="1" aria-label="건당 공수"><output><span data-o="eff" data-unit="d"></span></output></div><div class="uc-bc-row"><span>효과율</span><b><span data-o="rt-l6"></span></b><i></i></div><p class="uc-bc-rt">실측 중앙값 70% 단축</p></div></div><div class="uc-bc-lv" data-lv="l7"><div class="uc-bc-lvh"><label><input type="checkbox" data-t="l7"><span class="uc-bc-ty uc-bc-t-grow">성장 이익</span>출시 가속 영업이익</label><span class="uc-bc-lvv"><span data-o="v-l7"></span><span class="uc-bc-off">꺼짐</span></span></div><div class="uc-bc-rows"><div class="uc-bc-row"><span>매출형 신규 서비스 <em class="uc-bc-src g">고객 재무 값</em></span><input type="range" data-k="gn" min="0" max="50" step="1" aria-label="매출형 신규 서비스"><output><span data-o="gn" data-unit="c"></span></output></div><div class="uc-bc-row"><span>건당 연매출 <em class="uc-bc-src g">고객 재무 값</em></span><input type="range" data-k="grev" min="1" max="500" step="1" aria-label="건당 연매출"><output><span data-o="grev" data-unit="m"></span></output></div><div class="uc-bc-row"><span>기존 출시 기간 <em class="uc-bc-src g">고객 재무 값</em></span><input type="range" data-k="gmo" min="1" max="12" step="1" aria-label="기존 출시 기간"><output><span data-o="gmo" data-unit="mo"></span></output></div><div class="uc-bc-row"><span>영업이익률 <em class="uc-bc-src g">고객 재무 값</em></span><input type="range" data-k="gpm" min="1" max="30" step="1" aria-label="영업이익률"><output><span data-o="gpm" data-unit="%"></span></output></div><div class="uc-bc-row"><span>효과율</span><b><span data-o="rt-l7"></span></b><i></i></div><p class="uc-bc-rt">기본 꺼짐 — 재무 가정이 큼</p></div></div></div>
+      <div class="uc-bc-lv on"><div class="uc-bc-lvh"><b>초기 내부 구현</b></div><div class="uc-bc-rows">
+        <div class="uc-bc-row"><span>투입 인원 <em class="uc-bc-src">가정</em></span><input type="range" data-k="in" min="0" max="20" step="1" aria-label="투입 인원"><output><span data-o="in" data-unit="p"></span></output></div>
+        <div class="uc-bc-row"><span>기간 <em class="uc-bc-src">가정</em></span><input type="range" data-k="im" min="0" max="12" step="1" aria-label="기간"><output><span data-o="im" data-unit="mo"></span></output></div></div></div>
+    </div>
+    <div class="uc-bc-panel uc-bc-res">
+      <h3>결과 <em class="uc-bc-bd">추정 모델</em></h3>
+      <div class="uc-bc-big"><div class="hl"><small>손익분기 연간 비용(3년)</small><b data-o="be"></b></div><div><small>3년 누적 편익</small><b data-o="y3"></b></div></div>
+      <div class="uc-bc-bars"><div class="uc-bc-bar" data-ty="cash"><span>현금 절감</span><i></i><span data-o="ty-cash"></span></div><div class="uc-bc-bar" data-ty="cap"><span>인력 재배치</span><i></i><span data-o="ty-cap"></span></div><div class="uc-bc-bar" data-ty="avoid"><span>장애 손실 회피</span><i></i><span data-o="ty-avoid"></span></div><div class="uc-bc-bar" data-ty="grow"><span>성장 이익</span><i></i><span data-o="ty-grow"></span></div></div>
+      <div class="uc-bc-yrs"><div><span data-o="yr0"></span><i></i><small>1년 차(40%)</small></div><div><span data-o="yr1"></span><i></i><small>2년 차(70%)</small></div><div><span data-o="yr2"></span><i></i><small>3년 차(100%)</small></div></div>
+      <dl class="uc-bc-be"><dt>정상 상태 연 편익(조정 후)</dt><dd data-o="tot"></dd><dt>손익분기 연간 비용 — 현금 절감만</dt><dd data-o="beCash"></dd><dt>12개월 내 회수 가능한 연간 비용</dt><dd data-o="be12"></dd><dt>18개월 내 회수 가능한 연간 비용</dt><dd data-o="be18"></dd><dt>초기 내부 구현 비용</dt><dd data-o="init"></dd></dl>
+      <div class="uc-bc-cost"><div class="uc-bc-row"><span>귀사 견적 연간 비용</span><input type="range" data-k="cost" min="0" max="30" step="0.5" aria-label="귀사 견적 연간 비용"><output><span data-o="cost" data-unit="m"></span><span class="uc-bc-nocost">미입력</span></output></div>
+        <p class="note uc-bc-roi0">견적이 있으면 연간 비용을 넣어 ROI와 회수 기간을 확인하세요.</p>
+        <p class="note uc-bc-roi1"><span>3년 ROI</span> <b data-o="roi"></b> · <span>회수 기간</span> <b data-o="pb"></b></p></div>
+      <p class="note">예시 입력과 공개 연구 · 고객 사례 범위로 만든 추정 모델이며, 결과를 보장하지 않습니다. 귀사의 실제 값으로 바꿔 계산하세요.</p>
+      <details class="vr-more"><summary>산정 기준</summary><ul>
+        <li>가치 가설을 세우는 모델이며 ROI 약속이 아닙니다.</li>
+        <li>기본 효과율은 API 관리 플랫폼 범주의 공개 경제성 연구(3년 ROI 227–674%, 벤더 의뢰 · 합성 조직 기준), Kong 고객 사례 실측 범위, 업계 통계의 보수적 값입니다.</li>
+        <li>편익은 현금 절감 · 인력 재배치 · 장애 손실 회피 · 성장 이익으로 나눕니다. 인력 재배치는 예산 절감이 아닙니다.</li>
+        <li>연차 실현 40 · 70 · 100%, 위험 조정은 현금 10% · 인력 15% · 회피 15% · 성장 20% 하향입니다.</li>
+        <li>손익분기 연간 비용은 Kong 가격이 아니라, 이 편익으로 회수 가능한 연간 총 도입 비용(라이선스 · 인프라 · 운영)의 상한입니다.</li>
+      </ul></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="uc-bc-report" data-title="보고서 요약">
+  <div class="uc-bc-step"><i>4</i>보고서 초안</div>
+  <h2>보고서 요약</h2>
+  <p class="lead">위 내용을 한 장 보고서로 정리했습니다. 시뮬레이션 탭과 입력값이 바뀌면 함께 바뀌고, 인쇄 · PDF로 내부 보고 자료에 붙일 수 있습니다.</p>
+  <div class="uc-bc-acts"><button type="button" class="uc-bc-btn" id="uc-bc-print">인쇄 · PDF 저장</button><span class="note">A4 한 장 · 현재 시뮬레이션 값 기준</span></div>
+  <div class="uc-bc-rep" id="uc-bc-rep">
+    <header class="uc-bc-rhd"><div><small>API · AI 게이트웨이 도입 검토 요약</small><span class="uc-bc-rname"><b data-scn-only="a">대형 은행 규모 예시 — 레거시 API 관리 솔루션 교체</b><b data-scn-only="b">제조 · 플랫폼 AI 확산 규모 예시 — 전사 AI Gateway</b><b data-scn-only="c">중견 금융 · 공공 규모 예시 — API + AI 통합 거버넌스</b><b data-scn-only="d">통신 대규모 트래픽 예시 — 대규모 트래픽 · 인프라</b></span></div><div class="uc-bc-meta"><span><span>효과율</span> <b data-prof-only="0">보수</b><b data-prof-only="1">일반</b><b data-prof-only="2">공격</b></span><span data-o="date"></span></div></header>
+    <div class="uc-bc-kpi"><div class="on"><small>손익분기 연간 비용(3년)</small><b data-o="be"></b><em><span>현금 절감만</span> <span data-o="beCash"></span></em></div><div><small>3년 누적 편익</small><b data-o="y3"></b><em>실현 40 · 70 · 100% 반영</em></div><div><small>정상 상태 연 편익</small><b data-o="tot"></b><em>위험 조정 후</em></div><div class="uc-bc-roi1"><small>3년 ROI</small><b data-o="roi"></b><em><span>견적</span> <span data-o="cost"></span></em></div></div>
+    <div class="uc-bc-r2"><section><h4>편익 구성</h4><div class="uc-bc-stack"><i data-ty="cash"></i><i data-ty="cap"></i><i data-ty="avoid"></i><i data-ty="grow"></i></div><ul class="uc-bc-leg"><li data-ty="cash"><i></i><span>현금 절감</span><b data-o="ty-cash"></b><span data-o="pc-cash"></span></li><li data-ty="cap"><i></i><span>인력 재배치</span><b data-o="ty-cap"></b><span data-o="pc-cap"></span></li><li data-ty="avoid"><i></i><span>장애 손실 회피</span><b data-o="ty-avoid"></b><span data-o="pc-avoid"></span></li><li data-ty="grow"><i></i><span>성장 이익</span><b data-o="ty-grow"></b><span data-o="pc-grow"></span></li></ul></section>
+      <section><h4>연차별 실현</h4><div class="uc-bc-ryr"><div><span data-o="yr0"></span><i></i><small>1년 차</small></div><div><span data-o="yr1"></span><i></i><small>2년 차</small></div><div><span data-o="yr2"></span><i></i><small>3년 차</small></div></div></section></div>
+    <h4>추진 배경</h4>
+    <div class="uc-bc-rwhy"><div><b><span data-show-lang="ko">약 69.9억 원</span><span data-show-lang="en ja zh-Hant zh-Hans">$4.99M</span></b><span>데이터 침해 1건 평균 비용(IBM 2026)</span></div><div><b>27%</b><span>AI 침해 원인 공동 1위 — API(IBM 2026)</span></div><div><b>97%</b><span>AI 침해 조직의 접근통제 부재(IBM 2025)</span></div></div>
+    <p class="uc-bc-rreg" data-show-lang="ko"><b>국내 규제</b> AI 기본법(2026-01-22) · 금융 AI 가이드라인(2026-06-22) · 금융위 망분리 개선 · 개인정보위 생성형 AI 안내서</p>
+    <h4>기대 효과</h4>
+    <div class="uc-bc-rcat"><div><small>운영 효율화</small><b>배포 60분 → 6분</b><span>표준화 · 자동화로 팀 간 편차 축소</span></div><div><small>비용 효율화</small><b>운영비 57–70% 절감</b><span>자체 구축 · 유지 인력 재배치</span></div><div><small>출시 속도</small><b>앱 출시 7 → 3개월</b><span>사업 요구에 맞춘 출시 주기</span></div><div><small>보안 · 규제 · 안정성</small><b>가용성 97 → 99.98%</b><span>일관된 통제 · 감사 증적</span></div><div><small>파트너 · 생태계</small><b>파트너 11곳 / 12주</b><span>대외 개방 · 온보딩 단축</span></div></div>
+    <footer class="uc-bc-rft"><p><b>산정 전제</b> <span>추정 모델이며 결과를 보장하지 않음</span> · <span>1인 연간 인건비</span> <span data-o="sal"></span> · <span>생산성 → 가치 회수율</span> <span data-o="rec"></span> · <span>기본 효과율은 API 관리 플랫폼 범주 공개 경제성 연구와 Kong 고객 사례 실측 범위 기준</span> · <span>인력 재배치는 예산 절감이 아님</span> · <span>손익분기 비용은 Kong 가격이 아닌 회수 가능 상한</span></p><p><b>범위 밖</b> <span>게이트웨이를 거치지 않는 트래픽 · 백엔드 권한 모델 개조 · 규제 해석</span></p></footer>
+  </div>
+</section>
+
 </div>
 <!-- Use cases 고객 사례 원본: 산업별(data-ind) · 주제별(data-topics) 목록이 여기서 복제해 그린다 -->
 <template id="uc-lib">
@@ -14557,6 +14789,82 @@ function fromHash(){
 window.addEventListener('hashchange',fromHash);
 fromHash();
 
+/* ---------- Use case 맵 비즈니스 분석: 효과 시뮬레이션 · 보고서 요약 ---------- */
+(function(){
+  const root=document.getElementById('uc-bc'), rep=document.getElementById('uc-bc-rep'); if(!root||!rep) return;
+  const UNITS={"ko": {"p": "\uba85", "c": "\uac74", "d": "\uc778\uc77c", "mo": "\uac1c\uc6d4", "%": "%", "hdown": "\uc2dc\uac04/\ub144 \uc911\ub2e8", "yr": "/\ub144", "pbx": "36\uac1c\uc6d4 \ucd08\uacfc"}, "en": {"p": "", "c": "", "d": " person-days", "mo": " mo", "%": "%", "hdown": " h/yr down", "yr": "/yr", "pbx": "> 36 mo"}, "ja": {"p": "\u4eba", "c": "\u4ef6", "d": "\u4eba\u65e5", "mo": "\u304b\u6708", "%": "%", "hdown": "\u6642\u9593/\u5e74 \u505c\u6b62", "yr": "/\u5e74", "pbx": "36\u304b\u6708\u8d85"}, "zh-Hans": {"p": "\u4eba", "c": "\u9879", "d": "\u4eba\u65e5", "mo": "\u4e2a\u6708", "%": "%", "hdown": "\u5c0f\u65f6/\u5e74 \u4e2d\u65ad", "yr": "/\u5e74", "pbx": "\u8d85\u8fc736\u4e2a\u6708"}, "zh-Hant": {"p": "\u4eba", "c": "\u9805", "d": "\u4eba\u65e5", "mo": "\u500b\u6708", "%": "%", "hdown": "\u5c0f\u6642/\u5e74 \u4e2d\u65b7", "yr": "/\u5e74", "pbx": "\u8d85\u904e36\u500b\u6708"}}, KOM={"eok": "\uc5b5 \uc6d0", "man": "\ub9cc \uc6d0", "zero": "0\uc6d0"};
+  const P={
+   a:{dev:60,fte:8,leg:6,inf:10,llm:5,av:'99.95',loss:4.2,onb:40,eff:5,in:6,im:4,order:['l3a','l1','l2','l5','l3b','l4','l6','l7'],off:['l7']},
+   b:{dev:40,fte:4,leg:0,inf:2,llm:30,av:'99.9',loss:1.4,onb:30,eff:10,in:4,im:3,order:['l4','l6','l1','l2','l5','l3b','l3a','l7'],off:['l3a','l7']},
+   c:{dev:20,fte:3,leg:2.7,inf:3,llm:3.5,av:'99.9',loss:1.4,onb:20,eff:5,in:3,im:3,order:['l3a','l5','l1','l2','l4','l3b','l6','l7'],off:['l7']},
+   d:{dev:80,fte:10,leg:0,inf:30,llm:10,av:'99.95',loss:7.5,onb:60,eff:5,in:8,im:4,order:['l3b','l5','l1','l2','l4','l6','l3a','l7'],off:['l3a','l7']}
+  };
+  const R={l1:[.2,.3,.5],l2:[.3,.45,.6],l3b:[.15,.25,.3],l4:[.1,.2,.3],l5:[.15,.25,.5],l6:[.25,.5,.7],l7:[.2,.4,.5]};
+  const TY={l1:'cap',l2:'cap',l3a:'cash',l3b:'cash',l4:'cash',l5:'avoid',l6:'cap',l7:'grow'};
+  const ADJ={cash:.1,cap:.15,avoid:.15,grow:.2}, RAMP=[.4,.7,1];
+  const S={p:'a',k:1,on:{},v:{sal:1,rec:50,gn:3,grev:20,gmo:3,gpm:10,cost:0}};
+  const sec=document.getElementById('uc-bc-sim'), q=(s,el)=>[...(el||document).querySelectorAll(s)];
+  const lang=()=>document.documentElement.dataset.lang||'ko';
+  const U=()=>UNITS[lang()]||UNITS.en;
+  function money(x){ if(lang()==='ko'){ if(x<=0) return KOM.zero; if(x>=1) return (Math.round(x*100)/100).toLocaleString('ko-KR',{maximumFractionDigits:2})+KOM.eok; return Math.round(x*10000).toLocaleString('ko-KR')+KOM.man; }
+    const usd=x*1e8/1400; if(usd<=0) return '$0'; return usd>=1e6?'$'+(usd/1e6).toFixed(2)+'M':'$'+Math.round(usd/1e3).toLocaleString('en-US')+'K'; }
+  function unit(v,u){ return u==='m'?money(v):(v+(U()[u]||'')); }
+  function set(k,t){ q('[data-o="'+k+'"]').forEach(el=>{ el.textContent=t; }); }
+  function load(p){
+    S.p=p; const x=P[p]; Object.keys(TY).forEach(id=>{ S.on[id]=x.off.includes(id)?0:1; });
+    ['dev','fte','leg','inf','llm','av','loss','onb','eff','in','im'].forEach(k=>{ S.v[k]=x[k]; }); S.v.sal=1; S.v.rec=50;
+    const box=document.getElementById('uc-bc-levers'); x.order.forEach(id=>{ const n=box.querySelector('[data-lv="'+id+'"]'); if(n) box.appendChild(n); });
+    q('[data-scn]',sec).forEach(b=>b.setAttribute('aria-selected',String(b.dataset.scn===p)));
+    q('[data-scn-only]').forEach(el=>{ el.style.display=el.dataset.scnOnly===p?'inline':'none'; });
+    q('[data-scn-not]').forEach(el=>{ el.style.display=el.dataset.scnNot===p?'none':''; });
+    q('[data-k]',root).forEach(el=>{ el.value=S.v[el.dataset.k]; });
+    q('[data-t]',root).forEach(el=>{ el.checked=!!S.on[el.dataset.t]; el.closest('.uc-bc-lv').classList.toggle('off',!el.checked); });
+    calc();
+  }
+  function calc(){
+    const k=S.k, v=S.v, sal=v.sal, rec=v.rec/100, raw={};
+    raw.l1=v.dev*sal*R.l1[k]*rec; raw.l2=v.fte*sal*R.l2[k]*rec; raw.l3a=v.leg; raw.l3b=v.inf*R.l3b[k]; raw.l4=v.llm*R.l4[k];
+    const hrs=(1-parseFloat(v.av)/100)*8760; raw.l5=hrs*v.loss*R.l5[k];
+    raw.l6=v.onb*v.eff*(sal/250)*R.l6[k]; raw.l7=v.gn*v.grev*(v.gmo*R.l7[k]/12)*(v.gpm/100);
+    const ty={cash:0,cap:0,avoid:0,grow:0}; let tot=0;
+    Object.keys(TY).forEach(id=>{ const a=S.on[id]?raw[id]*(1-ADJ[TY[id]]):0; ty[TY[id]]+=a; tot+=a; set('v-'+id,money(a)+U().yr); if(R[id]) set('rt-'+id,Math.round(R[id][k]*100)+'%'); });
+    set('rec2',v.rec+'%'); set('sal',money(v.sal)); set('rec',v.rec+'%');
+    q('[data-o][data-unit]',root).forEach(el=>{ el.textContent=unit(v[el.dataset.o],el.dataset.unit); });
+    set('avh',hrs.toFixed(1)); q('[data-u="hdown"]',root).forEach(el=>{ el.textContent=U().hdown; });
+    const init=v.in*v.im*sal/12, yr=RAMP.map(r=>tot*r), y3=yr[0]+yr[1]+yr[2], cash3=ty.cash*2.1;
+    set('be',money((y3-init)/3)); set('y3',money(y3)); set('tot',money(tot)); set('beCash',money((cash3-init)/3));
+    set('be12',money(yr[0]-init)); set('be18',money((yr[0]+.5*yr[1]-init)/1.5)); set('init',money(init));
+    const mx=Math.max(...Object.values(ty),0.01);
+    Object.keys(ty).forEach(t=>{ set('ty-'+t,money(ty[t])); set('pc-'+t,tot?Math.round(ty[t]/tot*100)+'%':'0%');
+      q('.uc-bc-bar[data-ty="'+t+'"] i',root).forEach(i=>{ i.style.width=(ty[t]/mx*100)+'%'; });
+      q('.uc-bc-stack [data-ty="'+t+'"]',rep).forEach(i=>{ i.style.flex=String(ty[t]); i.style.display=ty[t]>0?'':'none'; });
+      q('.uc-bc-leg [data-ty="'+t+'"]',rep).forEach(li=>{ li.style.display=ty[t]>0?'':'none'; }); });
+    const ym=Math.max(...yr,0.01); yr.forEach((y,i)=>{ set('yr'+i,money(y)); q('.uc-bc-yrs>div:nth-child('+(i+1)+') i, .uc-bc-ryr>div:nth-child('+(i+1)+') i').forEach(b=>{ b.style.height=(y/ym*80)+'%'; }); });
+    const C=+v.cost; root.classList.toggle('has-cost',C>0); rep.classList.toggle('has-cost',C>0);
+    if(C>0){ const roi=(y3-init-3*C)/(init+3*C); let m=1,cum=0; for(;m<=36;m++){ cum+=yr[Math.floor((m-1)/12)]/12; if(cum>=init+C*m/12) break; }
+      set('roi',Math.round(roi*100)+'%'); set('pb',m>36?U().pbx:m+(U().mo||'')); set('cost',money(C)); }
+    q('[data-prof-only]').forEach(el=>{ el.style.display=+el.dataset.profOnly===S.k?'inline':'none'; });
+    q('[data-prof]',sec).forEach(b=>b.setAttribute('aria-checked',String(+b.dataset.prof===S.k)));
+    const d=new Date(); set('date',d.getFullYear()+'.'+(d.getMonth()+1)+'.'+d.getDate());
+  }
+  sec.addEventListener('click',e=>{
+    const t=e.target.closest('[data-scn]'); if(t){ load(t.dataset.scn); return; }
+    const pf=e.target.closest('[data-prof]'); if(pf){ S.k=+pf.dataset.prof; calc(); }
+  });
+  root.addEventListener('input',e=>{ const k=e.target.dataset.k; if(!k) return; S.v[k]=k==='av'?e.target.value:parseFloat(e.target.value); calc(); });
+  root.addEventListener('change',e=>{ const t=e.target.dataset.t; if(t){ S.on[t]=e.target.checked?1:0; e.target.closest('.uc-bc-lv').classList.toggle('off',!e.target.checked); calc(); } });
+  const pb=document.getElementById('uc-bc-print');
+  if(pb) pb.addEventListener('click',()=>{
+    const f=document.createElement('iframe'); f.setAttribute('aria-hidden','true'); f.style.cssText='position:fixed;right:0;bottom:0;width:0;height:0;border:0';
+    document.body.appendChild(f);
+    const head=[...document.querySelectorAll('link[rel="stylesheet"],style')].map(n=>n.outerHTML).join('');
+    const d=f.contentDocument; d.open(); d.write('<!doctype html><html lang="'+(document.documentElement.lang||'ko')+'" data-theme="light" data-lang="'+lang()+'"><head><meta charset="utf-8"><title>'+document.title+'</title>'+head+'<style>@page{size:A4;margin:12mm}</style></head><body class="uc-bc-pr">'+rep.outerHTML+'</body></html>'); d.close();
+    const go=()=>{ f.contentWindow.focus(); f.contentWindow.print(); setTimeout(()=>f.remove(),1000); };
+    (d.fonts&&d.fonts.ready?d.fonts.ready:Promise.resolve()).then(()=>setTimeout(go,120));
+  });
+  new MutationObserver(()=>calc()).observe(document.documentElement,{attributes:true,attributeFilter:['data-lang']});
+  load('a');
+})();
 /* ---------- Use cases: 맵 인포그래픽 카운트업 · 스태거 ---------- */
 (function(){
   const pg=document.getElementById('p-uc-map'), ig=document.getElementById('uc-ig'); if(!pg||!ig) return;
