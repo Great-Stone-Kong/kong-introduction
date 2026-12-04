@@ -1085,9 +1085,6 @@ html[data-rail="usecase"] .nt-lb{white-space:normal;overflow:visible;text-overfl
 .uc-tog button:focus-visible{outline:2px solid var(--mark);outline-offset:2px}
 html[data-domain="ai"] [data-uc-domain="api"],
 html[data-domain="api"] [data-uc-domain="ai"]{display:none!important}
-/* 산업별 고객 성과 목록은 AI/API 도메인과 무관하게 해당 산업 카드를 모두 노출 */
-html[data-domain="ai"] .page[data-rgroup="산업별"] .uc-cl > [data-uc-domain="api"],
-html[data-domain="api"] .page[data-rgroup="산업별"] .uc-cl > [data-uc-domain="ai"]{display:flex!important}
 .nt-dom{display:flex;width:100%;margin:0 0 var(--space-4);box-sizing:border-box}
 .nt-dom button{flex:1;padding-inline:var(--space-2);white-space:nowrap}
 html[data-domain="ai"] .uc-ig,html[data-domain="api"] .uc-ig{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}

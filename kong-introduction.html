@@ -1085,9 +1085,6 @@ html[data-rail="usecase"] .nt-lb{white-space:normal;overflow:visible;text-overfl
 .uc-tog button:focus-visible{outline:2px solid var(--mark);outline-offset:2px}
 html[data-domain="ai"] [data-uc-domain="api"],
 html[data-domain="api"] [data-uc-domain="ai"]{display:none!important}
-/* 산업별 고객 성과 목록은 AI/API 도메인과 무관하게 해당 산업 카드를 모두 노출 */
-html[data-domain="ai"] .page[data-rgroup="산업별"] .uc-cl > [data-uc-domain="api"],
-html[data-domain="api"] .page[data-rgroup="산업별"] .uc-cl > [data-uc-domain="ai"]{display:flex!important}
 .nt-dom{display:flex;width:100%;margin:0 0 var(--space-4);box-sizing:border-box}
 .nt-dom button{flex:1;padding-inline:var(--space-2);white-space:nowrap}
 html[data-domain="ai"] .uc-ig,html[data-domain="api"] .uc-ig{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
@@ -12005,7 +12002,7 @@ tar -cf report-$(date +"%Y_%m_%d_%I_%M_%p").tar response.json</div>
 
 <section class="sec" id="uc-t7-case" data-title="사례">
   <h2>사례</h2>
-  <div class="uc-filt" role="group"><button type="button" class="uc-fc on" data-ind="all" aria-pressed="true">전체</button><button type="button" class="uc-fc" data-ind="fin" aria-pressed="false">금융</button><button type="button" class="uc-fc" data-ind="tel" aria-pressed="false" data-show-lang="ko">통신</button><button type="button" class="uc-fc" data-ind="pub" aria-pressed="false">공공</button><button type="button" class="uc-fc" data-ind="plat" aria-pressed="false" data-show-lang="ko">플랫폼 · IT</button><button type="button" class="uc-fc" data-ind="retail" aria-pressed="false">리테일</button><button type="button" class="uc-fc" data-ind="logi" aria-pressed="false" data-show-lang="ko">물류 · 운송</button><button type="button" class="uc-fc" data-ind="health" aria-pressed="false">헬스케어 · 제약</button></div>
+  <div class="uc-filt" role="group"><button type="button" class="uc-fc on" data-ind="all" aria-pressed="true">전체</button><button type="button" class="uc-fc" data-ind="fin" aria-pressed="false">금융</button><button type="button" class="uc-fc" data-ind="tel" aria-pressed="false" data-show-lang="ko">통신</button><button type="button" class="uc-fc" data-ind="pub" aria-pressed="false">공공</button><button type="button" class="uc-fc" data-ind="plat" aria-pressed="false" data-show-lang="ko">플랫폼 · IT</button><button type="button" class="uc-fc" data-ind="retail" aria-pressed="false">리테일</button><button type="button" class="uc-fc" data-ind="logi" aria-pressed="false" data-show-lang="ko">물류 · 운송</button><button type="button" class="uc-fc" data-ind="health" aria-pressed="false">헬스케어 · 제약</button><button type="button" class="uc-fc" data-ind="psvc" aria-pressed="false">전문 서비스 · 컨설팅</button></div>
   <div class="uc-cl" data-uc-list="topic:t7"></div>
   <p class="note" data-show-lang="ko">국내 기술 검증 · 요구사항 검토 · 수주 사례이며, 고객사는 업종 단위로 익명화했습니다.</p>
   <p class="note">Kong Customer Story Library(2026년 3월) 기준 수치입니다. 고객사는 지역 · 업종 단위로 익명화했고, '예상' · '목표' 표기는 고객이 밝힌 추정치입니다.</p>
