@@ -8062,5 +8062,19 @@
   "m.01df7b195761": "Replaced the homegrown AI gateway",
   "m.c137958d2841": "Real-time cost chargeback by project · key · model",
   "m.ef7e0180ef36": "Governance for 1,600+ MCP servers",
-  "m.128de7b748f2": "Put cost chargeback and MCP governance on the AI Gateway"
+  "m.128de7b748f2": "Put cost chargeback and MCP governance on the AI Gateway",
+  "m.457193c51add": "Per-project AI cost",
+  "m.7fc17617ee49": "Client-delivery security",
+  "m.c7b0e56810d2": "Professional services · consulting",
+  "m.b1d0d3fc4d40": "MCP · agent sprawl",
+  "m.f1dad9265e9d": "Homegrown gateway upkeep",
+  "m.df5a81a07aa2": "Management consulting · legal · professional services",
+  "m.8e7a9dec2431": "Professional services · consulting adoption drivers and outcomes",
+  "m.f576261997a5": "Some users · teams exhaust token quotas and stop enterprise LLM use",
+  "m.877b65617780": "FTEs stay tied to internal AI · API gateway upkeep instead of client work",
+  "m.31e6708af902": "Start by controlling AI cost and MCP at the project · client level.",
+  "m.4da506b65a87": "Project deliverables and external LLM calls carry Zero Trust · audit requirements",
+  "m.b7995411bdde": "Ungoverned MCP servers and agents delay Infosec · production open",
+  "m.33c52dac6204": "Manual LLM spend settlement across thousands of project · client codes creates drift and budget waste",
+  "m.01c06fb6acd2": "Figures are from Kong Customer Story Library · Win Wire. Customers are anonymized by region · industry; 'estimate' · 'target' labels are customer-stated."
 }
