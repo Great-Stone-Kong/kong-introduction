@@ -14184,6 +14184,23 @@ function lockedFor(el){
   return (' '+lk+' ').indexOf(' '+(document.documentElement.dataset.edition||'enterprise')+' ')<0;
 }
 function domOk(el){ const t=el&&el.getAttribute('data-uc-domain'), d=document.documentElement.dataset.domain||'ai'; return !t||d==='all'||t===d; }
+/* 산업별: 현재 도메인(·언어)에서 고객 성과 카드가 있을 때만 내비 · 맵 칩에 노출 */
+function ucIndHasOutcomes(ind){
+  const lib=document.getElementById('uc-lib'); if(!lib||!ind) return false;
+  const d=document.documentElement.dataset.domain||'ai';
+  return [...lib.content.querySelectorAll('.uc-c[data-ind~="'+CSS.escape(ind)+'"]')].some(c=>{
+    if(!langOk(c)) return false;
+    if(d==='all') return true;
+    const t=c.getAttribute('data-uc-domain');
+    return !t||t===d;
+  });
+}
+function syncUcIndChips(){
+  document.querySelectorAll('.uc-ig-ind a.uc-chip[href^="#uc-"]').forEach(a=>{
+    const ind=(a.getAttribute('href')||'').slice(4);
+    a.hidden=!ucIndHasOutcomes(ind);
+  });
+}
 function audienceOk(el){
   if(!el) return false;
   if(lockedFor(el)) return false;
@@ -14194,6 +14211,9 @@ function audienceOk(el){
   if(sl && (' '+sl+' ').indexOf(' '+lang+' ')<0) return false;
   const se=el.getAttribute('data-show-edition');
   if(se && (' '+se+' ').indexOf(' '+ed+' ')<0) return false;
+  if(el.dataset&&el.dataset.rgroup==='산업별'&&el.id&&el.id.indexOf('p-uc-')===0){
+    if(!ucIndHasOutcomes(el.id.slice(5))) return false;
+  }
   return true;
 }
 function visiblePages(){ return PAGES.filter(audienceOk); }
@@ -14712,6 +14732,7 @@ rebuildNav(); window.syncRail(false); syncEdLang();
 window.rebuildAudience=function(){
   const keep=cur;
   rebuildNav();
+  syncUcIndChips();
   const pg=document.getElementById('p-'+keep);
   /* Same page (lang/edition refresh): keep scroll. Forced fallback to company: top. */
   if(pg&&lockedFor(pg)) neToast(neLockT());
