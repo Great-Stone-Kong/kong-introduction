@@ -2189,5 +2189,32 @@
    "표준만 맞추면 빠르게 배포하는 플랫폼 경로"
   ],
   "key": "거버넌스 내장 플랫폼으로 API-first 배포를 가속함"
+ },
+ {
+  "uc": "uc-119",
+  "tag": "일본 대형 은행",
+  "ind": "fin",
+  "topics": [
+   "t7",
+   "t9",
+   "t11"
+  ],
+  "domain": "api",
+  "langs": "ko",
+  "title": "자본시장 현대화의 멀티클라우드 API 표준화",
+  "summary": "규제 보고 플로우 600개+ · 거래량 연 약 10% 성장 대비",
+  "challenge": "AWS · Azure에 걸친 API 관리 파편화, 운영 복잡도, 규제 보고 플로우 600개 이상 지원과 거래량 증가에 따른 확장성 리스크",
+  "approach": "Kong Konnect · Dedicated Cloud Gateway로 멀티클라우드 API 관리 표준화, Dev Portal · Identity · Insomnia 포함",
+  "results": [
+   "AWS · Azure 통합 엔터프라이즈 API 관리 플랫폼으로 선정",
+   "규제 보고 플로우 600개 이상 지원 목표",
+   "파일럿 2027년 9월 · 프로덕션 2028년 3월 예정",
+   "거래량 연 약 10% 성장에 맞춘 확장 여지"
+  ],
+  "replaced": {
+   "label": "경쟁",
+   "text": "AWS API GW · MuleSoft · Azure AI Gateway"
+  },
+  "key": "자본시장 현대화의 API 허브를 멀티클라우드에서 하나로 둠"
  }
 ]
