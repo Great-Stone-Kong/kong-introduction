@@ -6,6 +6,7 @@
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { injectCards } from "./uc-cards.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const src = join(root, "src");
@@ -30,7 +31,7 @@ const zhHans = JSON.parse(readFileSync(join(msgDir, "zh-Hans.json"), "utf8"));
 const units = JSON.parse(readFileSync(join(i18nDir, "units.json"), "utf8"));
 const fragments = JSON.parse(readFileSync(join(i18nDir, "fragments.json"), "utf8"));
 const shorts = JSON.parse(readFileSync(join(i18nDir, "shorts.json"), "utf8"));
-const deck = readFileSync(join(src, "deck.html"), "utf8");
+const deck = injectCards(readFileSync(join(src, "deck.html"), "utf8"), join(src, "usecases", "cards.json"));
 
 const errors = [];
 const koIds = new Set(Object.keys(ko));

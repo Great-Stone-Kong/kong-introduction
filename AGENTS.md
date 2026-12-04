@@ -23,6 +23,8 @@ Kong(The AI Connectivity Company) 소개 자료를 **단일 HTML 파일**로 만
 |---|---|---|
 | `src/deck.html` | **편집 소스.** 한국어 원문 마크업 · CSS · JS · `<!-- I18N_BUNDLE -->` 자리 | 추적 |
 | `src/library.yaml` | Library 모달 카탈로그(`items[]`). 빌드가 `KONG_LIBRARY`로 주입 | 추적 |
+| `src/usecases/cards.json` | Use cases 사례 카드(익명 필드만). `scripts/export-cases.py`가 원장에서 생성, 빌드가 `<!-- UC_CARDS -->`(`#uc-lib`)에 렌더. **직접 수정 금지** | 추적 |
+| `scripts/export-cases.py` · `scripts/uc-cards.mjs` | 원장 → `cards.json` 내보내기(유출 검사) · 카드 렌더러(build · check-i18n 공용) | 추적 |
 | `src/i18n-engine.js` | 런타임 i18n 엔진(walk / setLang) | 추적 |
 | `src/i18n/messages/{ko,en,ja,zh-Hant,zh-Hans}.json` | stable id(`m.<12hex>`) → 문구 | 추적 |
 | `src/i18n/units.json` | 인라인 태그가 섞인 단위(`u.…`): `match`(KO textContent) → `en`/`ja`/`zh-Hant`/`zh-Hans` innerHTML | 추적 |
@@ -43,7 +45,7 @@ Kong(The AI Connectivity Company) 소개 자료를 **단일 HTML 파일**로 만
 | `AGENTS.md` · `CLAUDE.md` · `.cursor/rules/` | 에이전트 규칙 | 추적 |
 | `Korean Docs of Kong Design System [v1.3]/` | 디자인 시스템(로컬 참고) | 미추적 |
 | `achive/` | 고객 요구사항 · 백데이터 · 아이콘 · 로고 등 참고 자료(로컬) | 미추적 |
-| `achive/cases/cases.yaml` | 고객 사례 원장(실명 · 출처 · 수주 메모). 덱 카드는 `data-uc-id`로만 연결. 절차는 `achive/cases/README.md` | 미추적 |
+| `achive/cases/cases.yaml` | 고객 사례 원장(실명 · 출처 · 수주 메모) + **덱 카드 문구의 정본**(`deck[].card`). 로컬에 원장이 있으면 `npm run build`가 `cards.json`을 자동 갱신. 절차는 `achive/cases/README.md` | 미추적 |
 | `kong-introduction-i18n.html` · `.tmp-*` | 과거 산출물 · 임시 파일 | 미추적 |
 
 `.gitignore`는 **allowlist 방식**이다(`*` 무시 후 `!경로`로 허용). 새로 추적할 파일이 생기면 `.gitignore`에 `!경로`를 추가한다.
@@ -74,6 +76,8 @@ npm run build        # 멀티 HTML + docs/index.html + dist/ 언어 고정 HTML 
 3. `npm run check-i18n && npm run build`
 4. 언어 · 테마 · 에디션별로 화면을 확인한다.
 5. 작업 단위가 끝나면 커밋한다(9장).
+
+**Use cases 사례 카드**: `src/deck.html`의 `#uc-lib`에 카드를 직접 쓰지 않는다. 원장 `achive/cases/cases.yaml`의 `deck[].card`(제목 `title` 필수, 한 줄 요약 `summary` 등은 선택 · 없으면 그 줄이 빠짐, 새 카드 기본 `langs: ko`)를 고치고 `npm run build`를 돌리면 `src/usecases/cards.json`이 갱신된다. 원장이 없는 환경(CI · Release)은 커밋된 `cards.json`을 그대로 쓴다. 전 언어(`langs: all`)로 올리는 카드는 문구 번역을 카탈로그에 넣는다.
 
 ## 5. 다국어 · 에디션 · 테마
 
