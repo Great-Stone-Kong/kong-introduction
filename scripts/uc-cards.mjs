@@ -33,9 +33,9 @@ export function renderCards(cards) {
   return cards.map(renderCard).join("\n");
 }
 
-/** deck의 `<!-- UC_CARDS -->` 자리에 카드를 넣는다. 자리가 없으면 그대로 둔다. */
-export function injectCards(deck, cardsPath) {
-  if (!deck.includes("<!-- UC_CARDS -->")) return deck;
+/** usecase HTML의 `<!-- UC_CARDS -->` 자리에 카드를 넣는다. 자리가 없으면 그대로 둔다. */
+export function injectCards(html, cardsPath) {
+  if (!html.includes("<!-- UC_CARDS -->")) return html;
   const cards = JSON.parse(readFileSync(cardsPath, "utf8"));
-  return deck.replace("<!-- UC_CARDS -->", renderCards(cards));
+  return html.replace("<!-- UC_CARDS -->", renderCards(cards));
 }

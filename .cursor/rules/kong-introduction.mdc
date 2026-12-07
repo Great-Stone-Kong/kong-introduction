@@ -12,9 +12,10 @@ alwaysApply: true
 
 ## 핵심 요약
 
-- 편집 소스: `src/deck.html` + `src/i18n/` → `npm run check-i18n && npm run build` → `kong-introduction.html` · `docs/index.html`
-- 산출물 직접 수정 금지 · `reference/` 수정 금지 · 파일 복사 버전관리 금지
-- 새 한글 문구는 `src/i18n/messages/{ko,en,ja,zh-Hans,zh-Hant}.json` 같은 id로 추가(인라인 태그 문장은 `units.json`)
+- 소개: `src/deck.html` + `src/i18n/` → `kong-introduction.html` · `docs/index.html`
+- Use cases: `src/usecase.html`(KO 전용) → `kong-usecase.html` · `docs/usecase.html`
+- `npm run check-i18n && npm run build` · 산출물 직접 수정 금지 · `reference/` 수정 금지 · 파일 복사 버전관리 금지
+- 소개 새 한글 문구는 `src/i18n/messages/{ko,en,ja,zh-Hans,zh-Hant}.json` 같은 id로 추가(인라인 태그 문장은 `units.json`); usecase는 KO만
 - 한국 전용 콘텐츠는 `data-show-lang="ko"`
 - 글이 많은 섹션 시각화: `Korean Docs of Kong Design System [v1.3]/guides/visual-elements.md`(E1–E16 카탈로그 · 도식 점검 목록)
 - 애니메이션 · 연출: `Korean Docs of Kong Design System [v1.3]/guides/motion.md`(M1–M20 용어별 권장 · 조건부 · 비권장)

@@ -41,9 +41,10 @@ if (existsSync(ledgerPath)) {
   if (r.error) console.warn("build: python3 없음 — 커밋된 cards.json 사용");
   else if (r.status === 1) process.exit(1);
 }
+/* Use cases cards live in src/usecase.html (built by build-usecase.mjs). Introduction no longer embeds #uc-lib. */
 let deck = injectCards(readFileSync(join(src, "deck.html"), "utf8"), cardsPath);
 if (deck.includes("<!-- UC_CARDS -->")) {
-  console.error("build: <!-- UC_CARDS --> placeholder not filled");
+  console.error("build: unexpected <!-- UC_CARDS --> in src/deck.html (cards belong in usecase)");
   process.exit(1);
 }
 const libraryPath = join(src, "library.yaml");
