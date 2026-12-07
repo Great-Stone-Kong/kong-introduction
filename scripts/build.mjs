@@ -12,8 +12,6 @@
  * Always reads VERSION (never mints, never edits Changelog).
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
-import { spawnSync } from "node:child_process";
-import { injectCards } from "./uc-cards.mjs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -32,21 +30,7 @@ const units = JSON.parse(readFileSync(join(i18nDir, "units.json"), "utf8"));
 const fragments = JSON.parse(readFileSync(join(i18nDir, "fragments.json"), "utf8"));
 const shorts = JSON.parse(readFileSync(join(i18nDir, "shorts.json"), "utf8"));
 const engine = readFileSync(join(src, "i18n-engine.js"), "utf8");
-/* Use cases 사례 카드: 로컬 원장(achive/cases/cases.yaml)이 있으면 src/usecases/cards.json을 먼저 갱신한다.
-   원장이 없는 환경(CI · Release)은 커밋된 cards.json을 그대로 쓴다. 유출 검사 실패 시 빌드 중단. */
-const ledgerPath = join(root, "achive", "cases", "cases.yaml");
-const cardsPath = join(src, "usecases", "cards.json");
-if (existsSync(ledgerPath)) {
-  const r = spawnSync("python3", [join(root, "scripts", "export-cases.py")], { stdio: "inherit" });
-  if (r.error) console.warn("build: python3 없음 — 커밋된 cards.json 사용");
-  else if (r.status === 1) process.exit(1);
-}
-/* Use cases cards live in src/usecase.html (built by build-usecase.mjs). Introduction no longer embeds #uc-lib. */
-let deck = injectCards(readFileSync(join(src, "deck.html"), "utf8"), cardsPath);
-if (deck.includes("<!-- UC_CARDS -->")) {
-  console.error("build: unexpected <!-- UC_CARDS --> in src/deck.html (cards belong in usecase)");
-  process.exit(1);
-}
+let deck = readFileSync(join(src, "deck.html"), "utf8");
 const libraryPath = join(src, "library.yaml");
 
 /** Minimal YAML for library.yaml: top-level `items:` list of scalar maps. */

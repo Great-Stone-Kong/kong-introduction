@@ -3,8 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node scripts/build.mjs && KONG_SKIP_UC_EXPORT=1 node scripts/build-usecase.mjs",
-    "build-usecase": "node scripts/build-usecase.mjs",
+    "build": "node scripts/build.mjs",
     "bump-version": "bash scripts/bump-version.sh",
     "check-i18n": "node scripts/check-i18n.mjs",
     "verify-i18n": "node scripts/verify-i18n-refactor.mjs",
