@@ -3376,7 +3376,7 @@
   "m.682f1a6aa05b": "Tool name collisions",
   "m.68406a4f6a92": "API Gateway minor releases and patch fixes are applied to AI Gateway.",
   "m.6846a2794f3c": "Critic agent",
-  "m.6846d1fe2b81": "Sum monthly spend across model rows, then apply cost controls in sequence to estimate Kong AI Gateway savings.",
+  "m.6846d1fe2b81": "Apply cost controls in sequence to an industry example’s monthly spend to estimate Kong AI Gateway savings.",
   "m.684969d31f16": "Over HTTP",
   "m.684df249345a": "Add or remove agents as workload changes.",
   "m.6859e7b3318a": "Pub/Sub",
@@ -3690,7 +3690,7 @@
   "m.71af9484a0c3": "No control plane",
   "m.71b495bbb3c6": "ai-rate-limit 200K tokens / 1 hour",
   "m.71b67888fc0f": "Individual developers · offline · sandbox",
-  "m.71c5a48e4c9e": "Monthly spend by model",
+  "m.71c5a48e4c9e": "Industry monthly spend examples",
   "m.71cbdfbee332": "Internal services",
   "m.71cfc2bae270": "Transactions per second per node",
   "m.71d0af6b8ac1": "AI Gateway 2.0 places both Control Plane and Data Plane in your environment with a dedicated binary. Write Models, MCP Servers, and Agents entities, then deck ai sync converts them into Kong Gateway 3.x configuration. The same image works in air-gapped networks.",
@@ -8161,5 +8161,12 @@
   "m.ffde00b54fcb": "Minimum from Tier 1 (10)",
   "m.ffde4bf833d4": "Selected model",
   "m.ffe44463ee9c": "/ year",
-  "m.ffe615558f4d": "Delegation share"
+  "m.ffe615558f4d": "Delegation share",
+  "m.0c5d4cbfbfed": "Platform · IT",
+  "m.0ef2b9873788": "Monthly spend baseline",
+  "m.17b032a5b967": "Industry selection",
+  "m.3cf9227dcbe3": "Example model mix",
+  "m.5ed7392aeade": "Examples assume Korean-market enterprise scale; model mix is illustrative only.",
+  "m.830f277a0343": "Healthcare",
+  "m.9f8bfdea9f6b": "Manufacturing"
 }

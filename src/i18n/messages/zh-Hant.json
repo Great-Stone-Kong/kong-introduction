@@ -3376,7 +3376,7 @@
   "m.682f1a6aa05b": "工具名稱衝突",
   "m.68406a4f6a92": "API Gateway 的次要版本與補丁會應用到 AI Gateway。",
   "m.6846a2794f3c": "評審代理",
-  "m.6846d1fe2b81": "將各模型列的每月支出加總，再依序套用成本控制，估算 Kong AI Gateway 的節省效果。",
+  "m.6846d1fe2b81": "對產業示例的每月支出依序套用成本控制，估算 Kong AI Gateway 的節省效果。",
   "m.684969d31f16": "超過 HTTP",
   "m.684df249345a": "依負載增減代理。",
   "m.6859e7b3318a": "Pub/Sub 軟體",
@@ -3690,7 +3690,7 @@
   "m.71af9484a0c3": "沒有... Control Plane...",
   "m.71b495bbb3c6": "ai-rate-limit 200K 令牌 / 1小時",
   "m.71b67888fc0f": "個人開發者 離線 沙盒",
-  "m.71c5a48e4c9e": "依模型的每月支出",
+  "m.71c5a48e4c9e": "產業每月支出示例",
   "m.71cbdfbee332": "內部事務",
   "m.71cfc2bae270": "每個節點每秒交易",
   "m.71d0af6b8ac1": "AI Gateway 2.0 以專用二進位將 Control Plane 與 Data Plane 置於客戶環境。撰寫 Models · MCP Servers · Agents 實體後，由 deck ai sync 轉換為 Kong Gateway 3.x 組態並套用。氣隙·封閉網路亦使用同一映像。",
@@ -8161,5 +8161,12 @@
   "m.ffde00b54fcb": "最少從 Tier 1（10 個）起",
   "m.ffde4bf833d4": "所選模型",
   "m.ffe44463ee9c": "年數",
-  "m.ffe615558f4d": "代表團份額"
+  "m.ffe615558f4d": "代表團份額",
+  "m.0c5d4cbfbfed": "平台 · IT",
+  "m.0ef2b9873788": "每月支出基準",
+  "m.17b032a5b967": "產業選擇",
+  "m.3cf9227dcbe3": "示例模型構成",
+  "m.5ed7392aeade": "示例依韓國市場企業規模假設，模型組合僅供參考。",
+  "m.830f277a0343": "醫療健康",
+  "m.9f8bfdea9f6b": "製造"
 }
