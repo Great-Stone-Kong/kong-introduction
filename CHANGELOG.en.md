@@ -5,6 +5,13 @@
 
 ---
 
+## 2026.12.09.6b18a335
+
+### Added
+
+- API > API Gateway > Post-quantum cryptography: Add TLS 1.3 hybrid key exchange
+- AI > AI Gateway > AI cost savings simulator: Estimate monthly and yearly savings by applying cost controls in sequence to industry-scale monthly spend
+
 ## 2026.11.27.6b091356
 
 ### Added
