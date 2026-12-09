@@ -1253,13 +1253,17 @@ select.ksel option:checked{background:var(--lime);color:var(--on-lime)}
 .ais-card>header p{margin:var(--space-1) 0 0;font-size:12.5px;color:var(--g400);word-break:keep-all}
 .ais-ind{margin:0;max-width:100%}
 .ais-ind>button{font-size:12.5px;padding:var(--space-2) var(--space-3)}
-.ais-break{list-style:none;margin:var(--space-4) 0 0;padding:0;display:grid;gap:var(--space-2)}
-.ais-break li{display:flex;justify-content:space-between;align-items:baseline;gap:var(--space-3);padding:var(--space-2) var(--space-3);border:1px solid var(--line);border-radius:var(--radius-md);background:var(--card2);font-size:13px}
-.ais-break span{color:var(--g300);word-break:keep-all}
-.ais-break b{font:700 13px/1.2 var(--font);color:var(--heading);font-variant-numeric:tabular-nums}
-.ais-mfoot{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:var(--space-3);margin-top:var(--space-4);padding-top:var(--space-3);border-top:1px solid var(--line)}
-.ais-mtotal{display:flex;align-items:baseline;gap:var(--space-2);font:700 12px var(--font);color:var(--g400)}
-.ais-mtotal output{font:800 20px/1 var(--font);color:var(--mark);font-variant-numeric:tabular-nums}
+.ais-blurb{margin:var(--space-4) 0 0;padding:var(--space-3);border:1px solid var(--line);border-radius:var(--radius-md);background:var(--card2);font-size:13px;color:var(--g300);word-break:keep-all;line-height:1.55}
+.ais-mfoot{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:flex-end;gap:var(--space-3);margin-top:var(--space-4);padding-top:var(--space-3);border-top:1px solid var(--line)}
+.ais-mtotal{display:flex;flex-direction:column;align-items:flex-end;gap:var(--space-2);font:700 12px var(--font);color:var(--g400)}
+.ais-duo{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:flex-end;gap:var(--space-1) var(--space-3);font-variant-numeric:tabular-nums}
+.ais-duo>b,.ais-duo>output{font:800 18px/1.1 var(--font);color:var(--mark)}
+.ais-duo>em{font-style:normal;font-size:11.5px;color:var(--g400);margin-left:2px}
+.ais-mtotal .ais-duo>output{font-size:20px}
+.ais-kpi dd .ais-duo{justify-content:flex-end}
+.ais-kpi dd .ais-duo>b{font:800 16px/1.1 var(--font);color:var(--heading)}
+.ais-save .ais-duo{justify-content:flex-start;margin-top:var(--space-1)}
+.ais-save .ais-duo>b{display:inline;margin:0;font:800 24px/1.1 var(--font);color:var(--mark)}
 .ais-mech{border-top:1px solid var(--line);padding:var(--space-3) 0}
 .ais-mech:first-of-type{border-top:0;padding-top:0}
 .ais-mech-h{display:flex;align-items:flex-start;gap:var(--space-3)}
@@ -1279,12 +1283,8 @@ select.ksel option:checked{background:var(--lime);color:var(--on-lime)}
 .ais-kpi dt{font-size:13px;color:var(--g300);word-break:keep-all}
 .ais-kpi dd{margin:0;font:800 18px/1.1 var(--font);font-variant-numeric:tabular-nums;color:var(--heading)}
 .ais-kpi dd.ais-acc{color:var(--mark)}
-.ais-save{margin:var(--space-4) 0;padding:var(--space-4);border-radius:var(--radius-md);background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--mark) 35%,var(--line))}
+.ais-save{margin:var(--space-4) 0 0;padding:var(--space-4);border-radius:var(--radius-md);background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--mark) 35%,var(--line))}
 .ais-save p{margin:0;font:700 12px var(--font);color:var(--g400)}
-.ais-save b{display:block;margin-top:var(--space-1);font:800 28px/1.1 var(--font);color:var(--mark);font-variant-numeric:tabular-nums}
-.ais-yr{margin:0;padding:var(--space-3);border:1px solid var(--line);border-radius:var(--radius-md);background:var(--card2)}
-.ais-yr b{display:block;font:800 18px/1.2 var(--font);color:var(--heading);font-variant-numeric:tabular-nums}
-.ais-yr span{display:block;margin-top:var(--space-1);font-size:12px;color:var(--g400);word-break:keep-all}
 @media (max-width:900px){.ais-calc{grid-template-columns:1fr}.ais-res{position:static}.ais-rows{padding-left:0}}
 @media print{.ais-res{position:static}}
 /* Toggle switch(ksw) — input[type=checkbox][role=switch] 공통. CSS만, 노브 이동은 이즈 아웃(오버슈트 · 늘어남 없음) */
@@ -7263,14 +7263,14 @@ telemetry          otlp + kafka-log → kong-request-logs</pre></div>
 <section class="sec" id="i-save" data-title="AI 비용 절감 시뮬">
   <div class="eyebrow">Cost Savings</div>
   <h2>AI 비용 절감 시뮬</h2>
-  <p class="sub">산업 예시의 월간 지출에 비용 통제를 순차 적용해 Kong AI Gateway 절감 효과를 추정합니다.</p>
+  <p class="sub">산업별 월간 지출 규모에 비용 통제를 순차 적용해 Kong AI Gateway 절감 효과(월·연)를 추정합니다.</p>
   <div class="ais-calc" id="ais-calc">
     <div class="ais-col">
       <section class="ais-card">
         <header>
           <p class="ais-step">01</p>
-          <h3>산업별 월간 지출 예시</h3>
-          <p>한국 시장 기업 규모를 가정한 예시이며, 모델 구성은 참고용입니다.</p>
+          <h3>산업별 월간 지출 규모</h3>
+          <p>한국 시장 기업 규모를 가정한 사례 기반 근사치이며, 산업당 총액 한 값만 사용합니다.</p>
         </header>
         <div class="ais-ind" role="group" aria-label="산업 선택" data-ais-ind>
           <button type="button" data-ais-ind-id="fin" aria-pressed="false">금융</button>
@@ -7279,9 +7279,19 @@ telemetry          otlp + kafka-log → kong-request-logs</pre></div>
           <button type="button" data-ais-ind-id="plat" aria-pressed="true">플랫폼·IT</button>
           <button type="button" data-ais-ind-id="health" aria-pressed="false">헬스케어</button>
         </div>
-        <ul class="ais-break" data-ais-break aria-label="예시 모델 구성"></ul>
+        <p class="ais-blurb" data-ais-blurb-for="fin" hidden>대형 금융사 고객응대·내부 코파일럿 월간 규모</p>
+        <p class="ais-blurb" data-ais-blurb-for="tel" hidden>통신사 임직원·에이전트 AI 월간 규모</p>
+        <p class="ais-blurb" data-ais-blurb-for="mfg" hidden>제조사 현장·보안 조직 AI 월간 규모</p>
+        <p class="ais-blurb" data-ais-blurb-for="plat">플랫폼·IT 제품·지원 AI 월간 규모</p>
+        <p class="ais-blurb" data-ais-blurb-for="health" hidden>헬스케어 진료지원·행정 AI 월간 규모</p>
         <div class="ais-mfoot">
-          <div class="ais-mtotal"><span>월간 지출 기준</span><output data-ais-o="spendFmt">$22,500</output></div>
+          <div class="ais-mtotal">
+            <span>지출 기준</span>
+            <div class="ais-duo">
+              <output data-ais-o="spendFmt">$22,500</output><em>/월</em>
+              <output data-ais-o="spendYrFmt">$270,000</output><em>/년</em>
+            </div>
+          </div>
         </div>
       </section>
       <section class="ais-card">
@@ -7316,6 +7326,19 @@ telemetry          otlp + kafka-log → kong-request-logs</pre></div>
             </label>
           </div>
         </div>
+        <div class="ais-mech" data-ais-mech="compression">
+          <div class="ais-mech-h">
+            <input type="checkbox" role="switch" checked data-ais-on="compression" aria-label="토큰 압축">
+            <div><b>토큰 압축</b><span>AI Prompt Compressor로 프롬프트 토큰을 줄여 제공자 비용 절감</span></div>
+          </div>
+          <div class="ais-rows">
+            <label class="ais-row">
+              <span>예상 토큰 절감률</span>
+              <output data-ais-o="compressionPct">20%</output>
+              <input type="range" min="0" max="50" value="20" data-ais="compression">
+            </label>
+          </div>
+        </div>
         <div class="ais-mech off" data-ais-mech="rateLimiting">
           <div class="ais-mech-h">
             <input type="checkbox" role="switch" data-ais-on="rateLimiting" aria-label="토큰 기반 Rate Limiting">
@@ -7334,15 +7357,36 @@ telemetry          otlp + kafka-log → kong-request-logs</pre></div>
     <aside class="ais-res">
       <p class="ais-step">예상 효과</p>
       <dl class="ais-kpi">
-        <div><dt>현재 월간 지출</dt><dd data-ais-o="today">$22,500</dd></div>
-        <div><dt>Kong 적용 후 월간 지출</dt><dd data-ais-o="after">$13,320</dd></div>
-        <div><dt>월간 지출 감소율</dt><dd class="ais-acc" data-ais-o="pct">41%</dd></div>
+        <div>
+          <dt>현재 지출</dt>
+          <dd>
+            <span class="ais-duo">
+              <b data-ais-o="today">$22,500</b><em>/월</em>
+              <b data-ais-o="todayYr">$270,000</b><em>/년</em>
+            </span>
+          </dd>
+        </div>
+        <div>
+          <dt>Kong 적용 후 지출</dt>
+          <dd>
+            <span class="ais-duo">
+              <b data-ais-o="after">$10,656</b><em>/월</em>
+              <b data-ais-o="afterYr">$127,872</b><em>/년</em>
+            </span>
+          </dd>
+        </div>
+        <div><dt>지출 감소율</dt><dd class="ais-acc" data-ais-o="pct">53%</dd></div>
       </dl>
-      <div class="ais-save"><p>월간 절감</p><b data-ais-o="save">$9,180</b></div>
-      <div class="ais-yr"><b data-ais-o="saveYr">$110,160</b><span>연간 절감</span></div>
+      <div class="ais-save">
+        <p>예상 절감</p>
+        <div class="ais-duo">
+          <b data-ais-o="save">$11,844</b><em>/월</em>
+          <b data-ais-o="saveYr">$142,128</b><em>/년</em>
+        </div>
+      </div>
     </aside>
   </div>
-  <p class="note">추정치입니다. 실제 결과는 모델 가격·정책, AI Gateway 설정에 따라 달라질 수 있습니다. 라우팅은 저비용 모델 가정이며, 통제는 순차 적용되어 절감이 지출을 넘지 않습니다. <a href="https://konghq.com/ai-gateway-savings-calculator" target="_blank" rel="noopener">konghq.com/ai-gateway-savings-calculator</a></p>
+  <p class="note">추정치입니다. 실제 결과는 모델 가격·정책, AI Gateway 설정에 따라 달라질 수 있습니다. 라우팅은 저비용 모델 가정이며, 토큰 압축은 Prompt Compressor 대표 구간(rate 0.8 · 약 20% 토큰 감소)을 기본으로 남은 지출에 순차 적용합니다. 통제는 순차 적용되어 절감이 지출을 넘지 않습니다. 연간 = 월간 × 12. <a href="https://konghq.com/ai-gateway-savings-calculator" target="_blank" rel="noopener">konghq.com/ai-gateway-savings-calculator</a></p>
 </section>
 
 <section class="sec" id="i-demo" data-title="데모" data-print="omit">
@@ -14160,16 +14204,11 @@ fromHash();
 /* ---------- AI Gateway cost savings calculator (#i-save) — konghq.com formulas ---------- */
 (function(){
   const root=document.getElementById('ais-calc'); if(!root) return;
-  /* Official defaults: routing save = remaining*(pct/100)*0.65; cache/rate = remaining*(pct/100). Sequential on remaining industry spend. */
-  const PRESETS={
-    fin:{spend:45000,models:[['GPT-4o',20000],['Claude Sonnet',16000],['Gemini Flash',9000]]},
-    tel:{spend:36000,models:[['GPT-4o',15000],['Claude Sonnet',12000],['Gemini Flash',9000]]},
-    mfg:{spend:18000,models:[['GPT-4o',9000],['Claude Sonnet',6000],['Gemini Flash',3000]]},
-    plat:{spend:22500,models:[['GPT-4o',12000],['Claude Sonnet',7500],['Gemini Flash',3000]]},
-    health:{spend:14000,models:[['GPT-4o',7000],['Claude Sonnet',4500],['Gemini Flash',2500]]}
-  };
+  /* Sequential on remaining industry spend:
+     routing = remaining*(pct/100)*0.65; cache/rate/compression = remaining*(pct/100).
+     Compression default 20% ≈ Prompt Compressor rate 0.8 (keep ~80% tokens). Yearly = monthly × 12. */
+  const PRESETS={fin:{spend:45000},tel:{spend:36000},mfg:{spend:18000},plat:{spend:22500},health:{spend:14000}};
   const ind=root.querySelector('[data-ais-ind]');
-  const breakEl=root.querySelector('[data-ais-break]');
   let cur='plat';
   const money=n=>{
     const v=Math.round(Math.max(0,n));
@@ -14185,16 +14224,8 @@ fromHash();
       b.setAttribute('aria-pressed',String(onB));
       b.classList.toggle('on',onB);
     });
-  }
-  function syncBreak(){
-    if(!breakEl) return;
-    const p=PRESETS[cur]||PRESETS.plat;
-    breakEl.replaceChildren();
-    p.models.forEach(([name,amt])=>{
-      const li=document.createElement('li');
-      const s=document.createElement('span'); s.textContent=name;
-      const b=document.createElement('b'); b.textContent=money(amt);
-      li.append(s,b); breakEl.appendChild(li);
+    root.querySelectorAll('[data-ais-blurb-for]').forEach(p=>{
+      p.hidden=p.getAttribute('data-ais-blurb-for')!==cur;
     });
   }
   function syncOff(){
@@ -14207,33 +14238,40 @@ fromHash();
   function calc(){
     syncOff();
     syncInd();
-    syncBreak();
     const spend=Math.max(0,(PRESETS[cur]||PRESETS.plat).spend);
     let remaining=spend;
     if(on('routing')){
       const v=Math.min(80,Math.max(0,num('routing',40)));
       set('routingPct',Math.round(v)+'%');
-      const s=remaining*(v/100)*0.65; remaining-=s;
+      remaining-=remaining*(v/100)*0.65;
     }else set('routingPct',Math.round(num('routing',40))+'%');
     if(on('caching')){
       const v=Math.min(60,Math.max(0,num('caching',20)));
       set('cachingPct',Math.round(v)+'%');
-      const s=remaining*(v/100); remaining-=s;
+      remaining-=remaining*(v/100);
     }else set('cachingPct',Math.round(num('caching',20))+'%');
+    if(on('compression')){
+      const v=Math.min(50,Math.max(0,num('compression',20)));
+      set('compressionPct',Math.round(v)+'%');
+      remaining-=remaining*(v/100);
+    }else set('compressionPct',Math.round(num('compression',20))+'%');
     if(on('rateLimiting')){
       const v=Math.min(30,Math.max(0,num('rateLimiting',10)));
       set('rateLimitingPct',Math.round(v)+'%');
-      const s=remaining*(v/100); remaining-=s;
+      remaining-=remaining*(v/100);
     }else set('rateLimitingPct',Math.round(num('rateLimiting',10))+'%');
     remaining=Math.max(0,remaining);
     const save=Math.max(0,spend-remaining);
     const pct=spend>0?Math.round((save/spend)*100):0;
     set('spendFmt',money(spend));
+    set('spendYrFmt',money(spend*12));
     set('today',money(spend));
+    set('todayYr',money(spend*12));
     set('after',money(remaining));
+    set('afterYr',money(remaining*12));
     set('save',money(save));
-    set('pct',pct+'%');
     set('saveYr',money(save*12));
+    set('pct',pct+'%');
   }
   root.addEventListener('input',calc);
   root.addEventListener('change',calc);
