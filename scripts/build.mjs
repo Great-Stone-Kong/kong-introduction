@@ -297,31 +297,26 @@ if (!deck.includes("<!-- I18N_BUNDLE -->")) {
   console.error("build: <!-- I18N_BUNDLE --> placeholder missing in src/deck.html");
   process.exit(1);
 }
-deck = deck.replace(
-  "<!-- I18N_BUNDLE -->",
-  makeBundle(D, LANGS, IX_MULTI, null)
-);
-
 if (!deck.includes("<!-- LIBRARY_BUNDLE -->")) {
   console.error("build: <!-- LIBRARY_BUNDLE --> placeholder missing in src/deck.html");
   process.exit(1);
 }
-deck = deck.replace(
+const deckTemplate = deck.replace(
   "<!-- LIBRARY_BUNDLE -->",
-  `<script id="library-js">window.KONG_LIBRARY=${escBlob(library)};</script>`
+  () => `<script id="library-js">window.KONG_LIBRARY=${escBlob(library)};</script>`
+);
+deck = deckTemplate.replace(
+  "<!-- I18N_BUNDLE -->",
+  () => makeBundle(D, LANGS, IX_MULTI, null)
 );
 
-function lockLang(html, lang) {
+function lockLang(template, lang) {
   const pruned = pruneD(lang);
   const langs = [lang];
   const ix = lang === "ko" ? {} : { [lang]: 0 };
   const bundle = makeBundle(pruned, langs, ix, lang);
-  if (!/<script id="i18n-js">[\s\S]*?<\/script>/.test(html)) {
-    console.error("build: i18n script missing for lock");
-    process.exit(1);
-  }
-  return html
-    .replace(/<script id="i18n-js">[\s\S]*?<\/script>/, bundle)
+  return template
+    .replace("<!-- I18N_BUNDLE -->", () => bundle)
     .replace(
       /<html\b([^>]*)\blang="[^"]*"/,
       `<html$1lang="${lang}" data-lang-locked="1"`
@@ -341,7 +336,7 @@ mkdirSync(distDir, { recursive: true });
 const locked = [];
 for (const lang of LANGS) {
   const path = join(distDir, `kong-introduction.${lang}.html`);
-  const html = lockLang(deck, lang);
+  const html = lockLang(deckTemplate, lang);
   writeFileSync(path, html, "utf8");
   locked.push(`${path} (${html.length})`);
 }

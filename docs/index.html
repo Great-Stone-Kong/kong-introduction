@@ -13752,7 +13752,7 @@ const PAGES=[...document.querySelectorAll('.page')];
 })();
 
 /* ---------- 버전 · 정보 · CHANGELOG ---------- */
-const KONG_INTRO_VERSION="2026.12.09.6b18a335";
+const KONG_INTRO_VERSION="2026.12.10.6b1aaa19";
 const VER={
   cur:KONG_INTRO_VERSION,
   check:'https://api.github.com/repos/Great-Stone-Kong/kong-introduction/releases/latest',
@@ -14531,7 +14531,7 @@ fromHash();
     const src=window.__KONG_SRC, cap=document.getElementById('kong-src-cap'); if(!src||!cap) return null;
     const all=[...document.scripts], at=all.indexOf(cap);
     const lang=document.documentElement.dataset.lang||'ko';
-    const tail=all.slice(at+1).map(x=>x.id==='i18n-js'?'<script id="i18n-js">'+lockI18n(x.textContent,lang)+'</'+'script>':x.outerHTML).join('\n');
+    const tail=all.slice(at+1).map(x=>x.id==='i18n-js'?'<scr'+'ipt id="i18n-js">'+lockI18n(x.textContent,lang)+'</'+'script>':x.outerHTML).join('\n');
     const doc=new DOMParser().parseFromString('<!doctype html>'+src,'text/html');
     const ip=doc.getElementById('p-uc-'+ind); if(!ip) return null;
     const keep=new Set(['p-uc-map','p-uc-'+ind]);

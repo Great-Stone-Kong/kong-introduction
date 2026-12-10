@@ -5,6 +5,12 @@
 
 ---
 
+## 2026.12.10.6b1aaa19
+
+### Added
+
+- AI > AI Gateway > Switching approach: Add kong-harnesses content
+
 ## 2026.12.09.6b18a335
 
 ### Added
