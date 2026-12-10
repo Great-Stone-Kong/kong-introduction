@@ -8247,5 +8247,15 @@
   "m.ffde00b54fcb": "Minimum from Tier 1 (10)",
   "m.ffde4bf833d4": "Selected model",
   "m.ffe44463ee9c": "/ year",
-  "m.ffe615558f4d": "Delegation share"
+  "m.ffe615558f4d": "Delegation share",
+  "m.2ca88232503e": "Why use it",
+  "m.1d42f379d997": "Supported harnesses",
+  "m.d98b53e0eeee": "Install & setup flow",
+  "m.d7ae38bdc76d": "Why use it · Core setup",
+  "m.565153ba0e8f": "Claude Code (Available) · Codex · OpenCode (Next)",
+  "m.c3ec4d63a0f5": "Privacy: sends no usage data to Kong (communicates only with your IdP, gateway, and profile URL)",
+  "m.1e7b4d43201b": "One-time setup and sign-in stores credentials in the OS vault; routes all LLM and approved MCP requests through the gateway with background token renewal",
+  "m.300711798c78": "Own subscriptions can also route through the gateway (subscription tokens pass through without being stored); deploy org-wide via MDM (fleet build)",
+  "m.3771a4f919b7": "Per-developer identity (OIDC / Static Key) instead of shared keys: enforce access control, budgets, and usage tracking per person; removing from IdP automatically ends access on offboarding",
+  "m.89c818ec6caf": "Eliminates manual harness setup and update maintenance; replaces shared keys with per-developer OIDC identity and budget tracking; preserves recommended defaults (1h prompt cache · MCP tool search on)"
 }
