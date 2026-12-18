@@ -5,6 +5,17 @@
 
 ---
 
+## 2026.12.18.6b24a134
+
+### 追加
+
+- AI > AI Gateway > 代表機能 : インテリジェントルーティング — 作業タイプ分類 · 品質×コストでモデル選択、Vector DB 不要
+- AI > AI Gateway > デモ : インテリジェントルーティング シナリオ
+
+### 変更
+
+- AI Management > AI Cost Management : 予算アラートチャネルに Webhook 対応を反映（デモ通知は Slack · Email）
+
 ## 2026.12.10.6b1aaa19
 
 ### 追加

@@ -5,6 +5,17 @@
 
 ---
 
+## 2026.12.18.6b24a134
+
+### 추가
+
+- AI > AI Gateway > 대표 기능 : 지능형 라우팅 - 작업 유형 분류 · 품질×비용으로 모델 선택, Vector DB 불필요
+- AI > AI Gateway > 데모 : 지능형 라우팅 시나리오
+
+### 변경
+
+- AI Management > AI Cost Management : 예산 알림 채널 Webhook 지원 반영 (데모 알림은 Slack · Email)
+
 ## 2026.12.10.6b1aaa19
 
 ### 추가

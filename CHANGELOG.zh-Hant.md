@@ -5,6 +5,17 @@
 
 ---
 
+## 2026.12.18.6b24a134
+
+### 新增
+
+- AI > AI Gateway > 代表功能：智慧路由 — 依工作類型分類 · 以品質×成本選擇模型，不需 Vector DB
+- AI > AI Gateway > 示範：智慧路由情境
+
+### 變更
+
+- AI Management > AI Cost Management：預算告警通道支援 Webhook（示範告警仍為 Slack · Email）
+
 ## 2026.12.10.6b1aaa19
 
 ### 新增

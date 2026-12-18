@@ -5,6 +5,17 @@
 
 ---
 
+## 2026.12.18.6b24a134
+
+### Added
+
+- AI > AI Gateway > Key features: Intelligent Routing — task-type classification and quality×cost model selection, no Vector DB required
+- AI > AI Gateway > Demo: Intelligent Routing scenario
+
+### Changed
+
+- AI Management > AI Cost Management: Budget alert channels include Webhook support (demo alerts remain Slack · Email)
+
 ## 2026.12.10.6b1aaa19
 
 ### Added
