@@ -8283,7 +8283,7 @@
   "m.88dd310ff9bb": "Apply semantic cache · guard · routing, Intelligent Routing, PII masking, token compression, kill switch, and virtual keys through configuration alone.",
   "m.081bd815cb62": "Apps call only a virtual model name. The gateway picks the real model, and picks again for a new conversation, subagent, or compaction. Existing failover still applies.",
   "m.f0ffd1557c07": "Up to 10 thresholds per budget. Channels support Email · Slack · Webhook. In the example, Slack fires at 80% and Email at 100%.",
-  "m.03c47c6cb76d": "Intelligent Routing (Kong AI Gateway 2.4, private beta) classifies the first message of each new conversation. Inside a model group it scores quality×cost per task type. Priority is cost, quality, or balance.",
+  "m.03c47c6cb76d": "Intelligent Routing (Kong AI Gateway 2.4) classifies the first message of each new conversation. Inside a model group it scores quality×cost per task type. Priority is cost, quality, or balance.",
   "m.7a831d9d70e3": "Intelligent Routing",
   "m.4b6d64452264": "Classify",
   "m.115e9baf0eda": "For each new conversation a classifier labels the first message, then picks a model in the group by quality×cost. There is no Vector DB, embeddings, or keyword list.",
